@@ -1,0 +1,559 @@
+{
+  "$schema": "../../schema/character-sheet.schema.json",
+  "id": "lore-and_craft",
+  "name": "Lore And Craft",
+  "version": "1.0.0",
+  "grimoire_min_version": "1.10.0",
+  "system": "Lore And Craft",
+  "description": "Lore And Craft character sheet for Grimoire featuring tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, and inventory management (IP/Encumbrance).",
+  "author": "Custom",
+  "fields": {
+    "character_name": {
+      "type": "text",
+      "label": "Name"
+    },
+    "level": {
+      "type": "number",
+      "label": "Level",
+      "default": 1
+    },
+    "floritz": {
+      "type": "number",
+      "label": "Floritz",
+      "min": 0,
+      "default": 0
+    },
+    "amplification": {
+      "type": "text",
+      "label": "Amplification (Chosen Colors)"
+    },
+    "role_1": {
+      "type": "text",
+      "label": "Role 1"
+    },
+    "role_2": {
+      "type": "text",
+      "label": "Role 2"
+    },
+    "major": {
+      "type": "text",
+      "label": "Major"
+    },
+    "negotiation_advantage": {
+      "type": "number",
+      "label": "Negotiation Advantage",
+      "default": 0
+    },
+    "offensive_rhythm": {
+      "type": "number",
+      "label": "Offensive Rhythm",
+      "default": 0
+    },
+    "defensive_rhythm": {
+      "type": "number",
+      "label": "Defensive Rhythm",
+      "default": 0
+    },
+    "strength": {
+      "type": "number",
+      "label": "Strength",
+      "min": 0,
+      "default": 1
+    },
+    "agility": {
+      "type": "number",
+      "label": "Agility",
+      "min": 0,
+      "default": 1
+    },
+    "intelligence": {
+      "type": "number",
+      "label": "Intellect",
+      "min": 0,
+      "default": 1
+    },
+    "stamina": {
+      "type": "number",
+      "label": "Stamina",
+      "min": 0,
+      "default": 1
+    },
+    "spirit": {
+      "type": "number",
+      "label": "Spirit",
+      "min": 0,
+      "default": 1
+    },
+    "charisma": {
+      "type": "number",
+      "label": "Charisma",
+      "min": 0,
+      "default": 1
+    },
+    "luck": {
+      "type": "number",
+      "label": "Luck",
+      "min": 0,
+      "default": 1
+    },
+    "meal_strength": {
+      "type": "number",
+      "label": "Meal Bonus: Strength",
+      "default": 0
+    },
+    "meal_agility": {
+      "type": "number",
+      "label": "Meal Bonus: Agility",
+      "default": 0
+    },
+    "meal_intelligence": {
+      "type": "number",
+      "label": "Meal Bonus: Intellect",
+      "default": 0
+    },
+    "meal_spirit": {
+      "type": "number",
+      "label": "Meal Bonus: Spirit",
+      "default": 0
+    },
+    "meal_stamina": {
+      "type": "number",
+      "label": "Meal Bonus: Stamina",
+      "default": 0
+    },
+    "meal_charisma": {
+      "type": "number",
+      "label": "Meal Bonus: Charisma",
+      "default": 0
+    },
+    "meal_bonus_notes": {
+      "type": "textarea",
+      "label": "Special Meal Bonus",
+      "rows": 2
+    },
+    "hp_current": {
+      "type": "number",
+      "label": "Current Life (HP)",
+      "min": 0
+    },
+    "mana_current": {
+      "type": "number",
+      "label": "Current Mana",
+      "min": 0
+    },
+    "energy_current": {
+      "type": "number",
+      "label": "Current Energy",
+      "min": 0
+    },
+    "dodge": {
+      "type": "number",
+      "label": "Dodge",
+      "min": 0,
+      "default": 0
+    },
+    "ep_passive": {
+      "type": "number",
+      "label": "EP (Purple) - Passive",
+      "default": 0
+    },
+    "ep_stuff": {
+      "type": "number",
+      "label": "EP (Purple) - Stuff",
+      "default": 0
+    },
+    "pr_passive": {
+      "type": "number",
+      "label": "PR (White) - Passive",
+      "default": 0
+    },
+    "pr_stuff": {
+      "type": "number",
+      "label": "PR (White) - Stuff",
+      "default": 0
+    },
+    "ap_passive": {
+      "type": "number",
+      "label": "AP (Black) - Passive",
+      "default": 0
+    },
+    "ap_stuff": {
+      "type": "number",
+      "label": "AP (Black) - Stuff",
+      "default": 0
+    },
+    "nego_passive": {
+      "type": "number",
+      "label": "Negotiation (Yellow) - Passive",
+      "default": 0
+    },
+    "nego_stuff": {
+      "type": "number",
+      "label": "Negotiation (Yellow) - Stuff",
+      "default": 0
+    },
+    "mana_passive": {
+      "type": "number",
+      "label": "Mana (Blue) - Passive",
+      "default": 0
+    },
+    "mana_stuff": {
+      "type": "number",
+      "label": "Mana (Blue) - Stuff",
+      "default": 0
+    },
+    "ad_passive": {
+      "type": "number",
+      "label": "AD (Red) - Passive",
+      "default": 0
+    },
+    "ad_stuff": {
+      "type": "number",
+      "label": "AD (Red) - Stuff",
+      "default": 0
+    },
+    "life_passive": {
+      "type": "number",
+      "label": "Life (Green) - Passive",
+      "default": 0
+    },
+    "life_stuff": {
+      "type": "number",
+      "label": "Life (Green) - Stuff",
+      "default": 0
+    },
+    "pp_passive": {
+      "type": "number",
+      "label": "PP (Grey) - Passive",
+      "default": 0
+    },
+    "pp_stuff": {
+      "type": "number",
+      "label": "PP (Grey) - Stuff",
+      "default": 0
+    },
+    "ls_passive": {
+      "type": "number",
+      "label": "LS (Orange) - Passive",
+      "default": 0
+    },
+    "ls_stuff": {
+      "type": "number",
+      "label": "LS (Orange) - Stuff",
+      "default": 0
+    },
+    "ini_passive": {
+      "type": "number",
+      "label": "INI (Common) - Passive",
+      "default": 0
+    },
+    "ini_stuff": {
+      "type": "number",
+      "label": "INI (Common) - Stuff",
+      "default": 0
+    },
+    "armor_base": {
+      "type": "number",
+      "label": "Armor (Base)",
+      "default": 0
+    },
+    "armor_stuff": {
+      "type": "number",
+      "label": "Armor (Stuff)",
+      "default": 0
+    },
+    "er_base": {
+      "type": "number",
+      "label": "Elemental Resistance (Base)",
+      "default": 0
+    },
+    "er_stuff": {
+      "type": "number",
+      "label": "Elemental Resistance (Stuff)",
+      "default": 0
+    },
+    "ip_general": {
+      "type": "number",
+      "label": "General IP (Base)",
+      "default": 6
+    },
+    "discipline_concrete": {
+      "type": "number",
+      "label": "Discipline: Concrete",
+      "default": 0
+    },
+    "discipline_abstract": {
+      "type": "number",
+      "label": "Discipline: Abstract",
+      "default": 0
+    },
+    "discipline_social": {
+      "type": "number",
+      "label": "Discipline: Social",
+      "default": 0
+    },
+    "sphere_physical": {
+      "type": "number",
+      "label": "Sphere: Physical",
+      "default": 0
+    },
+    "sphere_adaptability": {
+      "type": "number",
+      "label": "Sphere: Adaptability",
+      "default": 0
+    },
+    "sphere_knowledge": {
+      "type": "number",
+      "label": "Sphere: Knowledge",
+      "default": 0
+    },
+    "sphere_concentration": {
+      "type": "number",
+      "label": "Sphere: Concentration",
+      "default": 0
+    },
+    "sphere_aura": {
+      "type": "number",
+      "label": "Sphere: Aura",
+      "default": 0
+    },
+    "sphere_influence": {
+      "type": "number",
+      "label": "Sphere: Influence",
+      "default": 0
+    },
+    "stuff_hat": {
+      "type": "textarea",
+      "label": "Hat",
+      "rows": 2
+    },
+    "stuff_cloth": {
+      "type": "textarea",
+      "label": "Cloth",
+      "rows": 2
+    },
+    "stuff_jewel": {
+      "type": "textarea",
+      "label": "Magical Jewel",
+      "rows": 2
+    },
+    "stuff_hand1": {
+      "type": "textarea",
+      "label": "Hand 1",
+      "rows": 2
+    },
+    "stuff_hand2": {
+      "type": "textarea",
+      "label": "Hand 2",
+      "rows": 2
+    },
+    "stuff_other": {
+      "type": "textarea",
+      "label": "Other",
+      "rows": 2
+    },
+    "option_weapon": {
+      "type": "text",
+      "label": "Option: Weapon"
+    },
+    "option_ether": {
+      "type": "text",
+      "label": "Option: Ether"
+    },
+    "option_quantum": {
+      "type": "text",
+      "label": "Option: Quantum"
+    },
+    "option_art": {
+      "type": "text",
+      "label": "Option: Art"
+    },
+    "inventory": {
+      "type": "list",
+      "label": "Inventory",
+      "columns": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Name",
+          "flex": 2
+        },
+        {
+          "key": "ip",
+          "type": "number",
+          "label": "IP",
+          "flex": 1
+        },
+        {
+          "key": "qty",
+          "type": "number",
+          "label": "Qty",
+          "flex": 1
+        },
+        {
+          "key": "effect",
+          "type": "text",
+          "label": "Effect",
+          "flex": 3
+        }
+      ]
+    },
+    "passives_list": {
+      "type": "textarea",
+      "label": "Useful Passives List",
+      "rows": 6
+    },
+    "chest": {
+      "type": "textarea",
+      "label": "Chest (unavailable during adventure)",
+      "rows": 6
+    },
+    "notes": {
+      "type": "textarea",
+      "label": "Notes",
+      "rows": 4
+    }
+  },
+  "computed": {
+    "strength_total": {
+      "formula": "strength + meal_strength",
+      "label": "Total Strength"
+    },
+    "agility_total": {
+      "formula": "agility + meal_agility",
+      "label": "Total Agility"
+    },
+    "intelligence_total": {
+      "formula": "intelligence + meal_intelligence",
+      "label": "Total Intellect"
+    },
+    "spirit_total": {
+      "formula": "spirit + meal_spirit",
+      "label": "Total Spirit"
+    },
+    "stamina_total": {
+      "formula": "stamina + meal_stamina",
+      "label": "Total Stamina"
+    },
+    "charisma_total": {
+      "formula": "charisma + meal_charisma",
+      "label": "Total Charisma"
+    },
+    "hp_max": {
+      "formula": "10 + 5 * stamina_total + life_passive + life_stuff",
+      "label": "Max Life (HP)"
+    },
+    "mana_max": {
+      "formula": "5 + 5 * intelligence_total + mana_passive + mana_stuff",
+      "label": "Max Mana"
+    },
+    "energy_max": {
+      "formula": "agility_total",
+      "label": "Max Energy"
+    },
+    "initiative": {
+      "formula": "2 * agility_total + ini_passive + ini_stuff",
+      "label": "Initiative"
+    },
+    "encumbrance_max": {
+      "formula": "10 * stamina_total",
+      "label": "Max Encumbrance"
+    },
+    "ip_total": {
+      "formula": "ip_general + charisma_total",
+      "label": "Total Inventory Points (IP)"
+    },
+    "ad_total": {
+      "formula": "10 * strength_total + ad_passive + ad_stuff + offensive_rhythm",
+      "label": "AD Total (Red)"
+    },
+    "ad_modifier": {
+      "formula": "floor(ad_total / 10)",
+      "label": "AD Modifier (Physical Damage)"
+    },
+    "ad_remainder": {
+      "formula": "ad_total % 10",
+      "label": "AD Remainder"
+    },
+    "ap_total": {
+      "formula": "10 * intelligence_total + ap_passive + ap_stuff + offensive_rhythm",
+      "label": "AP Total (Black)"
+    },
+    "ap_modifier": {
+      "formula": "floor(ap_total / 10)",
+      "label": "AP Modifier (Elemental & Healing)"
+    },
+    "ap_remainder": {
+      "formula": "ap_total % 10",
+      "label": "AP Remainder"
+    },
+    "ls_total": {
+      "formula": "10 * luck + ls_passive + ls_stuff + offensive_rhythm",
+      "label": "LS Total (Orange)"
+    },
+    "ls_modifier": {
+      "formula": "floor(ls_total / 10)",
+      "label": "LS Modifier (Critical Strength)"
+    },
+    "pp_total": {
+      "formula": "10 * strength_total + pp_passive + pp_stuff + defensive_rhythm",
+      "label": "PP Total (Grey)"
+    },
+    "pp_modifier": {
+      "formula": "floor(pp_total / 10)",
+      "label": "PP Modifier (Physical Parry)"
+    },
+    "ep_total": {
+      "formula": "10 * spirit_total + ep_passive + ep_stuff + defensive_rhythm",
+      "label": "EP Total (Purple)"
+    },
+    "ep_modifier": {
+      "formula": "floor(ep_total / 10)",
+      "label": "EP Modifier (Elemental Parry)"
+    },
+    "pr_total": {
+      "formula": "10 * spirit_total + pr_passive + pr_stuff + defensive_rhythm",
+      "label": "PR Total (White)"
+    },
+    "pr_modifier": {
+      "formula": "floor(pr_total / 10)",
+      "label": "PR Modifier (Presence)"
+    },
+    "nego_total": {
+      "formula": "10 * charisma_total + nego_passive + nego_stuff",
+      "label": "Negotiation Total (Yellow)"
+    },
+    "nego_modifier": {
+      "formula": "floor(nego_total / 10)",
+      "label": "Negotiation Modifier"
+    },
+    "armor_total": {
+      "formula": "armor_base + armor_stuff",
+      "label": "Total Armor"
+    },
+    "physical_reduction": {
+      "formula": "floor(armor_total / 10)",
+      "label": "Physical Damage Reduction"
+    },
+    "physical_parry_reduction": {
+      "formula": "floor((armor_total + pp_total) / 10)",
+      "label": "Physical Reduction (with Parry)"
+    },
+    "er_total": {
+      "formula": "er_base + er_stuff",
+      "label": "Total Elemental Resistance"
+    },
+    "elemental_reduction": {
+      "formula": "floor(er_total / 10)",
+      "label": "Elemental Damage Reduction"
+    },
+    "elemental_parry_reduction": {
+      "formula": "floor((er_total + ep_total) / 10)",
+      "label": "Elemental Reduction (with Parry)"
+    }
+  },
+  "layout_file": "lore-and-craft.html",
+  "styles_file": "lore-and-craft.css",
+  "name_field": "character_name",
+  "validators": []
+}

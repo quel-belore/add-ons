@@ -5,7 +5,6 @@
     <!-- ==================== TAB 1: CHARACTER ==================== -->
     <g-tab title="Character">
 
-      <!-- TOP BAR: Identity + Vitals + Rhythm -->
       <header class="lac-topbar">
         <div class="box lac-identity">
           <div class="name-row">
@@ -61,14 +60,13 @@
         </div>
       </header>
 
-      <!-- RHYTHM & NEGOTIATION BAR -->
       <div class="lac-rhythm-bar">
         <div class="box lac-rhythm-box rhythm-off">
-          <span class="tiny box-title">Offensive Rhythm (1d10 → AD / AP / LS)</span>
+          <span class="tiny box-title">Offensive Rhythm (1d10 -> AD / AP / LS)</span>
           <g-field name="offensive_rhythm" label="" variant="compact" />
         </div>
         <div class="box lac-rhythm-box rhythm-def">
-          <span class="tiny box-title">Defensive Rhythm (1d10 → EP / PR / PP)</span>
+          <span class="tiny box-title">Defensive Rhythm (1d10 -> EP / PR / PP)</span>
           <g-field name="defensive_rhythm" label="" variant="compact" />
         </div>
         <div class="box lac-rhythm-box rhythm-nego">
@@ -77,10 +75,8 @@
         </div>
       </div>
 
-      <!-- MAIN 3-COLUMN DESKTOP GRID -->
       <div class="lac-page-one">
 
-        <!-- COLUMN 1: STATS & MEAL BONUSES -->
         <aside class="lac-col-stats">
           <section class="box">
             <h3 class="box-heading">Attributes</h3>
@@ -134,7 +130,7 @@
               <div class="lac-stat-row stat-lck">
                 <div class="lac-stat-name"><strong>Luck</strong><span class="micro">Crit% · +10 LS</span></div>
                 <g-field name="luck" label="" variant="compact" />
-                <span class="lac-na">—</span>
+                <span class="lac-na">-</span>
                 <span class="lac-stat-total"><g-value name="luck" /></span>
               </div>
             </div>
@@ -183,7 +179,6 @@
           </section>
         </aside>
 
-        <!-- COLUMN 2: SUBSTATS (PERSONALITY COLORS) -->
         <main class="lac-col-substats">
           <section class="box">
             <h3 class="box-heading">Personality &amp; Substats</h3>
@@ -199,7 +194,7 @@
                 <g-field name="ep_stuff" label="" variant="compact" />
                 <span class="lac-sub-tot"><g-value name="ep_total" /></span>
                 <span class="lac-sub-mod"><g-value name="ep_modifier" /></span>
-                <span class="lac-sub-rem">—</span>
+                <span class="lac-sub-rem">-</span>
               </div>
 
               <div class="lac-sub-row">
@@ -209,7 +204,7 @@
                 <g-field name="pr_stuff" label="" variant="compact" />
                 <span class="lac-sub-tot"><g-value name="pr_total" /></span>
                 <span class="lac-sub-mod"><g-value name="pr_modifier" /></span>
-                <span class="lac-sub-rem">—</span>
+                <span class="lac-sub-rem">-</span>
               </div>
 
               <div class="lac-sub-row">
@@ -229,7 +224,7 @@
                 <g-field name="nego_stuff" label="" variant="compact" />
                 <span class="lac-sub-tot"><g-value name="nego_total" /></span>
                 <span class="lac-sub-mod"><g-value name="nego_modifier" /></span>
-                <span class="lac-sub-rem">—</span>
+                <span class="lac-sub-rem">-</span>
               </div>
 
               <div class="lac-sub-row">
@@ -238,8 +233,8 @@
                 <g-field name="mana_passive" label="" variant="compact" />
                 <g-field name="mana_stuff" label="" variant="compact" />
                 <span class="lac-sub-tot"><g-value name="mana_max" /></span>
-                <span class="lac-sub-mod">—</span>
-                <span class="lac-sub-rem">—</span>
+                <span class="lac-sub-mod">-</span>
+                <span class="lac-sub-rem">-</span>
               </div>
 
               <div class="lac-sub-row">
@@ -258,8 +253,8 @@
                 <g-field name="life_passive" label="" variant="compact" />
                 <g-field name="life_stuff" label="" variant="compact" />
                 <span class="lac-sub-tot"><g-value name="hp_max" /></span>
-                <span class="lac-sub-mod">—</span>
-                <span class="lac-sub-rem">—</span>
+                <span class="lac-sub-mod">-</span>
+                <span class="lac-sub-rem">-</span>
               </div>
 
               <div class="lac-sub-row">
@@ -269,7 +264,7 @@
                 <g-field name="pp_stuff" label="" variant="compact" />
                 <span class="lac-sub-tot"><g-value name="pp_total" /></span>
                 <span class="lac-sub-mod"><g-value name="pp_modifier" /></span>
-                <span class="lac-sub-rem">—</span>
+                <span class="lac-sub-rem">-</span>
               </div>
 
               <div class="lac-sub-row">
@@ -279,7 +274,7 @@
                 <g-field name="ls_stuff" label="" variant="compact" />
                 <span class="lac-sub-tot"><g-value name="ls_total" /></span>
                 <span class="lac-sub-mod"><g-value name="ls_modifier" /></span>
-                <span class="lac-sub-rem">—</span>
+                <span class="lac-sub-rem">-</span>
               </div>
 
               <div class="lac-sub-row">
@@ -288,8 +283,8 @@
                 <g-field name="ini_passive" label="" variant="compact" />
                 <g-field name="ini_stuff" label="" variant="compact" />
                 <span class="lac-sub-tot"><g-value name="initiative" /></span>
-                <span class="lac-sub-mod">—</span>
-                <span class="lac-sub-rem">—</span>
+                <span class="lac-sub-mod">-</span>
+                <span class="lac-sub-rem">-</span>
               </div>
             </div>
           </section>
@@ -305,7 +300,6 @@
           </section>
         </main>
 
-        <!-- COLUMN 3: DISCIPLINES & SPHERES -->
         <aside class="lac-col-skills">
           <section class="box">
             <h3 class="box-heading">Disciplines</h3>

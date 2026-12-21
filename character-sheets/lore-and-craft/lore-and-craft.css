@@ -1,6 +1,4 @@
-/* Lore And Craft character sheet (Desktop layout for Grimoire)
-   Follows Grimoire's theme tokens (--bg-card, --border, --text, --text-dim,
-   --text-muted, --gold) with subtle color accents matching the Excel sheet. */
+/* Lore And Craft character sheet (Desktop layout for Grimoire) */
 
 .sheet-lac {
   display: flex;
@@ -111,12 +109,11 @@
 
 .lac-gauge-box {
   justify-content: center;
-  border-top: 3px solid var(--border);
 }
 
-.gauge-life { border-top-color: #4caf50; }
-.gauge-mana { border-top-color: #3b82f6; }
-.gauge-energy { border-top-color: #f59e0b; }
+.gauge-life { border-top: 3px solid #4caf50; }
+.gauge-mana { border-top: 3px solid #3b82f6; }
+.gauge-energy { border-top: 3px solid #f59e0b; }
 .gauge-dodge { border-top: 3px solid #06b6d4; }
 
 .lac-gauge-pair {
@@ -145,12 +142,11 @@
 .lac-rhythm-box {
   align-items: center;
   text-align: center;
-  border-left: 4px solid var(--border);
 }
 
-.rhythm-off { border-left-color: #ef4444; }
-.rhythm-def { border-left-color: #22c55e; }
-.rhythm-nego { border-left-color: #eab308; }
+.rhythm-off { border-left: 4px solid #ef4444; }
+.rhythm-def { border-left: 4px solid #22c55e; }
+.rhythm-nego { border-left: 4px solid #eab308; }
 
 .lac-rhythm-box input {
   text-align: center;
@@ -208,17 +204,16 @@
 .lac-stat-row {
   padding: 5px 6px;
   border-radius: 6px;
-  border-left: 3px solid var(--border);
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--bg-card);
 }
 
-.stat-str { border-left-color: #ef4444; }
-.stat-agi { border-left-color: #22c55e; }
-.stat-int { border-left-color: #3b82f6; }
-.stat-sta { border-left-color: #f97316; }
-.stat-spi { border-left-color: #a855f7; }
-.stat-cha { border-left-color: #ec4899; }
-.stat-lck { border-left-color: #0ea5e9; }
+.stat-str { border-left: 3px solid #ef4444; }
+.stat-agi { border-left: 3px solid #22c55e; }
+.stat-int { border-left: 3px solid #3b82f6; }
+.stat-sta { border-left: 3px solid #f97316; }
+.stat-spi { border-left: 3px solid #a855f7; }
+.stat-cha { border-left: 3px solid #ec4899; }
+.stat-lck { border-left: 3px solid #0ea5e9; }
 
 .lac-stat-name {
   display: flex;
@@ -332,7 +327,7 @@
 
 .lac-sub-row {
   padding: 3px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 1px solid var(--border);
 }
 
 .lac-sub-row input {
@@ -406,8 +401,7 @@
   align-items: center;
   padding: 4px 6px;
   border-radius: 6px;
-  border-left: 3px solid var(--border);
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--bg-card);
 }
 
 .lac-kv-label {
@@ -421,12 +415,12 @@
   font-weight: 700;
 }
 
-.sp-phys { border-left-color: #ef4444; }
-.sp-adap { border-left-color: #22c55e; }
-.sp-know { border-left-color: #3b82f6; }
-.sp-conc { border-left-color: #9ca3af; }
-.sp-aura { border-left-color: #f97316; }
-.sp-infl { border-left-color: #ec4899; }
+.sp-phys { border-left: 3px solid #ef4444; }
+.sp-adap { border-left: 3px solid #22c55e; }
+.sp-know { border-left: 3px solid #3b82f6; }
+.sp-conc { border-left: 3px solid #9ca3af; }
+.sp-aura { border-left: 3px solid #f97316; }
+.sp-infl { border-left: 3px solid #ec4899; }
 
 /* --- page two: gear & inventory -------------------------------------------- */
 

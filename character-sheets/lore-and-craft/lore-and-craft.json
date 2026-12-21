@@ -48,7 +48,7 @@
           "label": "Symbol"
         },
         "hidden_roll": {
-          "type": "boolean",
+          "type": "checkbox",
           "label": "Hidden Roll (Jet caché)"
         },
         "description": {

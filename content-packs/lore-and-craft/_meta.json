@@ -1,6 +1,6 @@
 {
-  "pack_id": "lore-and-craft-core",
-  "schema_id": "lore-and_craft",
+  "pack_id": "lore-and-craft",
+  "schema_id": "lore-and-craft",
   "name": "Lore And Craft Core Pack",
   "version": "1.0.0",
   "description": "Core rules and conditions for the Lore And Craft system: tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, meal bonuses, defense/parry, inventory management (IP/Encumbrance), and stackable conditions (Poison, Burning, Madness).",

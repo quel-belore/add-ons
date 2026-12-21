@@ -7,6 +7,61 @@
   "system": "Lore And Craft",
   "description": "Lore And Craft character sheet for Grimoire featuring tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, and inventory management (IP/Encumbrance).",
   "author": "Custom",
+  "content_types": {
+    "skill": {
+      "label": "Skill",
+      "label_plural": "Skills",
+      "identity_field": "name",
+      "sort_default": [
+        "discipline",
+        "sphere",
+        "name"
+      ],
+      "search_fields": [
+        "name",
+        "sphere",
+        "discipline",
+        "description",
+        "specialties"
+      ],
+      "filter_fields": [
+        "discipline",
+        "sphere",
+        "hidden_roll"
+      ],
+      "compact_display": "{symbol} {name} ({sphere} - {discipline})",
+      "fields": {
+        "name": {
+          "type": "text",
+          "label": "Name"
+        },
+        "sphere": {
+          "type": "text",
+          "label": "Sphere"
+        },
+        "discipline": {
+          "type": "text",
+          "label": "Discipline"
+        },
+        "symbol": {
+          "type": "text",
+          "label": "Symbol"
+        },
+        "hidden_roll": {
+          "type": "boolean",
+          "label": "Hidden Roll (Jet caché)"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        },
+        "specialties": {
+          "type": "list",
+          "label": "Specialties"
+        }
+      }
+    }
+  },
   "fields": {
     "character_name": {
       "type": "text",
@@ -414,147 +469,141 @@
       "rows": 4
     },
     "skills_physical": {
-      "type": "list",
+      "type": "content_list",
       "label": "Compétences : Physique (♃)",
-      "columns": [
-        {
-          "key": "name",
+      "content_type": "skill",
+      "allow_freeform": true,
+      "per_entry_fields": {
+        "specialty": {
           "type": "text",
-          "label": "Compétence",
-          "flex": 2
+          "label": "Spécialité"
         },
-        {
-          "key": "specialty",
-          "type": "text",
-          "label": "Spécialité",
-          "flex": 2
-        },
-        {
-          "key": "level",
+        "level": {
           "type": "number",
           "label": "Niv.",
-          "flex": 1
+          "min": 0,
+          "default": 0
         }
+      },
+      "display_columns": [
+        "discipline",
+        "sphere",
+        "hidden_roll"
       ]
     },
     "skills_adaptability": {
-      "type": "list",
+      "type": "content_list",
       "label": "Compétences : Adaptabilité (🗝)",
-      "columns": [
-        {
-          "key": "name",
+      "content_type": "skill",
+      "allow_freeform": true,
+      "per_entry_fields": {
+        "specialty": {
           "type": "text",
-          "label": "Compétence",
-          "flex": 2
+          "label": "Spécialité"
         },
-        {
-          "key": "specialty",
-          "type": "text",
-          "label": "Spécialité",
-          "flex": 2
-        },
-        {
-          "key": "level",
+        "level": {
           "type": "number",
           "label": "Niv.",
-          "flex": 1
+          "min": 0,
+          "default": 0
         }
+      },
+      "display_columns": [
+        "discipline",
+        "sphere",
+        "hidden_roll"
       ]
     },
     "skills_knowledge": {
-      "type": "list",
+      "type": "content_list",
       "label": "Compétences : Connaissance (🕮)",
-      "columns": [
-        {
-          "key": "name",
+      "content_type": "skill",
+      "allow_freeform": true,
+      "per_entry_fields": {
+        "specialty": {
           "type": "text",
-          "label": "Compétence",
-          "flex": 2
+          "label": "Spécialité"
         },
-        {
-          "key": "specialty",
-          "type": "text",
-          "label": "Spécialité",
-          "flex": 2
-        },
-        {
-          "key": "level",
+        "level": {
           "type": "number",
           "label": "Niv.",
-          "flex": 1
+          "min": 0,
+          "default": 0
         }
+      },
+      "display_columns": [
+        "discipline",
+        "sphere",
+        "hidden_roll"
       ]
     },
     "skills_concentration": {
-      "type": "list",
+      "type": "content_list",
       "label": "Compétences : Concentration (👁)",
-      "columns": [
-        {
-          "key": "name",
+      "content_type": "skill",
+      "allow_freeform": true,
+      "per_entry_fields": {
+        "specialty": {
           "type": "text",
-          "label": "Compétence",
-          "flex": 2
+          "label": "Spécialité"
         },
-        {
-          "key": "specialty",
-          "type": "text",
-          "label": "Spécialité",
-          "flex": 2
-        },
-        {
-          "key": "level",
+        "level": {
           "type": "number",
           "label": "Niv.",
-          "flex": 1
+          "min": 0,
+          "default": 0
         }
+      },
+      "display_columns": [
+        "discipline",
+        "sphere",
+        "hidden_roll"
       ]
     },
     "skills_aura": {
-      "type": "list",
+      "type": "content_list",
       "label": "Compétences : Aura (🜻)",
-      "columns": [
-        {
-          "key": "name",
+      "content_type": "skill",
+      "allow_freeform": true,
+      "per_entry_fields": {
+        "specialty": {
           "type": "text",
-          "label": "Compétence",
-          "flex": 2
+          "label": "Spécialité"
         },
-        {
-          "key": "specialty",
-          "type": "text",
-          "label": "Spécialité",
-          "flex": 2
-        },
-        {
-          "key": "level",
+        "level": {
           "type": "number",
           "label": "Niv.",
-          "flex": 1
+          "min": 0,
+          "default": 0
         }
+      },
+      "display_columns": [
+        "discipline",
+        "sphere",
+        "hidden_roll"
       ]
     },
     "skills_influence": {
-      "type": "list",
+      "type": "content_list",
       "label": "Compétences : Influence (♫)",
-      "columns": [
-        {
-          "key": "name",
+      "content_type": "skill",
+      "allow_freeform": true,
+      "per_entry_fields": {
+        "specialty": {
           "type": "text",
-          "label": "Compétence",
-          "flex": 2
+          "label": "Spécialité"
         },
-        {
-          "key": "specialty",
-          "type": "text",
-          "label": "Spécialité",
-          "flex": 2
-        },
-        {
-          "key": "level",
+        "level": {
           "type": "number",
           "label": "Niv.",
-          "flex": 1
+          "min": 0,
+          "default": 0
         }
+      },
+      "display_columns": [
+        "discipline",
+        "sphere",
+        "hidden_roll"
       ]
     }
   },

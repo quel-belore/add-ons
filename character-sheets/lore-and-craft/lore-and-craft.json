@@ -412,6 +412,150 @@
       "type": "textarea",
       "label": "Notes",
       "rows": 4
+    },
+    "skills_physical": {
+      "type": "list",
+      "label": "Compétences : Physique (♃)",
+      "columns": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Compétence",
+          "flex": 2
+        },
+        {
+          "key": "specialty",
+          "type": "text",
+          "label": "Spécialité",
+          "flex": 2
+        },
+        {
+          "key": "level",
+          "type": "number",
+          "label": "Niv.",
+          "flex": 1
+        }
+      ]
+    },
+    "skills_adaptability": {
+      "type": "list",
+      "label": "Compétences : Adaptabilité (🗝)",
+      "columns": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Compétence",
+          "flex": 2
+        },
+        {
+          "key": "specialty",
+          "type": "text",
+          "label": "Spécialité",
+          "flex": 2
+        },
+        {
+          "key": "level",
+          "type": "number",
+          "label": "Niv.",
+          "flex": 1
+        }
+      ]
+    },
+    "skills_knowledge": {
+      "type": "list",
+      "label": "Compétences : Connaissance (🕮)",
+      "columns": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Compétence",
+          "flex": 2
+        },
+        {
+          "key": "specialty",
+          "type": "text",
+          "label": "Spécialité",
+          "flex": 2
+        },
+        {
+          "key": "level",
+          "type": "number",
+          "label": "Niv.",
+          "flex": 1
+        }
+      ]
+    },
+    "skills_concentration": {
+      "type": "list",
+      "label": "Compétences : Concentration (👁)",
+      "columns": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Compétence",
+          "flex": 2
+        },
+        {
+          "key": "specialty",
+          "type": "text",
+          "label": "Spécialité",
+          "flex": 2
+        },
+        {
+          "key": "level",
+          "type": "number",
+          "label": "Niv.",
+          "flex": 1
+        }
+      ]
+    },
+    "skills_aura": {
+      "type": "list",
+      "label": "Compétences : Aura (🜻)",
+      "columns": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Compétence",
+          "flex": 2
+        },
+        {
+          "key": "specialty",
+          "type": "text",
+          "label": "Spécialité",
+          "flex": 2
+        },
+        {
+          "key": "level",
+          "type": "number",
+          "label": "Niv.",
+          "flex": 1
+        }
+      ]
+    },
+    "skills_influence": {
+      "type": "list",
+      "label": "Compétences : Influence (♫)",
+      "columns": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Compétence",
+          "flex": 2
+        },
+        {
+          "key": "specialty",
+          "type": "text",
+          "label": "Spécialité",
+          "flex": 2
+        },
+        {
+          "key": "level",
+          "type": "number",
+          "label": "Niv.",
+          "flex": 1
+        }
+      ]
     }
   },
   "computed": {

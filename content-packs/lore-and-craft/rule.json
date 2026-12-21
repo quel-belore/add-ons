@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "attributes",
+    "name": "Attributes & Meal Bonuses",
+    "category": "Core Mechanics",
+    "tag": "Stats",
+    "description": "Your character has seven attributes: Strength, Agility, Intellect, Stamina, Spirit, Charisma, and Luck. Temporary bonuses from meals are added to the base attribute (except Luck) to form the Total attribute used in substat and vital formulas:\n• Strength: +10 AD, +10 PP\n• Agility: +2 Initiative, +1 Max Energy\n• Intellect: +10 AP, +5 Max Mana\n• Stamina: +10 Max Encumbrance, +5 Max Life (HP)\n• Spirit: +10 EP, +10 PR\n• Charisma: +10 Negotiation, +1 Total IP\n• Luck: Crit% and +10 LS"
+  },
+  {
+    "_id": "vitals",
+    "name": "Vitals & Initiative",
+    "category": "Core Mechanics",
+    "tag": "Gauges",
+    "description": "Derived maximums and turn order:\n• Max Life (HP) = 10 + (5 × Total Stamina) + Life Passive + Life Stuff\n• Max Mana = 5 + (5 × Total Intellect) + Mana Passive + Mana Stuff\n• Max Energy = Total Agility\n• Initiative = (2 × Total Agility) + INI Passive + INI Stuff"
+  },
+  {
+    "_id": "tier-10-substats",
+    "name": "Tier-10 Substats (Modifiers & Remainders)",
+    "category": "Substats",
+    "tag": "Colors",
+    "description": "Each personality color corresponds to a substat calculated as (10 × Attribute) + Passive + Stuff (+ Rhythm when applicable). Every 10 full points grant +1 to the substat Modifier:\n• Modifier = floor(Total / 10)\n• Remainder = Total % 10 (tracked for AD and AP)\nColors: Purple (EP - Elemental Parry), White (PR - Presence), Black (AP - Elemental & Healing), Yellow (Negotiation), Blue (Mana), Red (AD - Physical Damage), Green (Life), Grey (PP - Physical Parry), Orange (LS - Critical Strength), Common (INI - Initiative)."
+  },
+  {
+    "_id": "rhythm",
+    "name": "Offensive & Defensive Rhythm",
+    "category": "Combat",
+    "tag": "Rhythm",
+    "description": "Rhythm dice dynamically boost your combat substats:\n• Offensive Rhythm (1d10): added to AD (Red), AP (Black), and LS (Orange).\n• Defensive Rhythm (1d10): added to EP (Purple), PR (White), and PP (Grey)."
+  },
+  {
+    "_id": "defense-and-parry",
+    "name": "Defense, Reduction & Parry",
+    "category": "Combat",
+    "tag": "Defense",
+    "description": "Damage reduction is calculated in tiers of 10 from Armor or Elemental Resistance (Base + Stuff):\n• Physical Damage Reduction = floor(Total Armor / 10)\n• Physical Reduction (with Parry) = floor((Total Armor + PP Total) / 10)\n• Elemental Damage Reduction = floor(Total ER / 10)\n• Elemental Reduction (with Parry) = floor((Total ER + EP Total) / 10)"
+  },
+  {
+    "_id": "disciplines-and-spheres",
+    "name": "Disciplines & Spheres",
+    "category": "Skills",
+    "tag": "Progression",
+    "description": "Characters specialize in three Disciplines (Concrete, Abstract, Social) and six Spheres/Skills (Physical, Adaptability, Knowledge, Concentration, Aura, Influence)."
+  },
+  {
+    "_id": "inventory-ip-encumbrance",
+    "name": "Inventory Points (IP) & Encumbrance",
+    "category": "Equipment",
+    "tag": "Inventory",
+    "description": "Carried gear is tracked using two limits:\n• Total IP = General IP (default 6) + Total Charisma\n• Max Encumbrance = 10 × Total Stamina\nItems stored in the Chest are unavailable during an adventure."
+  },
+  {
+    "_id": "equipped-gear-and-options",
+    "name": "Equipped Gear (Stuff) & Options",
+    "category": "Equipment",
+    "tag": "Gear",
+    "description": "Active equipment is organized into six slots: Hat, Cloth, Magical Jewel, Hand 1, Hand 2, and Other. Characters also track four specialization options: Weapon, Ether, Quantum, and Art."
+  }
+]

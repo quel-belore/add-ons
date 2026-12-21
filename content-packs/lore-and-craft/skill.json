@@ -1,0 +1,437 @@
+[
+  {
+    "_id": "physique-resistance",
+    "name": "Résistance",
+    "sphere": "Physique",
+    "discipline": "Concret",
+    "symbol": "♃",
+    "hidden_roll": false,
+    "description": "Aussi bien sur le long terme que pour résister à un coup.",
+    "specialties": [
+      "Choc",
+      "Effort",
+      "Toxine"
+    ]
+  },
+  {
+    "_id": "physique-puissance",
+    "name": "Puissance",
+    "sphere": "Physique",
+    "discipline": "Concret",
+    "symbol": "♃",
+    "hidden_roll": false,
+    "description": "La puissance pure de tes muscles.",
+    "specialties": [
+      "Démolition",
+      "Saut"
+    ]
+  },
+  {
+    "_id": "physique-labeur",
+    "name": "Labeur",
+    "sphere": "Physique",
+    "discipline": "Concret",
+    "symbol": "♃",
+    "hidden_roll": false,
+    "description": "Met en avant un dur labeur.",
+    "specialties": [
+      "Mine",
+      "Bûcheron",
+      "Forge",
+      "Agriculture"
+    ]
+  },
+  {
+    "_id": "physique-souplesse",
+    "name": "Souplesse",
+    "sphere": "Physique",
+    "discipline": "Concret",
+    "symbol": "♃",
+    "hidden_roll": false,
+    "description": "La souplesse est importante à entraîner.",
+    "specialties": [
+      "Acrobatie",
+      "Équilibre"
+    ]
+  },
+  {
+    "_id": "physique-equitation",
+    "name": "Équitation",
+    "sphere": "Physique",
+    "discipline": "Concret",
+    "symbol": "♃",
+    "hidden_roll": false,
+    "description": "Pour savoir monter des animaux. Les spécialités représentent les animaux.",
+    "specialties": [
+      "Amphibie (Gecko, grenouille, etc.)",
+      "Terrestre (Cheval, cerf, etc.)",
+      "Volante (Griffon, dragon, etc.)"
+    ]
+  },
+  {
+    "_id": "adaptabilite-finesse",
+    "name": "Finesse",
+    "sphere": "Adaptabilité",
+    "discipline": "Concret",
+    "symbol": "🗝",
+    "hidden_roll": false,
+    "description": "Représente la discrétion ou le crochetage.",
+    "specialties": [
+      "Discrétion (Sert à se cacher soi)",
+      "Crochetage",
+      "Dissimulation (Sert à cacher autrui / autre chose)"
+    ]
+  },
+  {
+    "_id": "adaptabilite-survie",
+    "name": "Survie",
+    "sphere": "Adaptabilité",
+    "discipline": "Concret",
+    "symbol": "🗝",
+    "hidden_roll": false,
+    "description": "Trouver des ingrédients dans la nature, préparer les camps.",
+    "specialties": [
+      "Camping",
+      "Chasse",
+      "Cueillette",
+      "Dépeçage"
+    ]
+  },
+  {
+    "_id": "adaptabilite-ouvrage",
+    "name": "Ouvrage",
+    "sphere": "Adaptabilité",
+    "discipline": "Concret",
+    "symbol": "🗝",
+    "hidden_roll": false,
+    "description": "Réaliser avec habileté différentes œuvres.",
+    "specialties": [
+      "Ingéniosité",
+      "Herboristerie",
+      "Tanner",
+      "Couture"
+    ]
+  },
+  {
+    "_id": "adaptabilite-pilotage",
+    "name": "Pilotage",
+    "sphere": "Adaptabilité",
+    "discipline": "Concret",
+    "symbol": "🗝",
+    "hidden_roll": false,
+    "description": "Représente le pilotage.",
+    "specialties": [
+      "Bateau",
+      "Véhicule terrestre",
+      "Véhicule volant"
+    ]
+  },
+  {
+    "_id": "adaptabilite-outil",
+    "name": "Outil",
+    "sphere": "Adaptabilité",
+    "discipline": "Concret",
+    "symbol": "🗝",
+    "hidden_roll": false,
+    "description": "L'ensemble des outils souvent utilisés dans les métiers.",
+    "specialties": [
+      "Orfèvrerie",
+      "Canne à pêche",
+      "Filet à insecte"
+    ]
+  },
+  {
+    "_id": "connaissance-ether",
+    "name": "Éther",
+    "sphere": "Connaissance",
+    "discipline": "Abstrait",
+    "symbol": "🕮",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": [
+      "Arcane",
+      "Enchantement",
+      "Runomancie",
+      "Nécromancie",
+      "Théomancie"
+    ]
+  },
+  {
+    "_id": "connaissance-quantos",
+    "name": "Quantos",
+    "sphere": "Connaissance",
+    "discipline": "Abstrait",
+    "symbol": "🕮",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": [
+      "Pacte",
+      "Entropie",
+      "Fusion (Les fusions sont les enchantements quantiques)",
+      "Thanatomancie"
+    ]
+  },
+  {
+    "_id": "connaissance-astreon",
+    "name": "Astreon",
+    "sphere": "Connaissance",
+    "discipline": "Abstrait",
+    "symbol": "🕮",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": []
+  },
+  {
+    "_id": "connaissance-naturalisme",
+    "name": "Naturalisme",
+    "sphere": "Connaissance",
+    "discipline": "Abstrait",
+    "symbol": "🕮",
+    "hidden_roll": false,
+    "description": "Apprendre de la nature pour comprendre les écosystèmes et savoir reconnaître un aliment comestible.",
+    "specialties": [
+      "Salubrité",
+      "Infusion"
+    ]
+  },
+  {
+    "_id": "connaissance-mythologie",
+    "name": "Mythologie",
+    "sphere": "Connaissance",
+    "discipline": "Abstrait",
+    "symbol": "🕮",
+    "hidden_roll": false,
+    "description": "Les connaissances divines.",
+    "specialties": [
+      "Écrit Saint"
+    ]
+  },
+  {
+    "_id": "connaissance-noblesse",
+    "name": "Noblesse",
+    "sphere": "Connaissance",
+    "discipline": "Abstrait",
+    "symbol": "🕮",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": [
+      "Lignée"
+    ]
+  },
+  {
+    "_id": "connaissance-science",
+    "name": "Science",
+    "sphere": "Connaissance",
+    "discipline": "Abstrait",
+    "symbol": "🕮",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": [
+      "Alchimie",
+      "Physique"
+    ]
+  },
+  {
+    "_id": "connaissance-geologie",
+    "name": "Géologie",
+    "sphere": "Connaissance",
+    "discipline": "Abstrait",
+    "symbol": "🕮",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": [
+      "Recherche de veine",
+      "Pierre précieuse"
+    ]
+  },
+  {
+    "_id": "concentration-perception",
+    "name": "Perception",
+    "sphere": "Concentration",
+    "discipline": "Abstrait",
+    "symbol": "👁",
+    "hidden_roll": true,
+    "description": "Jet caché.",
+    "specialties": [
+      "Observation",
+      "Investigation",
+      "Recherche végétale (Utile pour la recherche de toute végétation dans un environnement)"
+    ]
+  },
+  {
+    "_id": "concentration-ressenti",
+    "name": "Ressenti",
+    "sphere": "Concentration",
+    "discipline": "Abstrait",
+    "symbol": "👁",
+    "hidden_roll": true,
+    "description": "Jet caché.",
+    "specialties": [
+      "Mauvais pressentiment",
+      "Bon pressentiment"
+    ]
+  },
+  {
+    "_id": "concentration-sagesse",
+    "name": "Sagesse",
+    "sphere": "Concentration",
+    "discipline": "Abstrait",
+    "symbol": "👁",
+    "hidden_roll": false,
+    "description": "La sagesse permet de se focaliser sur le rationnel.",
+    "specialties": [
+      "Résilience (Dédié à la gestion du stress, de la douleur psychologique, ou de la pression)",
+      "Maîtrise de soi (Dédié à la capacité de s'abstraire de l'environnement extérieur ; représente aussi la capacité de méditer)"
+    ]
+  },
+  {
+    "_id": "concentration-memoire",
+    "name": "Mémoire",
+    "sphere": "Concentration",
+    "discipline": "Abstrait",
+    "symbol": "👁",
+    "hidden_roll": false,
+    "description": "La mémoire sert à se remémorer des choses.",
+    "specialties": [
+      "Mémorisation",
+      "Souvenir"
+    ]
+  },
+  {
+    "_id": "aura-mobilisation",
+    "name": "Mobilisation",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "hidden_roll": false,
+    "description": "La mobilisation en Aura permet d'entraîner un groupe dans une action.",
+    "specialties": []
+  },
+  {
+    "_id": "aura-assertion",
+    "name": "Assertion (Aura)",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "hidden_roll": false,
+    "description": "L'assertion en Aura permet de recentrer les sentiments des gens dans une direction que vous pensez fondamentalement être bonne.",
+    "specialties": [
+      "Rassurer",
+      "Conviction"
+    ]
+  },
+  {
+    "_id": "aura-manipulation",
+    "name": "Manipulation (Aura)",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": []
+  },
+  {
+    "_id": "aura-intimidation",
+    "name": "Intimidation (Aura)",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "hidden_roll": false,
+    "description": "L'intimidation en Aura permet d'effrayer un groupe par les mots et les peurs.",
+    "specialties": [
+      "Horreur (Vous racontez les horreurs de ce monde pour effrayer)"
+    ]
+  },
+  {
+    "_id": "aura-seduction",
+    "name": "Séduction (Aura)",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": []
+  },
+  {
+    "_id": "aura-art",
+    "name": "Art",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": [
+      "Chant",
+      "Danse",
+      "Prestidigitation"
+    ]
+  },
+  {
+    "_id": "influence-marchandage",
+    "name": "Marchandage",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": []
+  },
+  {
+    "_id": "influence-assertion",
+    "name": "Assertion (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": [
+      "Entraide",
+      "Plaidoirie"
+    ]
+  },
+  {
+    "_id": "influence-manipulation",
+    "name": "Manipulation (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": []
+  },
+  {
+    "_id": "influence-intimidation",
+    "name": "Intimidation (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "hidden_roll": false,
+    "description": "L'intimidation en Influence permet d'effrayer une personne par les mots et les peurs.",
+    "specialties": [
+      "Hiérarchique (Si vous vous faites passer ou êtes quelqu'un de plus haut dans la hiérarchie)",
+      "Dangerosité (Vous faites comprendre votre dangerosité)"
+    ]
+  },
+  {
+    "_id": "influence-seduction",
+    "name": "Séduction (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": [
+      "Charnel"
+    ]
+  },
+  {
+    "_id": "influence-hypnose",
+    "name": "Hypnose",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "hidden_roll": false,
+    "description": "",
+    "specialties": []
+  }
+]

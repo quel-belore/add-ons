@@ -484,3 +484,51 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* --- page three: skills & specialties -------------------------------------- */
+
+.lac-skills-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lac-disc-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lac-sphere-block {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lac-sphere-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.lac-sphere-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.lac-sphere-score {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.lac-sphere-score strong {
+  color: var(--gold);
+  font-size: 13px;
+}

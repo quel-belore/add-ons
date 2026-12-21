@@ -1,0 +1,17 @@
+[
+  {
+    "_id": "poison",
+    "name": "Poison (Poisoned)",
+    "description": "Cumulative condition measured in stacks.\n• At the end of your turn: take 1 HP of damage for every 10 stacks of Poison (rounded down).\n• Immediately after taking this damage, remove 10 stacks of Poison (minimum 0)."
+  },
+  {
+    "_id": "burn",
+    "name": "Burn (Burning)",
+    "description": "Cumulative condition measured in stacks.\n• Each time you perform an Action (excluding Free Actions): take 1 HP of damage for every 10 stacks of Burn (rounded down).\n• Immediately after taking this damage, remove 10 stacks of Burn (minimum 0)."
+  },
+  {
+    "_id": "madness",
+    "name": "Madness (Folie)",
+    "description": "Cumulative condition measured in stacks.\n• At the start of your turn: roll 1d6.\n• If the result is less than or equal to your current Madness stacks, you skip your turn and lose Madness stacks equal to the result rolled on the d6 (minimum 0)."
+  }
+]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-21T20:07:00Z",
+  "generated": "2026-12-21T22:30:56Z",
   "sheets": [
     {
       "id": "basic-fantasy",
@@ -200,7 +200,7 @@
       "name": "Lore And Craft",
       "version": "1.0.0",
       "path": "character-sheets/lore-and-craft/lore-and-craft.json",
-      "sha256": "cb7170b0ea93efd3fbc26afdfba5bc870a6f0d54b26d72c829ec86fe4a4e6aee",
+      "sha256": "024a2923ff2deb26f2f992703daa54e748c2ff4b71e953094ab870483d63d166",
       "custom_layout": true,
       "custom_mobile_layout": false,
       "field_count": 82,

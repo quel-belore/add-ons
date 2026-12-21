@@ -57,7 +57,15 @@
         },
         "specialties": {
           "type": "list",
-          "label": "Specialties"
+          "label": "Specialties",
+          "columns": [
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Specialty",
+              "flex": 1
+            }
+          ]
         }
       }
     }

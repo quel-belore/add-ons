@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-07T23:39:10Z",
+  "generated": "2026-12-21T09:29:01Z",
   "sheets": [
     {
       "id": "basic-fantasy",
@@ -194,6 +194,24 @@
       "description": "An unofficial crawler sheet for the Dungeon Crawler Carl Roleplaying Game: five stats enhanced and unenhanced, health in tenths, evade and damage resistance totals, mana, buffs and attacks, the hotlist and gear slots, skills, inventory, pet and mount, and sponsors, plus a catalog tab that picks races, classes, deities, skills, spells, gear and achievements from an installed content pack. Structure only - bring the rules from your book. Not affiliated with or endorsed by Renegade Game Studios or Matt Dinniman.",
       "author": "hunter-read",
       "homepage": "https://renegadegamestudios.com/dungeon-crawler-carl/"
+    },
+    {
+      "id": "lore-and-craft",
+      "name": "Lore And Craft",
+      "version": "1.0.0",
+      "path": "character-sheets/lore-and-craft/lore-and-craft.json",
+      "sha256": "8f85735fbfa21755ef997d2e83268333b14d5fba04ce2599448cfc82cc0b573c",
+      "custom_layout": true,
+      "custom_mobile_layout": false,
+      "field_count": 76,
+      "layout_path": "character-sheets/lore-and-craft/lore-and-craft.html",
+      "layout_sha256": "cefdf83605b11f83c47a332137d8b326154a790d7622cd8f1e101165e6e0eecb",
+      "styles_path": "character-sheets/lore-and-craft/lore-and-craft.css",
+      "styles_sha256": "1e5a1a4b74277dc1e84d690e050dfd48689266e517a4b4b67b5719e39a70e311",
+      "system": "Lore And Craft",
+      "description": "Lore And Craft character sheet for Grimoire featuring tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, and inventory management (IP/Encumbrance).",
+      "author": "Custom",
+      "grimoire_min_version": "1.10.0"
     },
     {
       "id": "pathfinder-1e",

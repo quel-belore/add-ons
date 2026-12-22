@@ -140,43 +140,6 @@
             <h3 class="box-heading">Special Meal Bonus</h3>
             <g-field name="meal_bonus_notes" label="" />
           </section>
-
-          <section class="box">
-            <h3 class="box-heading">Defense &amp; Encumbrance</h3>
-            <div class="lac-def-table">
-              <div class="lac-def-head">
-                <span>Type</span><span>Base</span><span>Stuff</span><span>Red.</span><span>Parry</span>
-              </div>
-              <div class="lac-def-row">
-                <span class="lac-def-name">Armor</span>
-                <g-field name="armor_base" label="" variant="compact" />
-                <g-field name="armor_stuff" label="" variant="compact" />
-                <span class="lac-def-val"><g-value name="physical_reduction" /></span>
-                <span class="lac-def-val parry"><g-value name="physical_parry_reduction" /></span>
-              </div>
-              <div class="lac-def-row">
-                <span class="lac-def-name">Elem. Res.</span>
-                <g-field name="er_base" label="" variant="compact" />
-                <g-field name="er_stuff" label="" variant="compact" />
-                <span class="lac-def-val"><g-value name="elemental_reduction" /></span>
-                <span class="lac-def-val parry"><g-value name="elemental_parry_reduction" /></span>
-              </div>
-            </div>
-            <div class="lac-cap-row">
-              <div class="lac-cap-item">
-                <span class="tiny">General IP (Base)</span>
-                <g-field name="ip_general" label="" variant="compact" />
-              </div>
-              <div class="lac-cap-item">
-                <span class="tiny">Total IP</span>
-                <span class="big-sm"><g-value name="ip_total" /></span>
-              </div>
-              <div class="lac-cap-item">
-                <span class="tiny">Max Encumbrance</span>
-                <span class="big-sm"><g-value name="encumbrance_max" /></span>
-              </div>
-            </div>
-          </section>
         </aside>
 
         <main class="lac-col-substats">
@@ -292,6 +255,43 @@
 
         <aside class="lac-col-skills">
           <section class="box">
+            <h3 class="box-heading">Defense &amp; Encumbrance</h3>
+            <div class="lac-def-table">
+              <div class="lac-def-head">
+                <span>Type</span><span>Base</span><span>Stuff</span><span>Red.</span><span>Parry</span>
+              </div>
+              <div class="lac-def-row">
+                <span class="lac-def-name">Armor</span>
+                <g-field name="armor_base" label="" variant="compact" />
+                <g-field name="armor_stuff" label="" variant="compact" />
+                <span class="lac-def-val"><g-value name="physical_reduction" /></span>
+                <span class="lac-def-val parry"><g-value name="physical_parry_reduction" /></span>
+              </div>
+              <div class="lac-def-row">
+                <span class="lac-def-name">Elem. Res.</span>
+                <g-field name="er_base" label="" variant="compact" />
+                <g-field name="er_stuff" label="" variant="compact" />
+                <span class="lac-def-val"><g-value name="elemental_reduction" /></span>
+                <span class="lac-def-val parry"><g-value name="elemental_parry_reduction" /></span>
+              </div>
+            </div>
+            <div class="lac-cap-row">
+              <div class="lac-cap-item">
+                <span class="tiny">General IP (Base)</span>
+                <g-field name="ip_general" label="" variant="compact" />
+              </div>
+              <div class="lac-cap-item">
+                <span class="tiny">Total IP</span>
+                <span class="big-sm"><g-value name="ip_total" /></span>
+              </div>
+              <div class="lac-cap-item">
+                <span class="tiny">Max Encumbrance</span>
+                <span class="big-sm"><g-value name="encumbrance_max" /></span>
+              </div>
+            </div>
+          </section>
+
+          <section class="box">
             <h3 class="box-heading">Disciplines</h3>
             <div class="lac-kv-list">
               <div class="lac-kv-row"><span class="lac-kv-label">Concrete</span><g-field name="discipline_concrete" label="" variant="compact" /></div>
@@ -299,76 +299,77 @@
               <div class="lac-kv-row"><span class="lac-kv-label">Social</span><g-field name="discipline_social" label="" variant="compact" /></div>
             </div>
           </section>
-
-          <section class="box">
-            <h3 class="box-heading">Spheres &amp; Skills</h3>
-            <div class="lac-spheres-accordion">
-
-              <details class="lac-sphere-details sp-phys" open>
-                <summary class="lac-sphere-summary">
-                  <span>♃ Physical</span>
-                  <g-field name="sphere_physical" label="" variant="compact" />
-                </summary>
-                <div class="lac-sphere-body">
-                  <g-field name="skills_physical" label="" />
-                </div>
-              </details>
-
-              <details class="lac-sphere-details sp-adap">
-                <summary class="lac-sphere-summary">
-                  <span>🗝 Adaptability</span>
-                  <g-field name="sphere_adaptability" label="" variant="compact" />
-                </summary>
-                <div class="lac-sphere-body">
-                  <g-field name="skills_adaptability" label="" />
-                </div>
-              </details>
-
-              <details class="lac-sphere-details sp-know">
-                <summary class="lac-sphere-summary">
-                  <span>🕮 Knowledge</span>
-                  <g-field name="sphere_knowledge" label="" variant="compact" />
-                </summary>
-                <div class="lac-sphere-body">
-                  <g-field name="skills_knowledge" label="" />
-                </div>
-              </details>
-
-              <details class="lac-sphere-details sp-conc">
-                <summary class="lac-sphere-summary">
-                  <span>👁 Concentration</span>
-                  <g-field name="sphere_concentration" label="" variant="compact" />
-                </summary>
-                <div class="lac-sphere-body">
-                  <g-field name="skills_concentration" label="" />
-                </div>
-              </details>
-
-              <details class="lac-sphere-details sp-aura">
-                <summary class="lac-sphere-summary">
-                  <span>🜻 Aura</span>
-                  <g-field name="sphere_aura" label="" variant="compact" />
-                </summary>
-                <div class="lac-sphere-body">
-                  <g-field name="skills_aura" label="" />
-                </div>
-              </details>
-
-              <details class="lac-sphere-details sp-infl">
-                <summary class="lac-sphere-summary">
-                  <span>♫ Influence</span>
-                  <g-field name="sphere_influence" label="" variant="compact" />
-                </summary>
-                <div class="lac-sphere-body">
-                  <g-field name="skills_influence" label="" />
-                </div>
-              </details>
-
-            </div>
-          </section>
         </aside>
 
       </div>
+
+      <!-- FULL-WIDTH 6-COLUMN SPHERES & SKILLS BAR -->
+      <section class="box lac-spheres-bar">
+        <h3 class="box-heading">Spheres &amp; Skills</h3>
+        <div class="lac-spheres-grid">
+
+          <details class="lac-sphere-details sp-phys" open>
+            <summary class="lac-sphere-summary">
+              <span>♃ Physical</span>
+              <g-field name="sphere_physical" label="" variant="compact" />
+            </summary>
+            <div class="lac-sphere-body">
+              <g-field name="skills_physical" label="" />
+            </div>
+          </details>
+
+          <details class="lac-sphere-details sp-adap" open>
+            <summary class="lac-sphere-summary">
+              <span>🗝 Adaptability</span>
+              <g-field name="sphere_adaptability" label="" variant="compact" />
+            </summary>
+            <div class="lac-sphere-body">
+              <g-field name="skills_adaptability" label="" />
+            </div>
+          </details>
+
+          <details class="lac-sphere-details sp-know" open>
+            <summary class="lac-sphere-summary">
+              <span>🕮 Knowledge</span>
+              <g-field name="sphere_knowledge" label="" variant="compact" />
+            </summary>
+            <div class="lac-sphere-body">
+              <g-field name="skills_knowledge" label="" />
+            </div>
+          </details>
+
+          <details class="lac-sphere-details sp-conc" open>
+            <summary class="lac-sphere-summary">
+              <span>👁 Concentration</span>
+              <g-field name="sphere_concentration" label="" variant="compact" />
+            </summary>
+            <div class="lac-sphere-body">
+              <g-field name="skills_concentration" label="" />
+            </div>
+          </details>
+
+          <details class="lac-sphere-details sp-aura" open>
+            <summary class="lac-sphere-summary">
+              <span>🜻 Aura</span>
+              <g-field name="sphere_aura" label="" variant="compact" />
+            </summary>
+            <div class="lac-sphere-body">
+              <g-field name="skills_aura" label="" />
+            </div>
+          </details>
+
+          <details class="lac-sphere-details sp-infl" open>
+            <summary class="lac-sphere-summary">
+              <span>♫ Influence</span>
+              <g-field name="sphere_influence" label="" variant="compact" />
+            </summary>
+            <div class="lac-sphere-body">
+              <g-field name="skills_influence" label="" />
+            </div>
+          </details>
+
+        </div>
+      </section>
     </g-tab>
 
     <!-- ==================== TAB 2: STUFF & INVENTORY ==================== -->

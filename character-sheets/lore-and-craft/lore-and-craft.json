@@ -49,17 +49,23 @@
         },
         "hidden_roll": {
           "type": "checkbox",
-          "label": "Hidden Roll (Jet caché)"
+          "label": "Hidden Roll"
         },
         "description": {
           "type": "textarea",
           "label": "Description"
         },
         "specialties": {
-          "type": "content_list",
+          "type": "list",
           "label": "Specialties",
-          "content_type": "specialty",
-          "allow_freeform": true
+          "columns": [
+            {
+              "key": "value",
+              "type": "text",
+              "label": "Specialty",
+              "flex": 1
+            }
+          ]
         }
       }
     },
@@ -85,6 +91,9 @@
         "sphere",
         "skill"
       ],
+      "filter_depends": {
+        "skill": "sphere"
+      },
       "compact_display": "{symbol} {name} ({skill})",
       "fields": {
         "name": {
@@ -528,6 +537,7 @@
       "type": "content_list",
       "label": "Physical Skills (♃)",
       "content_type": "skill",
+      "entry_note": "entry.sphere",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -537,22 +547,16 @@
           "default": 0
         },
         "specialty": {
-          "type": "content_ref",
-          "label": "Specialty",
-          "content_type": "specialty",
-          "allow_freeform": true
+          "type": "text",
+          "label": "Specialty"
         }
-      },
-      "display_columns": [
-        "sphere",
-        "discipline",
-        "hidden_roll"
-      ]
+      }
     },
     "skills_adaptability": {
       "type": "content_list",
       "label": "Adaptability Skills (🗝)",
       "content_type": "skill",
+      "entry_note": "entry.sphere",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -562,22 +566,16 @@
           "default": 0
         },
         "specialty": {
-          "type": "content_ref",
-          "label": "Specialty",
-          "content_type": "specialty",
-          "allow_freeform": true
+          "type": "text",
+          "label": "Specialty"
         }
-      },
-      "display_columns": [
-        "sphere",
-        "discipline",
-        "hidden_roll"
-      ]
+      }
     },
     "skills_knowledge": {
       "type": "content_list",
       "label": "Knowledge Skills (🕮)",
       "content_type": "skill",
+      "entry_note": "entry.sphere",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -587,22 +585,16 @@
           "default": 0
         },
         "specialty": {
-          "type": "content_ref",
-          "label": "Specialty",
-          "content_type": "specialty",
-          "allow_freeform": true
+          "type": "text",
+          "label": "Specialty"
         }
-      },
-      "display_columns": [
-        "sphere",
-        "discipline",
-        "hidden_roll"
-      ]
+      }
     },
     "skills_concentration": {
       "type": "content_list",
       "label": "Concentration Skills (👁)",
       "content_type": "skill",
+      "entry_note": "entry.sphere",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -612,22 +604,16 @@
           "default": 0
         },
         "specialty": {
-          "type": "content_ref",
-          "label": "Specialty",
-          "content_type": "specialty",
-          "allow_freeform": true
+          "type": "text",
+          "label": "Specialty"
         }
-      },
-      "display_columns": [
-        "sphere",
-        "discipline",
-        "hidden_roll"
-      ]
+      }
     },
     "skills_aura": {
       "type": "content_list",
       "label": "Aura Skills (🜻)",
       "content_type": "skill",
+      "entry_note": "entry.sphere",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -637,22 +623,16 @@
           "default": 0
         },
         "specialty": {
-          "type": "content_ref",
-          "label": "Specialty",
-          "content_type": "specialty",
-          "allow_freeform": true
+          "type": "text",
+          "label": "Specialty"
         }
-      },
-      "display_columns": [
-        "sphere",
-        "discipline",
-        "hidden_roll"
-      ]
+      }
     },
     "skills_influence": {
       "type": "content_list",
       "label": "Influence Skills (♫)",
       "content_type": "skill",
+      "entry_note": "entry.sphere",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -662,17 +642,10 @@
           "default": 0
         },
         "specialty": {
-          "type": "content_ref",
-          "label": "Specialty",
-          "content_type": "specialty",
-          "allow_freeform": true
+          "type": "text",
+          "label": "Specialty"
         }
-      },
-      "display_columns": [
-        "sphere",
-        "discipline",
-        "hidden_roll"
-      ]
+      }
     },
     "options_notes": {
       "type": "textarea",

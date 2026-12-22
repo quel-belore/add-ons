@@ -159,7 +159,7 @@
 
 .lac-page-one {
   display: grid;
-  grid-template-columns: minmax(300px, 1.05fr) minmax(420px, 1.55fr) minmax(200px, 0.75fr);
+  grid-template-columns: minmax(290px, 1fr) minmax(420px, 1.5fr) minmax(260px, 0.95fr);
   gap: 10px;
   align-items: start;
 }
@@ -422,7 +422,57 @@
 .sp-aura { border-left: 3px solid #f97316; }
 .sp-infl { border-left: 3px solid #ec4899; }
 
-/* --- page two: gear & inventory -------------------------------------------- */
+/* --- full-width 6-column spheres & skills bar (tab 1) ---------------------- */
+
+.lac-spheres-bar {
+  margin-top: 2px;
+}
+
+.lac-spheres-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  align-items: start;
+}
+
+.lac-sphere-details {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-card);
+  padding: 6px;
+  min-width: 0;
+}
+
+.lac-sphere-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 52px;
+  gap: 6px;
+  align-items: center;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  list-style: none;
+}
+
+.lac-sphere-summary::-webkit-details-marker {
+  display: none;
+}
+
+.lac-sphere-summary input {
+  text-align: center;
+  padding: 3px;
+  font-weight: 700;
+}
+
+.lac-sphere-body {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* --- page two: stuff & inventory ------------------------------------------- */
 
 .lac-page-two {
   display: grid;
@@ -458,7 +508,21 @@
   gap: 8px;
 }
 
+/* --- tab 3: options & spells ----------------------------------------------- */
+
+.lac-options-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
 /* --- responsive fallback --------------------------------------------------- */
+
+@media (max-width: 1280px) {
+  .lac-spheres-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 
 @media (max-width: 1180px) {
   .lac-topbar {
@@ -480,58 +544,8 @@
   .lac-page-one,
   .lac-page-two,
   .lac-two-up,
-  .lac-options-grid {
+  .lac-options-grid,
+  .lac-spheres-grid {
     grid-template-columns: minmax(0, 1fr);
   }
-}
-
-
-/* --- inline sphere accordions (tab 1) -------------------------------------- */
-
-.lac-spheres-accordion {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.lac-sphere-details {
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background: var(--bg-card);
-  padding: 4px 6px;
-}
-
-.lac-sphere-summary {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 60px;
-  gap: 8px;
-  align-items: center;
-  cursor: pointer;
-  font-size: 12px;
-  font-weight: 700;
-  list-style: none;
-}
-
-.lac-sphere-summary::-webkit-details-marker {
-  display: none;
-}
-
-.lac-sphere-summary input {
-  text-align: center;
-  padding: 3px;
-  font-weight: 700;
-}
-
-.lac-sphere-body {
-  margin-top: 6px;
-  padding-top: 6px;
-  border-top: 1px solid var(--border);
-}
-
-/* --- tab 3: options & spells ----------------------------------------------- */
-
-.lac-options-tab {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
 }

@@ -1,20 +1,126 @@
 {
   "pack_id": "lore-and-craft",
   "schema_id": "lore-and-craft",
-  "name": "Lore And Craft",
+  "name": "Lore And Craft Core Pack",
+  "version": "1.0.0",
+  "description": "Core rules and conditions for the Lore And Craft system: tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, meal bonuses, defense/parry, inventory management (IP/Encumbrance), and stackable conditions (Poison, Burning, Madness).",
+  "license": "Lore And Craft Permissive License",
+  "attribution": "Lore And Craft system rules and conditions.",
+  "source": "homebrew",
   "content_types": {
+    "condition": {
+      "label": "Condition",
+      "label_plural": "Conditions",
+      "identity_field": "name",
+      "sort_default": [
+        "name"
+      ],
+      "search_fields": [
+        "name",
+        "description"
+      ],
+      "filter_fields": [],
+      "compact_display": "{name}",
+      "fields": {
+        "name": {
+          "type": "text",
+          "label": "Name"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        }
+      }
+    },
+    "rule": {
+      "label": "Rule",
+      "label_plural": "Rules",
+      "identity_field": "name",
+      "sort_default": [
+        "category",
+        "name"
+      ],
+      "search_fields": [
+        "name",
+        "category",
+        "description"
+      ],
+      "filter_fields": [
+        "category",
+        "tag"
+      ],
+      "compact_display": "{name} ({category})",
+      "fields": {
+        "name": {
+          "type": "text",
+          "label": "Name"
+        },
+        "category": {
+          "type": "text",
+          "label": "Category"
+        },
+        "tag": {
+          "type": "text",
+          "label": "Tag"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        }
+      }
+    },
     "specialty": {
       "label": "Specialty",
       "label_plural": "Specialties",
       "identity_field": "name",
+      "sort_default": [
+        "discipline",
+        "sphere",
+        "skill",
+        "name"
+      ],
+      "search_fields": [
+        "name",
+        "skill",
+        "sphere",
+        "discipline",
+        "description"
+      ],
+      "filter_fields": [
+        "discipline",
+        "sphere",
+        "skill"
+      ],
+      "compact_display": "{symbol} {name} ({skill})",
       "fields": {
-        "name": { "type": "text", "label": "Name" },
-        "skill_id": { "type": "text", "label": "Skill ID" },
-        "skill": { "type": "text", "label": "Skill" },
-        "sphere": { "type": "text", "label": "Sphere" },
-        "discipline": { "type": "text", "label": "Discipline" },
-        "symbol": { "type": "text", "label": "Symbol" },
-        "description": { "type": "textarea", "label": "Description" }
+        "name": {
+          "type": "text",
+          "label": "Name"
+        },
+        "skill_id": {
+          "type": "text",
+          "label": "Skill ID"
+        },
+        "skill": {
+          "type": "text",
+          "label": "Skill"
+        },
+        "sphere": {
+          "type": "text",
+          "label": "Sphere"
+        },
+        "discipline": {
+          "type": "text",
+          "label": "Discipline"
+        },
+        "symbol": {
+          "type": "text",
+          "label": "Symbol"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        }
       }
     }
   }

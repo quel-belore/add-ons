@@ -161,117 +161,69 @@
     "passives_list": { "type": "textarea", "label": "Useful Passives List", "rows": 6 },
     "chest": { "type": "textarea", "label": "Chest (unavailable during adventure)", "rows": 6 },
     "notes": { "type": "textarea", "label": "Notes", "rows": 4 },
-    "skills_physical": {
+    "entries_physical": {
       "type": "content_list",
-      "label": "Physical Skills",
+      "label": "Physical Skills & Specialties",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 }
-      }
-    },
-    "specialties_physical": {
-      "type": "content_list",
-      "label": "Physical Specialties",
-      "content_type": "specialty",
-      "allow_freeform": true,
-      "per_entry_fields": {
+        "check": { "type": "number", "label": "Check", "default": 0 },
         "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
       }
     },
-    "skills_adaptability": {
+    "entries_adaptability": {
       "type": "content_list",
-      "label": "Adaptability Skills",
+      "label": "Adaptability Skills & Specialties",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 }
-      }
-    },
-    "specialties_adaptability": {
-      "type": "content_list",
-      "label": "Adaptability Specialties",
-      "content_type": "specialty",
-      "allow_freeform": true,
-      "per_entry_fields": {
+        "check": { "type": "number", "label": "Check", "default": 0 },
         "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
       }
     },
-    "skills_knowledge": {
+    "entries_knowledge": {
       "type": "content_list",
-      "label": "Knowledge Skills",
+      "label": "Knowledge Skills & Specialties",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 }
-      }
-    },
-    "specialties_knowledge": {
-      "type": "content_list",
-      "label": "Knowledge Specialties",
-      "content_type": "specialty",
-      "allow_freeform": true,
-      "per_entry_fields": {
+        "check": { "type": "number", "label": "Check", "default": 0 },
         "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
       }
     },
-    "skills_concentration": {
+    "entries_concentration": {
       "type": "content_list",
-      "label": "Concentration Skills",
+      "label": "Concentration Skills & Specialties",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 }
-      }
-    },
-    "specialties_concentration": {
-      "type": "content_list",
-      "label": "Concentration Specialties",
-      "content_type": "specialty",
-      "allow_freeform": true,
-      "per_entry_fields": {
+        "check": { "type": "number", "label": "Check", "default": 0 },
         "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
       }
     },
-    "skills_aura": {
+    "entries_aura": {
       "type": "content_list",
-      "label": "Aura Skills",
+      "label": "Aura Skills & Specialties",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 }
-      }
-    },
-    "specialties_aura": {
-      "type": "content_list",
-      "label": "Aura Specialties",
-      "content_type": "specialty",
-      "allow_freeform": true,
-      "per_entry_fields": {
+        "check": { "type": "number", "label": "Check", "default": 0 },
         "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
       }
     },
-    "skills_influence": {
+    "entries_influence": {
       "type": "content_list",
-      "label": "Influence Skills",
+      "label": "Influence Skills & Specialties",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 }
-      }
-    },
-    "specialties_influence": {
-      "type": "content_list",
-      "label": "Influence Specialties",
-      "content_type": "specialty",
-      "allow_freeform": true,
-      "per_entry_fields": {
+        "check": { "type": "number", "label": "Check", "default": 0 },
         "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
       }
     },

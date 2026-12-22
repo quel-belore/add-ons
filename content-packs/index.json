@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/content-pack-index.schema.json",
   "version": 1,
-  "generated": "2026-12-22T08:01:12+00:00",
+  "generated": "2026-12-22T08:21:11+00:00",
   "packs": [
     {
       "pack_id": "dnd-5e-srd",
@@ -375,8 +375,8 @@
         {
           "name": "skill.json",
           "path": "content-packs/lore-and-craft/skill.json",
-          "sha256": "422769dbac10100b98e31f7296f0e6a147017418da18ab1164fb37eb3b953234",
-          "bytes": 10157
+          "sha256": "6361e7479239145723a4da258f6a310a5bab61d5fc2428fae02e48424967767b",
+          "bytes": 10158
         },
         {
           "name": "specialty.json",

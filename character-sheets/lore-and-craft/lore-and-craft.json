@@ -528,9 +528,6 @@
       "type": "content_list",
       "label": "Physical Skills (♃)",
       "content_type": "skill",
-      "filter": {
-        "sphere": "Physical"
-      },
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -547,6 +544,7 @@
         }
       },
       "display_columns": [
+        "sphere",
         "discipline",
         "hidden_roll"
       ]
@@ -555,9 +553,6 @@
       "type": "content_list",
       "label": "Adaptability Skills (🗝)",
       "content_type": "skill",
-      "filter": {
-        "sphere": "Adaptability"
-      },
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -574,6 +569,7 @@
         }
       },
       "display_columns": [
+        "sphere",
         "discipline",
         "hidden_roll"
       ]
@@ -582,9 +578,6 @@
       "type": "content_list",
       "label": "Knowledge Skills (🕮)",
       "content_type": "skill",
-      "filter": {
-        "sphere": "Knowledge"
-      },
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -601,6 +594,7 @@
         }
       },
       "display_columns": [
+        "sphere",
         "discipline",
         "hidden_roll"
       ]
@@ -609,9 +603,6 @@
       "type": "content_list",
       "label": "Concentration Skills (👁)",
       "content_type": "skill",
-      "filter": {
-        "sphere": "Concentration"
-      },
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -628,6 +619,7 @@
         }
       },
       "display_columns": [
+        "sphere",
         "discipline",
         "hidden_roll"
       ]
@@ -636,9 +628,6 @@
       "type": "content_list",
       "label": "Aura Skills (🜻)",
       "content_type": "skill",
-      "filter": {
-        "sphere": "Aura"
-      },
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -655,6 +644,7 @@
         }
       },
       "display_columns": [
+        "sphere",
         "discipline",
         "hidden_roll"
       ]
@@ -663,9 +653,6 @@
       "type": "content_list",
       "label": "Influence Skills (♫)",
       "content_type": "skill",
-      "filter": {
-        "sphere": "Influence"
-      },
       "allow_freeform": true,
       "per_entry_fields": {
         "level": {
@@ -682,6 +669,7 @@
         }
       },
       "display_columns": [
+        "sphere",
         "discipline",
         "hidden_roll"
       ]

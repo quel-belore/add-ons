@@ -485,50 +485,53 @@
   }
 }
 
-/* --- page three: skills & specialties -------------------------------------- */
 
-.lac-skills-tab {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
+/* --- inline sphere accordions (tab 1) -------------------------------------- */
 
-.lac-disc-group {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.lac-sphere-block {
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 8px 10px;
-  background: var(--bg-card);
+.lac-spheres-accordion {
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
 
-.lac-sphere-header {
-  display: flex;
-  justify-content: space-between;
+.lac-sphere-details {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg-card);
+  padding: 4px 6px;
+}
+
+.lac-sphere-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 60px;
+  gap: 8px;
   align-items: center;
-  padding-bottom: 4px;
-  border-bottom: 1px solid var(--border);
-}
-
-.lac-sphere-title {
-  font-size: 13px;
+  cursor: pointer;
+  font-size: 12px;
   font-weight: 700;
-  color: var(--text);
+  list-style: none;
 }
 
-.lac-sphere-score {
-  font-size: 11px;
-  color: var(--text-muted);
+.lac-sphere-summary::-webkit-details-marker {
+  display: none;
 }
 
-.lac-sphere-score strong {
-  color: var(--gold);
-  font-size: 13px;
+.lac-sphere-summary input {
+  text-align: center;
+  padding: 3px;
+  font-weight: 700;
+}
+
+.lac-sphere-body {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+/* --- tab 3: options & spells ----------------------------------------------- */
+
+.lac-options-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }

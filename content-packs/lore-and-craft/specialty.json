@@ -1,0 +1,682 @@
+[
+  {
+    "_id": "physique-resistance-shock",
+    "name": "Shock",
+    "skill_id": "physique-resistance",
+    "skill": "Resistance",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-resistance-exertion",
+    "name": "Exertion",
+    "skill_id": "physique-resistance",
+    "skill": "Resistance",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-resistance-toxin",
+    "name": "Toxin",
+    "skill_id": "physique-resistance",
+    "skill": "Resistance",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-puissance-demolition",
+    "name": "Demolition",
+    "skill_id": "physique-puissance",
+    "skill": "Power",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-puissance-jump",
+    "name": "Jump",
+    "skill_id": "physique-puissance",
+    "skill": "Power",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-labeur-mining",
+    "name": "Mining",
+    "skill_id": "physique-labeur",
+    "skill": "Labor",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-labeur-logging",
+    "name": "Logging",
+    "skill_id": "physique-labeur",
+    "skill": "Labor",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-labeur-smithing",
+    "name": "Smithing",
+    "skill_id": "physique-labeur",
+    "skill": "Labor",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-labeur-agriculture",
+    "name": "Agriculture",
+    "skill_id": "physique-labeur",
+    "skill": "Labor",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-souplesse-acrobatics",
+    "name": "Acrobatics",
+    "skill_id": "physique-souplesse",
+    "skill": "Flexibility",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-souplesse-balance",
+    "name": "Balance",
+    "skill_id": "physique-souplesse",
+    "skill": "Flexibility",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": ""
+  },
+  {
+    "_id": "physique-equitation-amphibious",
+    "name": "Amphibious",
+    "skill_id": "physique-equitation",
+    "skill": "Riding",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": "Gecko, frog, etc."
+  },
+  {
+    "_id": "physique-equitation-terrestrial",
+    "name": "Terrestrial",
+    "skill_id": "physique-equitation",
+    "skill": "Riding",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": "Horse, deer, etc."
+  },
+  {
+    "_id": "physique-equitation-flying",
+    "name": "Flying",
+    "skill_id": "physique-equitation",
+    "skill": "Riding",
+    "sphere": "Physical",
+    "discipline": "Concrete",
+    "symbol": "♃",
+    "description": "Griffin, dragon, etc."
+  },
+  {
+    "_id": "adaptabilite-finesse-stealth",
+    "name": "Stealth",
+    "skill_id": "adaptabilite-finesse",
+    "skill": "Finesse",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": "Used to hide yourself"
+  },
+  {
+    "_id": "adaptabilite-finesse-lockpicking",
+    "name": "Lockpicking",
+    "skill_id": "adaptabilite-finesse",
+    "skill": "Finesse",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-finesse-concealment",
+    "name": "Concealment",
+    "skill_id": "adaptabilite-finesse",
+    "skill": "Finesse",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": "Used to hide others / something else"
+  },
+  {
+    "_id": "adaptabilite-survie-camping",
+    "name": "Camping",
+    "skill_id": "adaptabilite-survie",
+    "skill": "Survival",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-survie-hunting",
+    "name": "Hunting",
+    "skill_id": "adaptabilite-survie",
+    "skill": "Survival",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-survie-foraging",
+    "name": "Foraging",
+    "skill_id": "adaptabilite-survie",
+    "skill": "Survival",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-survie-skinning",
+    "name": "Skinning",
+    "skill_id": "adaptabilite-survie",
+    "skill": "Survival",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-ouvrage-ingenuity",
+    "name": "Ingenuity",
+    "skill_id": "adaptabilite-ouvrage",
+    "skill": "Craftwork",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-ouvrage-herbalism",
+    "name": "Herbalism",
+    "skill_id": "adaptabilite-ouvrage",
+    "skill": "Craftwork",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-ouvrage-tanning",
+    "name": "Tanning",
+    "skill_id": "adaptabilite-ouvrage",
+    "skill": "Craftwork",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-ouvrage-tailoring",
+    "name": "Tailoring",
+    "skill_id": "adaptabilite-ouvrage",
+    "skill": "Craftwork",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-pilotage-boat",
+    "name": "Boat",
+    "skill_id": "adaptabilite-pilotage",
+    "skill": "Piloting",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-pilotage-land-vehicle",
+    "name": "Land vehicle",
+    "skill_id": "adaptabilite-pilotage",
+    "skill": "Piloting",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-pilotage-flying-vehicle",
+    "name": "Flying vehicle",
+    "skill_id": "adaptabilite-pilotage",
+    "skill": "Piloting",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-outil-goldsmithing",
+    "name": "Goldsmithing",
+    "skill_id": "adaptabilite-outil",
+    "skill": "Tool",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-outil-fishing-rod",
+    "name": "Fishing rod",
+    "skill_id": "adaptabilite-outil",
+    "skill": "Tool",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "adaptabilite-outil-insect-net",
+    "name": "Insect net",
+    "skill_id": "adaptabilite-outil",
+    "skill": "Tool",
+    "sphere": "Adaptability",
+    "discipline": "Concrete",
+    "symbol": "🗝",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-ether-arcane",
+    "name": "Arcane",
+    "skill_id": "connaissance-ether",
+    "skill": "Ether",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-ether-enchantment",
+    "name": "Enchantment",
+    "skill_id": "connaissance-ether",
+    "skill": "Ether",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-ether-runemancy",
+    "name": "Runemancy",
+    "skill_id": "connaissance-ether",
+    "skill": "Ether",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-ether-necromancy",
+    "name": "Necromancy",
+    "skill_id": "connaissance-ether",
+    "skill": "Ether",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-ether-theomancy",
+    "name": "Theomancy",
+    "skill_id": "connaissance-ether",
+    "skill": "Ether",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-quantos-pact",
+    "name": "Pact",
+    "skill_id": "connaissance-quantos",
+    "skill": "Quantos",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-quantos-entropy",
+    "name": "Entropy",
+    "skill_id": "connaissance-quantos",
+    "skill": "Quantos",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-quantos-fusion",
+    "name": "Fusion",
+    "skill_id": "connaissance-quantos",
+    "skill": "Quantos",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": "Fusions are quantum enchantments"
+  },
+  {
+    "_id": "connaissance-quantos-thanatomancy",
+    "name": "Thanatomancy",
+    "skill_id": "connaissance-quantos",
+    "skill": "Quantos",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-naturalisme-salubrity",
+    "name": "Salubrity",
+    "skill_id": "connaissance-naturalisme",
+    "skill": "Naturalism",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-naturalisme-infusion",
+    "name": "Infusion",
+    "skill_id": "connaissance-naturalisme",
+    "skill": "Naturalism",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-mythologie-sacred-scripture",
+    "name": "Sacred Scripture",
+    "skill_id": "connaissance-mythologie",
+    "skill": "Mythology",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-noblesse-lineage",
+    "name": "Lineage",
+    "skill_id": "connaissance-noblesse",
+    "skill": "Nobility",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-science-alchemy",
+    "name": "Alchemy",
+    "skill_id": "connaissance-science",
+    "skill": "Science",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-science-physics",
+    "name": "Physics",
+    "skill_id": "connaissance-science",
+    "skill": "Science",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-geologie-vein-prospecting",
+    "name": "Vein prospecting",
+    "skill_id": "connaissance-geologie",
+    "skill": "Geology",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "connaissance-geologie-gemstone",
+    "name": "Gemstone",
+    "skill_id": "connaissance-geologie",
+    "skill": "Geology",
+    "sphere": "Knowledge",
+    "discipline": "Abstract",
+    "symbol": "🕮",
+    "description": ""
+  },
+  {
+    "_id": "concentration-perception-observation",
+    "name": "Observation",
+    "skill_id": "concentration-perception",
+    "skill": "Perception",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": ""
+  },
+  {
+    "_id": "concentration-perception-investigation",
+    "name": "Investigation",
+    "skill_id": "concentration-perception",
+    "skill": "Perception",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": ""
+  },
+  {
+    "_id": "concentration-perception-plant-search",
+    "name": "Plant search",
+    "skill_id": "concentration-perception",
+    "skill": "Perception",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": "Useful for finding any vegetation in an environment"
+  },
+  {
+    "_id": "concentration-ressenti-bad-omen",
+    "name": "Bad omen",
+    "skill_id": "concentration-ressenti",
+    "skill": "Sense",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": ""
+  },
+  {
+    "_id": "concentration-ressenti-good-omen",
+    "name": "Good omen",
+    "skill_id": "concentration-ressenti",
+    "skill": "Sense",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": ""
+  },
+  {
+    "_id": "concentration-sagesse-resilience",
+    "name": "Resilience",
+    "skill_id": "concentration-sagesse",
+    "skill": "Wisdom",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": "Dedicated to managing stress, psychological pain, or pressure"
+  },
+  {
+    "_id": "concentration-sagesse-self-control",
+    "name": "Self-control",
+    "skill_id": "concentration-sagesse",
+    "skill": "Wisdom",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": "Dedicated to tuning out external surroundings; also represents meditation"
+  },
+  {
+    "_id": "concentration-memoire-memorization",
+    "name": "Memorization",
+    "skill_id": "concentration-memoire",
+    "skill": "Memory",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": ""
+  },
+  {
+    "_id": "concentration-memoire-recollection",
+    "name": "Recollection",
+    "skill_id": "concentration-memoire",
+    "skill": "Memory",
+    "sphere": "Concentration",
+    "discipline": "Abstract",
+    "symbol": "👁",
+    "description": ""
+  },
+  {
+    "_id": "aura-assertion-reassure",
+    "name": "Reassure",
+    "skill_id": "aura-assertion",
+    "skill": "Assertion (Aura)",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "description": ""
+  },
+  {
+    "_id": "aura-assertion-conviction",
+    "name": "Conviction",
+    "skill_id": "aura-assertion",
+    "skill": "Assertion (Aura)",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "description": ""
+  },
+  {
+    "_id": "aura-intimidation-horror",
+    "name": "Horror",
+    "skill_id": "aura-intimidation",
+    "skill": "Intimidation (Aura)",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "description": "You recount the horrors of this world to frighten"
+  },
+  {
+    "_id": "aura-art-singing",
+    "name": "Singing",
+    "skill_id": "aura-art",
+    "skill": "Art",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "description": ""
+  },
+  {
+    "_id": "aura-art-dance",
+    "name": "Dance",
+    "skill_id": "aura-art",
+    "skill": "Art",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "description": ""
+  },
+  {
+    "_id": "aura-art-sleight-of-hand",
+    "name": "Sleight of hand",
+    "skill_id": "aura-art",
+    "skill": "Art",
+    "sphere": "Aura",
+    "discipline": "Social",
+    "symbol": "🜻",
+    "description": ""
+  },
+  {
+    "_id": "influence-assertion-mutual-aid",
+    "name": "Mutual aid",
+    "skill_id": "influence-assertion",
+    "skill": "Assertion (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "description": ""
+  },
+  {
+    "_id": "influence-assertion-pleading",
+    "name": "Pleading",
+    "skill_id": "influence-assertion",
+    "skill": "Assertion (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "description": ""
+  },
+  {
+    "_id": "influence-intimidation-hierarchical",
+    "name": "Hierarchical",
+    "skill_id": "influence-intimidation",
+    "skill": "Intimidation (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "description": "If you pose as or are someone higher in the hierarchy"
+  },
+  {
+    "_id": "influence-intimidation-dangerosity",
+    "name": "Dangerosity",
+    "skill_id": "influence-intimidation",
+    "skill": "Intimidation (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "description": "You make your danger clear"
+  },
+  {
+    "_id": "influence-seduction-carnal",
+    "name": "Carnal",
+    "skill_id": "influence-seduction",
+    "skill": "Seduction (Influence)",
+    "sphere": "Influence",
+    "discipline": "Social",
+    "symbol": "♫",
+    "description": ""
+  }
+]

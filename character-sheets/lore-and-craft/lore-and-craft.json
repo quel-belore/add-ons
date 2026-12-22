@@ -37,42 +37,6 @@
         "hidden_roll": { "type": "checkbox", "label": "Hidden Roll" },
         "description": { "type": "textarea", "label": "Description" }
       }
-    },
-    "specialty": {
-      "label": "Specialty",
-      "label_plural": "Specialties",
-      "identity_field": "name",
-      "sort_default": [
-        "discipline",
-        "sphere",
-        "skill",
-        "name"
-      ],
-      "search_fields": [
-        "name",
-        "skill",
-        "sphere",
-        "discipline",
-        "description"
-      ],
-      "filter_fields": [
-        "discipline",
-        "sphere",
-        "skill"
-      ],
-      "filter_depends": {
-        "skill": "sphere"
-      },
-      "compact_display": "{symbol} {name} ({skill})",
-      "fields": {
-        "name": { "type": "text", "label": "Name" },
-        "skill_id": { "type": "text", "label": "Skill ID" },
-        "skill": { "type": "text", "label": "Skill" },
-        "sphere": { "type": "text", "label": "Sphere" },
-        "discipline": { "type": "text", "label": "Discipline" },
-        "symbol": { "type": "text", "label": "Symbol" },
-        "description": { "type": "textarea", "label": "Description" }
-      }
     }
   },
   "fields": {
@@ -163,69 +127,99 @@
     "notes": { "type": "textarea", "label": "Notes", "rows": 4 },
     "entries_physical": {
       "type": "content_list",
-      "label": "Physical Skills & Specialties",
+      "label": "Physical Skills",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 },
-        "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
+        "check": { "type": "number", "label": "Check", "default": 0 }
       }
+    },
+    "specialties_physical": {
+      "type": "textarea",
+      "label": "Physical Specialties",
+      "placeholder": "e.g. Shock +2, Exertion +1...",
+      "rows": 2
     },
     "entries_adaptability": {
       "type": "content_list",
-      "label": "Adaptability Skills & Specialties",
+      "label": "Adaptability Skills",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 },
-        "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
+        "check": { "type": "number", "label": "Check", "default": 0 }
       }
+    },
+    "specialties_adaptability": {
+      "type": "textarea",
+      "label": "Adaptability Specialties",
+      "placeholder": "e.g. Stealth +2, Lockpicking +1...",
+      "rows": 2
     },
     "entries_knowledge": {
       "type": "content_list",
-      "label": "Knowledge Skills & Specialties",
+      "label": "Knowledge Skills",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 },
-        "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
+        "check": { "type": "number", "label": "Check", "default": 0 }
       }
+    },
+    "specialties_knowledge": {
+      "type": "textarea",
+      "label": "Knowledge Specialties",
+      "placeholder": "e.g. Arcane +2, Alchemy +1...",
+      "rows": 2
     },
     "entries_concentration": {
       "type": "content_list",
-      "label": "Concentration Skills & Specialties",
+      "label": "Concentration Skills",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 },
-        "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
+        "check": { "type": "number", "label": "Check", "default": 0 }
       }
+    },
+    "specialties_concentration": {
+      "type": "textarea",
+      "label": "Concentration Specialties",
+      "placeholder": "e.g. Observation +2, Investigation +1...",
+      "rows": 2
     },
     "entries_aura": {
       "type": "content_list",
-      "label": "Aura Skills & Specialties",
+      "label": "Aura Skills",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 },
-        "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
+        "check": { "type": "number", "label": "Check", "default": 0 }
       }
+    },
+    "specialties_aura": {
+      "type": "textarea",
+      "label": "Aura Specialties",
+      "placeholder": "e.g. Reassure +2, Singing +1...",
+      "rows": 2
     },
     "entries_influence": {
       "type": "content_list",
-      "label": "Influence Skills & Specialties",
+      "label": "Influence Skills",
       "content_type": "skill",
       "allow_freeform": true,
       "per_entry_fields": {
         "level": { "type": "number", "label": "Lv.", "min": 0, "default": 0 },
-        "check": { "type": "number", "label": "Check", "default": 0 },
-        "crit_bonus": { "type": "number", "label": "Crit %", "default": 0 }
+        "check": { "type": "number", "label": "Check", "default": 0 }
       }
+    },
+    "specialties_influence": {
+      "type": "textarea",
+      "label": "Influence Specialties",
+      "placeholder": "e.g. Pleading +2, Carnal +1...",
+      "rows": 2
     },
     "options_notes": { "type": "textarea", "label": "Options & Spells Notes", "rows": 6 }
   },

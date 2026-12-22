@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/content-pack-index.schema.json",
   "version": 1,
-  "generated": "2026-12-21T22:30:56+00:00",
+  "generated": "2026-12-22T08:01:12+00:00",
   "packs": [
     {
       "pack_id": "dnd-5e-srd",
@@ -377,13 +377,20 @@
           "path": "content-packs/lore-and-craft/skill.json",
           "sha256": "422769dbac10100b98e31f7296f0e6a147017418da18ab1164fb37eb3b953234",
           "bytes": 10157
+        },
+        {
+          "name": "specialty.json",
+          "path": "content-packs/lore-and-craft/specialty.json",
+          "sha256": "38b0535c19014e5f0505e964383560a18bf72031e4f3a33ff0ac8d94e13e227c",
+          "bytes": 17023
         }
       ],
-      "entry_count": 45,
+      "entry_count": 113,
       "content_types": [
         "condition",
         "rule",
-        "skill"
+        "skill",
+        "specialty"
       ],
       "version": "1.0.0",
       "description": "Core rules and conditions for the Lore And Craft system: tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, meal bonuses, defense/parry, inventory management (IP/Encumbrance), and stackable conditions (Poison, Burning, Madness).",

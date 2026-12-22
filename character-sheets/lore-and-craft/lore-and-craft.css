@@ -415,14 +415,14 @@
   font-weight: 700;
 }
 
-.sp-phys { border-left: 3px solid #ef4444; }
-.sp-adap { border-left: 3px solid #22c55e; }
-.sp-know { border-left: 3px solid #3b82f6; }
-.sp-conc { border-left: 3px solid #9ca3af; }
-.sp-aura { border-left: 3px solid #f97316; }
-.sp-infl { border-left: 3px solid #ec4899; }
+.sp-phys { border-left: 4px solid #ef4444; }
+.sp-adap { border-left: 4px solid #22c55e; }
+.sp-know { border-left: 4px solid #3b82f6; }
+.sp-conc { border-left: 4px solid #9ca3af; }
+.sp-aura { border-left: 4px solid #f97316; }
+.sp-infl { border-left: 4px solid #ec4899; }
 
-/* --- full-width 6-column spheres & skills bar (tab 1) ---------------------- */
+/* --- spheres & skills bar (3x2 on desktop) --------------------------------- */
 
 .lac-spheres-bar {
   margin-top: 2px;
@@ -430,32 +430,42 @@
 
 .lac-spheres-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 8px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
   align-items: start;
 }
 
 .lac-sphere-details {
   border: 1px solid var(--border);
-  border-radius: 6px;
+  border-radius: 8px;
   background: var(--bg-card);
-  padding: 6px;
+  padding: 8px;
   min-width: 0;
 }
 
 .lac-sphere-summary {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 52px;
+  grid-template-columns: minmax(0, 1fr) auto 54px;
   gap: 6px;
   align-items: center;
   cursor: pointer;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   list-style: none;
 }
 
 .lac-sphere-summary::-webkit-details-marker {
   display: none;
+}
+
+.lac-sphere-check {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold);
+  background: rgba(234, 179, 8, 0.12);
+  padding: 2px 6px;
+  border-radius: 5px;
+  white-space: nowrap;
 }
 
 .lac-sphere-summary input {
@@ -465,11 +475,23 @@
 }
 
 .lac-sphere-body {
-  margin-top: 6px;
-  padding-top: 6px;
+  margin-top: 8px;
+  padding-top: 8px;
   border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   white-space: normal;
   overflow-wrap: anywhere;
+}
+
+.lac-subblock-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-top: 2px;
 }
 
 /* --- page two: stuff & inventory ------------------------------------------- */
@@ -518,12 +540,6 @@
 
 /* --- responsive fallback --------------------------------------------------- */
 
-@media (max-width: 1280px) {
-  .lac-spheres-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
 @media (max-width: 1180px) {
   .lac-topbar {
     grid-template-columns: minmax(0, 1fr);
@@ -533,6 +549,9 @@
   }
   .lac-col-skills {
     grid-column: 1 / -1;
+  }
+  .lac-spheres-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

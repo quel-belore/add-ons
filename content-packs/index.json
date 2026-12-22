@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/content-pack-index.schema.json",
   "version": 1,
-  "generated": "2026-12-22T13:45:17+00:00",
+  "generated": "2026-12-22T20:16:51+00:00",
   "packs": [
     {
       "pack_id": "dnd-5e-srd",
@@ -357,8 +357,8 @@
         {
           "name": "_meta.json",
           "path": "content-packs/lore-and-craft/_meta.json",
-          "sha256": "297813ee50c02554fd24cccaf2510fcec65eace2d70ae31bf485b2d7effdc06e",
-          "bytes": 1833
+          "sha256": "c11c1f8528f16e3f3171654c3131ce5fcc39f5769e96f05c766de033ce60d73a",
+          "bytes": 2974
         },
         {
           "name": "condition.json",

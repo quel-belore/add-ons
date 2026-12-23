@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-22T21:01:12Z",
+  "generated": "2026-12-23T07:29:49Z",
   "sheets": [
     {
       "id": "basic-fantasy",
@@ -207,7 +207,7 @@
       "layout_path": "character-sheets/lore-and-craft/lore-and-craft.html",
       "layout_sha256": "f1e5550124e8a1718f77089c4dc574b40451cd5c0cb766bb813902d85ada4ac9",
       "styles_path": "character-sheets/lore-and-craft/lore-and-craft.css",
-      "styles_sha256": "bf12a667ccf1945aec6520f85a1ad4de778dd21a3e628694b22ba172424baff7",
+      "styles_sha256": "c8c06a2af15e1655f4c340ceba4d8ae615301ac9113158fb11e75919ee2d28e0",
       "system": "Lore And Craft",
       "description": "Lore And Craft character sheet for Grimoire featuring tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, and inventory management (IP/Encumbrance).",
       "author": "Custom",

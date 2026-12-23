@@ -1,0 +1,82 @@
+[
+  {
+    "_id": "amp-purple",
+    "name": "Purple",
+    "color": "Purple",
+    "bonus_per_point": "Elemental Resistance +1 / pt",
+    "levelup_gain": "+1 Energy, +1 Thought; +1 Purple & +1 fixed elsewhere (or -1 Purple / +3 fixed elsewhere)",
+    "notes": "Order, pragmatism, fatalism. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-white",
+    "name": "White",
+    "color": "White",
+    "bonus_per_point": "Presence / Poise +1 / pt",
+    "levelup_gain": "+1 Discipline, +1 other Sphere, +1 Thought; +1 White (or -1 White / +1 Black + 1 choice)",
+    "notes": "Altruism and unity. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-black",
+    "name": "Black",
+    "color": "Black",
+    "bonus_per_point": "Spell Power (AP) +1 / pt",
+    "levelup_gain": "+5 Option pts, +1 Thought; +1 Black (or -1 Black / +1 White + 1 choice)",
+    "notes": "Ambition and excess. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-yellow",
+    "name": "Yellow",
+    "color": "Yellow",
+    "bonus_per_point": "Negotiation +1 / pt",
+    "levelup_gain": "+1 Stat, +1 Thought; +1 Yellow (or -1 Yellow / +2 among Blue, Red, Green, Grey)",
+    "notes": "Resource seeking and negotiation. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-blue",
+    "name": "Blue",
+    "color": "Blue",
+    "bonus_per_point": "Mana +1 / pt",
+    "levelup_gain": "+1 Stat, +1 Thought; +1 Blue (or -1 Blue / +2 among Yellow, Red, Green, Grey)",
+    "notes": "Pursuit of knowledge. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-red",
+    "name": "Red",
+    "color": "Red",
+    "bonus_per_point": "Weapon Power (AD) +1 / pt",
+    "levelup_gain": "+1 Stat, +1 Thought; +1 Red (or -1 Red / +2 among Yellow, Blue, Green, Grey)",
+    "notes": "Pursuit of strength. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-green",
+    "name": "Green",
+    "color": "Green",
+    "bonus_per_point": "Hit Points (HP) +1 / pt",
+    "levelup_gain": "+1 Stat, +1 Thought; +1 Green (or -1 Green / +2 among Yellow, Blue, Red, Grey)",
+    "notes": "Permanence and legacy. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-grey",
+    "name": "Grey",
+    "color": "Grey",
+    "bonus_per_point": "Physical Parry (PP) +1 / pt",
+    "levelup_gain": "+1 Stat, +1 Thought; +1 Grey (or -1 Grey / +2 among Yellow, Blue, Red, Green)",
+    "notes": "Control and dominance. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-orange",
+    "name": "Orange",
+    "color": "Orange",
+    "bonus_per_point": "Critical Strength (LS) +1 / pt",
+    "levelup_gain": "+1 random Stat, +1 random Category, +1 Thought; +1 Orange + +/- rolls (or -1 Orange / +3 rolls)",
+    "notes": "Chaos and freedom. Threshold 10: < 10 negative thought, >= 10 positive thought."
+  },
+  {
+    "_id": "amp-colorless",
+    "name": "Colorless",
+    "color": "Colorless",
+    "bonus_per_point": "Initiative +1 / pt",
+    "levelup_gain": "+1 Stat, +1 IP; +2 Colorless (or +10 / -1 everywhere)",
+    "notes": "Absence of personality; no thought granted on level-up."
+  }
+]

@@ -2,10 +2,10 @@
   "$schema": "../../schema/character-sheet.schema.json",
   "id": "lore-and-craft",
   "name": "Lore And Craft",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "grimoire_min_version": "1.10.0",
   "system": "Lore And Craft",
-  "description": "Lore And Craft character sheet for Grimoire featuring tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, and inventory management (IP/Encumbrance).",
+  "description": "Lore And Craft character sheet for Grimoire featuring tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, thoughts catalog, and inventory management (IP/Encumbrance).",
   "author": "Custom",
   "content_types": {
     "skill": {
@@ -37,22 +37,76 @@
         "hidden_roll": { "type": "checkbox", "label": "Hidden Roll" },
         "description": { "type": "textarea", "label": "Description" }
       }
+    },
+    "thought": {
+      "label": "Thought",
+      "label_plural": "Thoughts",
+      "identity_field": "name",
+      "sort_default": [
+        "color",
+        "polarity",
+        "name"
+      ],
+      "search_fields": [
+        "name",
+        "color",
+        "polarity",
+        "summary",
+        "description"
+      ],
+      "filter_fields": [
+        "color",
+        "polarity"
+      ],
+      "compact_display": "{name} ({color} · {polarity})",
+      "fields": {
+        "name": { "type": "text", "label": "Name" },
+        "color": { "type": "text", "label": "Color" },
+        "polarity": { "type": "text", "label": "Polarity" },
+        "summary": { "type": "text", "label": "Summary" },
+        "description": { "type": "textarea", "label": "Description" }
+      }
+    },
+    "amplification": {
+      "label": "Amplification",
+      "label_plural": "Amplifications",
+      "identity_field": "name",
+      "sort_default": [
+        "name"
+      ],
+      "search_fields": [
+        "name",
+        "color",
+        "bonus_per_point",
+        "levelup_gain"
+      ],
+      "filter_fields": [
+        "color"
+      ],
+      "compact_display": "{name} — {bonus_per_point}",
+      "fields": {
+        "name": { "type": "text", "label": "Name" },
+        "color": { "type": "text", "label": "Color" },
+        "bonus_per_point": { "type": "text", "label": "Bonus / pt" },
+        "levelup_gain": { "type": "text", "label": "Level-up Gain" },
+        "notes": { "type": "textarea", "label": "Notes" }
+      }
     }
   },
   "fields": {
     "character_name": { "type": "text", "label": "Name" },
     "level": { "type": "number", "label": "Level", "default": 1 },
     "floritz": { "type": "number", "label": "Floritz", "min": 0, "default": 0 },
-    "amp_violet": { "type": "number", "label": "Violet", "min": 0, "default": 0 },
-    "amp_blanc": { "type": "number", "label": "Blanc", "min": 0, "default": 0 },
-    "amp_noir": { "type": "number", "label": "Noir", "min": 0, "default": 0 },
-    "amp_jaune": { "type": "number", "label": "Jaune", "min": 0, "default": 0 },
-    "amp_bleu": { "type": "number", "label": "Bleu", "min": 0, "default": 0 },
-    "amp_rouge": { "type": "number", "label": "Rouge", "min": 0, "default": 0 },
-    "amp_vert": { "type": "number", "label": "Vert", "min": 0, "default": 0 },
-    "amp_gris": { "type": "number", "label": "Gris", "min": 0, "default": 0 },
+    "amp_purple": { "type": "number", "label": "Purple", "min": 0, "default": 0 },
+    "amp_white": { "type": "number", "label": "White", "min": 0, "default": 0 },
+    "amp_black": { "type": "number", "label": "Black", "min": 0, "default": 0 },
+    "amp_yellow": { "type": "number", "label": "Yellow", "min": 0, "default": 0 },
+    "amp_blue": { "type": "number", "label": "Blue", "min": 0, "default": 0 },
+    "amp_red": { "type": "number", "label": "Red", "min": 0, "default": 0 },
+    "amp_green": { "type": "number", "label": "Green", "min": 0, "default": 0 },
+    "amp_grey": { "type": "number", "label": "Grey", "min": 0, "default": 0 },
     "amp_orange": { "type": "number", "label": "Orange", "min": 0, "default": 0 },
-    "amp_incolore": { "type": "number", "label": "Incolore (Marron)", "min": 0, "default": 0 },
+    "amp_colorless": { "type": "number", "label": "Colorless (Brown)", "min": 0, "default": 0 },
     "role_1": { "type": "text", "label": "Role 1" },
     "role_2": { "type": "text", "label": "Role 2" },
     "major": { "type": "text", "label": "Major" },
@@ -230,9 +284,27 @@
       "placeholder": "e.g. Pleading +2, Carnal +1...",
       "rows": 2
     },
+    "entries_amplifications": {
+      "type": "content_list",
+      "label": "Active Amplifications",
+      "content_type": "amplification",
+      "allow_freeform": true,
+      "per_entry_fields": {
+        "points": { "type": "number", "label": "Pts", "min": 0, "default": 1 }
+      }
+    },
+    "entries_thoughts": {
+      "type": "content_list",
+      "label": "Selected Thoughts",
+      "content_type": "thought",
+      "allow_freeform": true,
+      "per_entry_fields": {
+        "active": { "type": "checkbox", "label": "Active", "default": true }
+      }
+    },
     "options_notes": { "type": "textarea", "label": "Options Notes", "rows": 6 },
-    "amp_energy_bonus": { "type": "number", "label": "Amplification Energy Bonus (Violet)", "default": 0 },
-    "amp_option_points": { "type": "number", "label": "Amplification Option Points (Noir)", "default": 0 },
+    "amp_energy_bonus": { "type": "number", "label": "Amplification Energy Bonus (Purple)", "default": 0 },
+    "amp_option_points": { "type": "number", "label": "Amplification Option Points (Black)", "default": 0 },
     "thoughts_count": { "type": "number", "label": "Thoughts Count (manual)", "min": 0, "default": 0 },
     "thoughts_positive": { "type": "textarea", "label": "Positive Thoughts (>= 10)", "rows": 6 },
     "thoughts_negative": { "type": "textarea", "label": "Negative Thoughts / Flaws (< 10)", "rows": 6 },

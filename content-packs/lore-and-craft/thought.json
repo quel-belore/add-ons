@@ -1,0 +1,307 @@
+[
+  {
+    "_id": "colorless-mine-lover",
+    "name": "Mine Lover",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Geology (Gemstone); 1 pt Weapons: Pickaxe & Geology (Vein prospecting)",
+    "description": "Passive: Gemstone Seeker — 1 skill point in Geology 🕮 (Geology: Gemstone 🕮).\nPassive: Pickaxe Master — 1 skill point in Weapons: Pickaxe ♃ (Geology: Vein prospecting 🕮)."
+  },
+  {
+    "_id": "colorless-peasant-love",
+    "name": "Peasant Love",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Labor: Agriculture & Weapons: Scythe; 1 pt Craftwork: Herbalism & Perception: Plant search",
+    "description": "Passive: Master Peasant — 1 skill point in Labor: Agriculture ♃, Weapons: Scythe ♃.\nPassive: Plant Knowledge — 1 skill point in Craftwork: Herbalism 🗝, Perception: Plant search 👁."
+  },
+  {
+    "_id": "colorless-terrestrial-hunter",
+    "name": "Terrestrial Hunter",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Skinning (Terrestrial Fauna, Insectoid); 1 pt Survival (Terrestrial Hunting) & Insect net",
+    "description": "Passive: Great Skinner of the Land — 1 skill point in Skinning: Terrestrial Fauna 🗝, Skinning: Insectoid 🗝.\nPassive: Land Survivalist — 1 skill point in Survival: Terrestrial Hunting 🗝, Tool: Insect net 🗝."
+  },
+  {
+    "_id": "colorless-hunter-of-wind-and-wave",
+    "name": "Hunter of Wind and Wave",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Skinning (Aquatic Fauna, Aerial); 1 pt Survival (Aerial Hunting) & Fishing rod",
+    "description": "Passive: Varied Skinning — 1 skill point in Skinning: Aquatic Fauna 🗝, Skinning: Aerial 🗝.\nPassive: Harpoon Master — 1 skill point in Survival: Aerial Hunting 🗝, Tool: Fishing rod 🗝."
+  },
+  {
+    "_id": "colorless-weapon-master",
+    "name": "Weapon Master",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Weapons: Slashing, Bludgeoning, Piercing, Shield",
+    "description": "Passive: Weapon Training — 1 skill point in Weapons: Slashing ♃, Weapons: Bludgeoning ♃, Weapons: Piercing ♃, Weapons: Shield ♃."
+  },
+  {
+    "_id": "colorless-marksman",
+    "name": "Marksman",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Ranged Weapons: Bow, Crossbow, Rifle, Pistol",
+    "description": "Passive: Ranged Weapon Training — 1 skill point in Weapons: Bow ♃, Weapons: Crossbow ♃, Weapons: Rifle ♃, Weapons: Pistol ♃."
+  },
+  {
+    "_id": "colorless-ether-mage",
+    "name": "Ether Mage",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Ether (Enchantment, Runemancy, Arcane); 1 pt Science",
+    "description": "Passive: Ether Training — 1 skill point in Ether: Enchantment 🕮, Ether: Runemancy 🕮, Ether: Arcane 🕮.\nPassive: Scientific Approach — 1 skill point in Science 🕮."
+  },
+  {
+    "_id": "colorless-soul-mage",
+    "name": "Soul Mage",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Ether (Necromancy, Thanatomancy); Science & Mythology: Sacred Scripture",
+    "description": "Passive: Soul Magic — 1 skill point in Ether: Necromancy 🕮, Ether: Thanatomancy 🕮.\nPassive: Understanding Death — Science 🕮 and Mythology: Sacred Scripture 🕮."
+  },
+  {
+    "_id": "colorless-priest",
+    "name": "Priest",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Ether: Theomancy; Nobility, Mythology & Sacred Scripture",
+    "description": "Passive: Faith Training — 1 skill point in Ether: Theomancy 🕮.\nPassive: Grand Theologian — Nobility 🕮, Mythology 🕮, and Mythology: Sacred Scripture 🕮."
+  },
+  {
+    "_id": "colorless-quantos-mage",
+    "name": "Quantos Mage",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Ether (Pact, Entropy, Fusion); Wisdom: Resilience",
+    "description": "Passive: Ether Training — 1 skill point in Ether: Pact 🕮, Ether: Entropy 🕮, Ether: Fusion 🕮.\nPassive: Accepting Danger — Wisdom: Resilience 👁."
+  },
+  {
+    "_id": "colorless-universal-artist",
+    "name": "Universal Artist",
+    "color": "Colorless",
+    "polarity": "neutral",
+    "summary": "1 pt Art: Singing, Dance, Painting, Sculpture",
+    "description": "Passive: Multidisciplinary Art — 1 skill point in Art: Singing 🜻, Art: Dance 🜻, Art: Painting 🜻, Art: Sculpture 🜻."
+  },
+  {
+    "_id": "purple-orderly",
+    "name": "Orderly",
+    "color": "Purple",
+    "polarity": "positive",
+    "summary": "1 pt Knowledge; Double Check (coin flip on Spirit critical fumble)",
+    "description": "1 skill point in Knowledge 🕮.\nPassive: Double Check — When you roll a critical fumble in Spirit, you may flip a coin. Heads: becomes a critical hit. Tails: negative effect is amplified. Does not work on trade or profession rolls."
+  },
+  {
+    "_id": "purple-faithful",
+    "name": "Faithful",
+    "color": "Purple",
+    "polarity": "positive",
+    "summary": "1 pt Influence & Aura; No Doubt (+1d6 Mobilization)",
+    "description": "1 skill point in Influence ♫ and Aura 🜻.\nPassive: No Doubt — Your faith shows on a Mobilization 🜻 roll: add 1d6 to the result."
+  },
+  {
+    "_id": "purple-nitpicky",
+    "name": "Nitpicky",
+    "color": "Purple",
+    "polarity": "negative",
+    "summary": "1 pt Knowledge & Bureaucracy; Disadvantage Magic / +1 Knowledge",
+    "description": "Gain 1 point in Knowledge 🕮 and Bureaucracy 🕮.\nPassive: Useless Knowledge — Disadvantage on Magic 🕮, but gain +1 in Knowledge 🕮."
+  },
+  {
+    "_id": "purple-depressive",
+    "name": "Depressive",
+    "color": "Purple",
+    "polarity": "negative",
+    "summary": "1 pt Sense & Bad omen spec; Weary of Living",
+    "description": "1 skill point in Sense 👁 and 1 in specialty Bad omen 👁.\nPassive: Weary of Living — Critical fumble chance increases by 1, but all critical fumbles (including dangerous actions) count only as normal failures."
+  },
+  {
+    "_id": "white-loyal",
+    "name": "Loyal",
+    "color": "White",
+    "polarity": "positive",
+    "summary": "1 pt Aura, Assertion & Mutual aid; Advantage Pleading for others",
+    "description": "Gain 1 point in Aura 🜻, Assertion ♫, and Assertion: Mutual aid ♫.\nPassive: Loyalty — Advantage when rolling Pleading ♫ on someone else's behalf."
+  },
+  {
+    "_id": "white-altruistic",
+    "name": "Altruistic",
+    "color": "White",
+    "polarity": "positive",
+    "summary": "1 pt Assertion; Helping Hand (camp) & Will to Do Good",
+    "description": "Gain 1 point in Assertion ♫.\nPassive: Helping Hand — During camp activities, you may help anyone (instead of your activity) using Assertion ♫ (Mutual aid) for +1 accuracy (+1 per tier).\nPassive: Will to Do Good — On an Assertion ♫ critical fumble, flip a coin: Heads = Success, Tails = Failure."
+  },
+  {
+    "_id": "white-intolerant",
+    "name": "Intolerant",
+    "color": "White",
+    "polarity": "negative",
+    "summary": "1 pt Perception & Mobilization; +1 Energy, Wisdom penalty",
+    "description": "Gain 1 point in Perception 👁 and Mobilization 🜻.\nPassive: Evil Is Everywhere — +1 Energy; Investigation 👁 rolls revealed for 1 Energy; cannot succeed on a Wisdom 👁 roll (critical success still possible)."
+  },
+  {
+    "_id": "black-ambitious",
+    "name": "Ambitious",
+    "color": "Black",
+    "polarity": "positive",
+    "summary": "1 pt Intimidation & Nobility (Lineage); Authority Bluff",
+    "description": "Gain 1 point in Intimidation ♫ and Nobility 🕮 (specialty: Lineage 🕮).\nPassive: Authority Bluff — On an Intimidation ♫ critical fumble, flip a coin: Heads = Success, Tails = Failure."
+  },
+  {
+    "_id": "black-deceitful",
+    "name": "Deceitful",
+    "color": "Black",
+    "polarity": "negative",
+    "summary": "1 pt Finesse & Manipulation; False Ally (group roll)",
+    "description": "Gain 1 point in Finesse 🗝 and Manipulation ♫.\nPassive: False Ally — On a group roll, you may lower a willing ally's accuracy by 1 to raise yours by 2."
+  },
+  {
+    "_id": "yellow-collector",
+    "name": "Collector",
+    "color": "Yellow",
+    "polarity": "positive",
+    "summary": "1 pt Haggling & Mobilization; Collection (Knowledge spec cap 5)",
+    "description": "Gain 1 point in Haggling ♫ and Mobilization 🜻.\nPassive: Collection — Your collection raises matching Knowledge 🕮 specialties up to a maximum of 5."
+  },
+  {
+    "_id": "yellow-envious",
+    "name": "Envious",
+    "color": "Yellow",
+    "polarity": "negative",
+    "summary": "1 pt Haggling, Perception & Investigation; Unhealthy Jealousy",
+    "description": "Gain 1 point in Haggling ♫, Perception 👁, and 1 in Investigation 👁 spec.\nPassive: Unhealthy Jealousy — In combat, roll a Negotiation die added to damage; disadvantage on all Investigation 👁 rolls."
+  },
+  {
+    "_id": "yellow-gluttony",
+    "name": "Gluttony",
+    "color": "Yellow",
+    "polarity": "negative",
+    "summary": "1 pt Haggling, Naturalism & Salubrity; Double Ration (+5 HP)",
+    "description": "Gain 1 point in Haggling ♫, Naturalism 🕮, and 1 in Salubrity 🕮 spec.\nPassive: Double Ration — +5 HP, but requires double rations for meal effects."
+  },
+  {
+    "_id": "blue-curious",
+    "name": "Curious",
+    "color": "Blue",
+    "polarity": "positive",
+    "summary": "3 pts across 3 Knowledge spheres; +1 Knowledge & mod to Wisdom",
+    "description": "Gain 3 skill points across three different spheres of Knowledge 🕮.\nPassive: Scholar's Curiosity — +1 Knowledge 🕮 and add your Knowledge 🕮 modifier to all Wisdom 👁 rolls."
+  },
+  {
+    "_id": "blue-contemplative",
+    "name": "Contemplative",
+    "color": "Blue",
+    "polarity": "positive",
+    "summary": "+1 Knowledge & spec cap; 2 pts Knowledge & 2 pts Naturalism",
+    "description": "Gain 1 point in Knowledge 🕮 and Knowledge 🕮 specialty cap; 2 pts to spend in Knowledge 🕮 and 2 pts in Naturalism 🕮.\nCamp Activities: environment-focused."
+  },
+  {
+    "_id": "blue-lazy",
+    "name": "Lazy",
+    "color": "Blue",
+    "polarity": "negative",
+    "summary": "1 pt Knowledge & Magic; Magical Sloth (Mana cost, -1 camp)",
+    "description": "Gain 1 point in Knowledge 🕮 and 1 skill point in Magic 🕮.\nPassive: Magical Sloth — Adaptability/Physical rolls forced to Intelligence + Magic (HARD success, pay 1d6 Mana, else 0 Mana & fail); -1 camp activity on long rest."
+  },
+  {
+    "_id": "red-proud",
+    "name": "Proud",
+    "color": "Red",
+    "polarity": "positive",
+    "summary": "+1 skill/spec of choice & +2 Init; Save Face",
+    "description": "Gain 1 point in a skill and matching specialty of your choice, plus +2 Initiative.\nPassive: Save Face — Reroll failed Aura 🜻 rolls, but +5 critical fumble chance."
+  },
+  {
+    "_id": "red-frenzied",
+    "name": "Frenzied",
+    "color": "Red",
+    "polarity": "positive",
+    "summary": "1 pt Power, Resistance & Exertion spec; Push Beyond Limits",
+    "description": "Gain 1 point in Power ♃, Resistance ♃, and Exertion ♃ specialty.\nPassive: Push Beyond Limits — For 1 Energy, reroll a failed or critical-fumbled Resistance ♃ or Power ♃ roll."
+  },
+  {
+    "_id": "red-choleric",
+    "name": "Choleric",
+    "color": "Red",
+    "polarity": "negative",
+    "summary": "1 pt Survival & Labor; Driving Anger (+1 crit / +1 fumble Labor)",
+    "description": "Gain 1 point in Survival 🗝 and Labor ♃.\nPassive: Driving Anger — On Labor ♃ rolls, both critical hit and critical fumble chances increase by 1."
+  },
+  {
+    "_id": "green-grace",
+    "name": "Grace",
+    "color": "Green",
+    "polarity": "positive",
+    "summary": "1 pt Physical, Seduction & Acrobatics; Effortless (+1d6 Flexibility)",
+    "description": "Gain 1 point in Physical ♃, Seduction 🜻, and Flexibility: Acrobatics ♃.\nPassive: Effortless — Add 1d6 to your Flexibility ♃ rolls."
+  },
+  {
+    "_id": "green-far-sighted",
+    "name": "Far-sighted",
+    "color": "Green",
+    "polarity": "positive",
+    "summary": "1 pt Science, Foraging & Concentration; Good Instinct (Sense adv.)",
+    "description": "Gain 1 point in Science 🕮, Survival: Foraging 🗝, and 1 in Concentration 👁.\nPassive: Good Instinct — Your Sense 👁 rolls have advantage."
+  },
+  {
+    "_id": "green-arrogant",
+    "name": "Arrogant",
+    "color": "Green",
+    "polarity": "negative",
+    "summary": "1 pt Intimidation (Aura/Influence) & Hierarchical; Center Stage",
+    "description": "Gain 1 point in Intimidation 🜻, Intimidation ♫, and Hierarchical ♫ specialty.\nPassive: Center Stage — +1 Charisma; advantage to draw attention, but 1/combat the GM may grant an immediate action to a creature."
+  },
+  {
+    "_id": "grey-prudent",
+    "name": "Prudent",
+    "color": "Grey",
+    "polarity": "positive",
+    "summary": "1 pt Wisdom, Survival & Foraging; Effortless (1/long rest)",
+    "description": "Gain 1 point in Wisdom 👁, Survival 🗝, and Foraging 🗝 specialty.\nPassive: Effortless — Once per long rest, before a non-dangerous roll, you may negate critical fumble risk."
+  },
+  {
+    "_id": "grey-avarice",
+    "name": "Avarice",
+    "color": "Grey",
+    "polarity": "negative",
+    "summary": "1 pt Influence & Mobilization; Money and Power (100 Astres)",
+    "description": "Gain 1 point in Influence ♫ and Mobilization 🜻.\nPassive: Money and Power — Spend 100 Astres for +1 on a negotiation die; free IP refill at merchants, but cannot buy equipment."
+  },
+  {
+    "_id": "orange-dreamer",
+    "name": "Dreamer",
+    "color": "Orange",
+    "polarity": "positive",
+    "summary": "+1 Concentration & spec cap; 2 pts Concentration & Sense; Fate Die",
+    "description": "Gain 1 point in Concentration 👁 and Concentration 👁 specialty cap; 2 pts to spend in Concentration 👁 and 2 pts in Sense 👁.\nPassive / Ripple — Fate die before Sense 👁; in group rolls (Concentration + Sense), share your score."
+  },
+  {
+    "_id": "orange-tester",
+    "name": "Tester",
+    "color": "Orange",
+    "polarity": "positive",
+    "summary": "1 pt Power (Demolition), Alchemy & Ingenuity; Mad Taster",
+    "description": "Gain 1 point in Power ♃, Demolition ♃, Science: Alchemy 🕮, and Craftwork: Ingenuity 🗝.\nPassive: Mad Taster — Advantage on Resistance: Toxin ♃; may convert a Naturalism: Salubrity 🕮 roll into Resistance: Toxin ♃."
+  },
+  {
+    "_id": "orange-whimsical",
+    "name": "Whimsical",
+    "color": "Orange",
+    "polarity": "positive",
+    "summary": "+1 Aura & spec cap; 2 pts Aura & Determination; Extort the GM",
+    "description": "Gain 1 point in Aura 🜻 and Aura 🜻 specialty cap; 2 pts in Aura 🜻 and 2 pts in Determination 🜻.\nPassive: Fate die after Aura 🜻.\nExtort the GM: 1d10 duel; if >= GM, +1 fate die and higher accuracy."
+  },
+  {
+    "_id": "orange-lust",
+    "name": "Lust",
+    "color": "Orange",
+    "polarity": "negative",
+    "summary": "1 pt Manipulation, Seduction & Carnal; Primal Instinct",
+    "description": "Gain 1 point in Manipulation 🜻, Seduction ♫, and Carnal ♫ specialty.\nPassive: Primal Instinct — +1 Charisma; advantage on Carnal ♫, disadvantage on Assertion ♫; 1/long rest GM may force a seduction attempt."
+  }
+]
+```[cite: 13]

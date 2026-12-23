@@ -98,6 +98,10 @@
   margin-top: 4px;
 }
 
+.lac-amp-entries {
+  margin-top: 6px;
+}
+
 .lac-amp-chip {
   display: flex;
   flex-direction: column;
@@ -123,16 +127,16 @@
   display: inline-block;
 }
 
-.p-violet   { background: #7c3aed; }
-.p-blanc    { background: #f3f4f6; }
-.p-noir     { background: #18181b; }
-.p-jaune    { background: #eab308; }
-.p-bleu     { background: #2563eb; }
-.p-rouge    { background: #dc2626; }
-.p-vert     { background: #16a34a; }
-.p-gris     { background: #9ca3af; }
-.p-orange   { background: #ea580c; }
-.p-incolore { background: #7c4a2d; }
+.p-purple    { background: #7c3aed; }
+.p-white     { background: #f3f4f6; }
+.p-black     { background: #18181b; }
+.p-yellow    { background: #eab308; }
+.p-blue      { background: #2563eb; }
+.p-red       { background: #dc2626; }
+.p-green     { background: #16a34a; }
+.p-grey      { background: #9ca3af; }
+.p-orange    { background: #ea580c; }
+.p-colorless { background: #7c4a2d; }
 
 .lac-topstats {
   display: grid;

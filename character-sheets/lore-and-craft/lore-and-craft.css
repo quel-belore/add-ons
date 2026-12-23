@@ -72,7 +72,7 @@
 
 .lac-topbar {
   display: grid;
-  grid-template-columns: minmax(250px, 0.95fr) minmax(0, 2.15fr);
+  grid-template-columns: minmax(320px, 1.15fr) minmax(0, 1.95fr);
   gap: 10px;
 }
 
@@ -83,20 +83,41 @@
 
 .lac-identity-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 6px 10px;
 }
 
-.lac-amp-pills {
+.lac-amp-span {
+  grid-column: 1 / -1;
+}
+
+.lac-amp-row {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.lac-amp-chip {
   display: flex;
-  flex-wrap: wrap;
-  gap: 5px;
-  margin-top: 5px;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+}
+
+.lac-amp-chip input {
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 1px;
 }
 
 .lac-pill {
-  width: 14px;
-  height: 14px;
+  width: 15px;
+  height: 15px;
   border-radius: 50%;
   border: 1px solid rgba(0, 0, 0, 0.3);
   display: inline-block;
@@ -115,7 +136,7 @@
 
 .lac-topstats {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 8px;
 }
 
@@ -132,6 +153,8 @@
 .gauge-mana { border-top: 3px solid #3b82f6; }
 .gauge-energy { border-top: 3px solid #f59e0b; }
 .gauge-dodge { border-top: 3px solid #06b6d4; }
+.gauge-armor { border-top: 3px solid #94a3b8; }
+.gauge-rm { border-top: 3px solid #8b5cf6; }
 
 .lac-gauge-pair {
   display: grid;
@@ -664,6 +687,10 @@
 
 /* --- responsive fallback --------------------------------------------------- */
 
+@media (max-width: 1320px) {
+  .lac-topstats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
 @media (max-width: 1180px) {
   .lac-topbar { grid-template-columns: minmax(0, 1fr); }
   .lac-topstats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -682,5 +709,11 @@
   .lac-thoughts-kpis,
   .lac-amp-hud {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .lac-identity-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lac-amp-row {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }

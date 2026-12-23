@@ -2,7 +2,7 @@
   "$schema": "../../schema/character-sheet.schema.json",
   "id": "lore-and-craft",
   "name": "Lore And Craft",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "grimoire_min_version": "1.10.0",
   "system": "Lore And Craft",
   "description": "Lore And Craft character sheet for Grimoire featuring tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, and inventory management (IP/Encumbrance).",
@@ -43,22 +43,16 @@
     "character_name": { "type": "text", "label": "Name" },
     "level": { "type": "number", "label": "Level", "default": 1 },
     "floritz": { "type": "number", "label": "Floritz", "min": 0, "default": 0 },
-    "amplification": {
-      "type": "select",
-      "label": "Amplification (Chosen Colors)",
-      "options": [
-        { "value": "violet", "label": "Violet" },
-        { "value": "blanc", "label": "Blanc" },
-        { "value": "noir", "label": "Noir" },
-        { "value": "jaune", "label": "Jaune" },
-        { "value": "bleu", "label": "Bleu" },
-        { "value": "rouge", "label": "Rouge" },
-        { "value": "vert", "label": "Vert" },
-        { "value": "gris", "label": "Gris" },
-        { "value": "orange", "label": "Orange" },
-        { "value": "incolore", "label": "Incolore (Marron)" }
-      ]
-    },
+    "amp_violet": { "type": "number", "label": "Violet", "min": 0, "default": 0 },
+    "amp_blanc": { "type": "number", "label": "Blanc", "min": 0, "default": 0 },
+    "amp_noir": { "type": "number", "label": "Noir", "min": 0, "default": 0 },
+    "amp_jaune": { "type": "number", "label": "Jaune", "min": 0, "default": 0 },
+    "amp_bleu": { "type": "number", "label": "Bleu", "min": 0, "default": 0 },
+    "amp_rouge": { "type": "number", "label": "Rouge", "min": 0, "default": 0 },
+    "amp_vert": { "type": "number", "label": "Vert", "min": 0, "default": 0 },
+    "amp_gris": { "type": "number", "label": "Gris", "min": 0, "default": 0 },
+    "amp_orange": { "type": "number", "label": "Orange", "min": 0, "default": 0 },
+    "amp_incolore": { "type": "number", "label": "Incolore (Marron)", "min": 0, "default": 0 },
     "role_1": { "type": "text", "label": "Role 1" },
     "role_2": { "type": "text", "label": "Role 2" },
     "major": { "type": "text", "label": "Major" },
@@ -72,33 +66,6 @@
     "spirit": { "type": "number", "label": "Spirit", "min": 0, "default": 1 },
     "charisma": { "type": "number", "label": "Charisma", "min": 0, "default": 1 },
     "luck": { "type": "number", "label": "Luck", "min": 0, "default": 1 },
-    "meals_drinks_bonuses": {
-      "type": "list",
-      "label": "Meals & Drinks Crit Bonuses",
-      "columns": [
-        {
-          "key": "slot",
-          "type": "select",
-          "label": "Type",
-          "flex": 1,
-          "options": ["Meal 1", "Meal 2", "Meal 3", "Drink 1", "Drink 2", "Drink 3"]
-        },
-        {
-          "key": "stat",
-          "type": "select",
-          "label": "Stat",
-          "flex": 1,
-          "options": ["STR", "AGI", "INT", "STA", "SPI", "CHA"]
-        },
-        {
-          "key": "crit",
-          "type": "number",
-          "label": "Crit %",
-          "flex": 1,
-          "default": 0
-        }
-      ]
-    },
     "meal_strength": { "type": "number", "label": "Meal Crit: Strength", "default": 0 },
     "meal_agility": { "type": "number", "label": "Meal Crit: Agility", "default": 0 },
     "meal_intelligence": { "type": "number", "label": "Meal Crit: Intellect", "default": 0 },

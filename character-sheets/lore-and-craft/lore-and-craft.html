@@ -12,20 +12,49 @@
             <g-field name="character_name" label="" />
           </div>
           <div class="lac-identity-grid">
-            <div>
+            <div class="lac-amp-span">
               <span class="tiny">Amplification (Colors)</span>
-              <g-field name="amplification" label="" variant="compact" />
-              <div class="lac-amp-pills">
-                <span class="lac-pill p-violet" title="Violet"></span>
-                <span class="lac-pill p-blanc" title="Blanc"></span>
-                <span class="lac-pill p-noir" title="Noir"></span>
-                <span class="lac-pill p-jaune" title="Jaune"></span>
-                <span class="lac-pill p-bleu" title="Bleu"></span>
-                <span class="lac-pill p-rouge" title="Rouge"></span>
-                <span class="lac-pill p-vert" title="Vert"></span>
-                <span class="lac-pill p-gris" title="Gris"></span>
-                <span class="lac-pill p-orange" title="Orange"></span>
-                <span class="lac-pill p-incolore" title="Incolore"></span>
+              <div class="lac-amp-row">
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-violet" title="Violet"></span>
+                  <g-field name="amp_violet" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-blanc" title="Blanc"></span>
+                  <g-field name="amp_blanc" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-noir" title="Noir"></span>
+                  <g-field name="amp_noir" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-jaune" title="Jaune"></span>
+                  <g-field name="amp_jaune" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-bleu" title="Bleu"></span>
+                  <g-field name="amp_bleu" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-rouge" title="Rouge"></span>
+                  <g-field name="amp_rouge" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-vert" title="Vert"></span>
+                  <g-field name="amp_vert" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-gris" title="Gris"></span>
+                  <g-field name="amp_gris" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-orange" title="Orange"></span>
+                  <g-field name="amp_orange" label="" variant="compact" />
+                </div>
+                <div class="lac-amp-chip">
+                  <span class="lac-pill p-incolore" title="Incolore (Marron)"></span>
+                  <g-field name="amp_incolore" label="" variant="compact" />
+                </div>
               </div>
             </div>
             <div><span class="tiny">Major</span><g-field name="major" label="" /></div>
@@ -71,6 +100,16 @@
             <g-field name="dodge" label="" variant="compact" />
             <span class="tiny box-title">INIT</span>
             <span class="big-sm"><g-value name="initiative" /></span>
+          </div>
+
+          <div class="box lac-compact-box gauge-armor">
+            <span class="tiny box-title">Armor</span>
+            <span class="big-sm"><g-value name="physical_reduction" /></span>
+          </div>
+
+          <div class="box lac-compact-box gauge-rm">
+            <span class="tiny box-title">RM</span>
+            <span class="big-sm"><g-value name="elemental_reduction" /></span>
           </div>
         </div>
       </header>
@@ -152,8 +191,7 @@
           </section>
 
           <section class="box">
-            <h3 class="box-heading">Meals &amp; Drinks (Crit Bonus)</h3>
-            <g-field name="meals_drinks_bonuses" label="" />
+            <h3 class="box-heading">Meals &amp; Drinks (Bonus Notes)</h3>
             <div><span class="tiny">Special Bonus</span><g-field name="meal_bonus_notes" label="" /></div>
           </section>
         </aside>

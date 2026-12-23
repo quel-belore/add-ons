@@ -87,9 +87,35 @@
   gap: 6px 10px;
 }
 
+.lac-amp-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.lac-pill {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  display: inline-block;
+}
+
+.p-violet   { background: #7c3aed; }
+.p-blanc    { background: #f3f4f6; }
+.p-noir     { background: #18181b; }
+.p-jaune    { background: #eab308; }
+.p-bleu     { background: #2563eb; }
+.p-rouge    { background: #dc2626; }
+.p-vert     { background: #16a34a; }
+.p-gris     { background: #9ca3af; }
+.p-orange   { background: #ea580c; }
+.p-incolore { background: #7c4a2d; }
+
 .lac-topstats {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 8px;
 }
 
@@ -106,7 +132,6 @@
 .gauge-mana { border-top: 3px solid #3b82f6; }
 .gauge-energy { border-top: 3px solid #f59e0b; }
 .gauge-dodge { border-top: 3px solid #06b6d4; }
-.gauge-def { border-top: 3px solid #8b5cf6; }
 
 .lac-gauge-pair {
   display: grid;
@@ -147,18 +172,17 @@
   max-width: 90px;
 }
 
-/* --- page one: 3-column desktop layout ------------------------------------- */
+/* --- page one: 2-column desktop layout (stats + substats) ------------------ */
 
 .lac-page-one {
   display: grid;
-  grid-template-columns: minmax(290px, 1fr) minmax(420px, 1.5fr) minmax(250px, 0.9fr);
+  grid-template-columns: minmax(310px, 1fr) minmax(440px, 1.55fr);
   gap: 10px;
   align-items: start;
 }
 
 .lac-col-stats,
-.lac-col-substats,
-.lac-col-skills {
+.lac-col-substats {
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -232,21 +256,7 @@
   font-size: 12px;
 }
 
-/* --- meals & drinks -------------------------------------------------------- */
-
-.lac-md-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 6px 8px;
-  text-align: center;
-}
-
-.lac-md-grid input {
-  text-align: center;
-  padding: 3px;
-}
-
-/* --- defense & capacity ---------------------------------------------------- */
+/* --- defense & capacity (in Stuff tab) ------------------------------------- */
 
 .lac-def-head,
 .lac-def-row {
@@ -657,8 +667,7 @@
 @media (max-width: 1180px) {
   .lac-topbar { grid-template-columns: minmax(0, 1fr); }
   .lac-topstats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .lac-page-one { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .lac-col-skills { grid-column: 1 / -1; }
+  .lac-page-one { grid-template-columns: minmax(0, 1fr); }
   .lac-spheres-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 

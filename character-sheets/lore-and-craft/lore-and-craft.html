@@ -12,7 +12,22 @@
             <g-field name="character_name" label="" />
           </div>
           <div class="lac-identity-grid">
-            <div><span class="tiny">Amplification (Colors)</span><g-field name="amplification" label="" /></div>
+            <div>
+              <span class="tiny">Amplification (Colors)</span>
+              <g-field name="amplification" label="" variant="compact" />
+              <div class="lac-amp-pills" aria-hidden="true">
+                <span class="lac-pill p-violet" title="Violet"></span>
+                <span class="lac-pill p-blanc" title="Blanc"></span>
+                <span class="lac-pill p-noir" title="Noir"></span>
+                <span class="lac-pill p-jaune" title="Jaune"></span>
+                <span class="lac-pill p-bleu" title="Bleu"></span>
+                <span class="lac-pill p-rouge" title="Rouge"></span>
+                <span class="lac-pill p-vert" title="Vert"></span>
+                <span class="lac-pill p-gris" title="Gris"></span>
+                <span class="lac-pill p-orange" title="Orange"></span>
+                <span class="lac-pill p-incolore" title="Incolore"></span>
+              </div>
+            </div>
             <div><span class="tiny">Major</span><g-field name="major" label="" /></div>
             <div><span class="tiny">Role 1</span><g-field name="role_1" label="" /></div>
             <div><span class="tiny">Role 2</span><g-field name="role_2" label="" /></div>
@@ -56,13 +71,6 @@
             <g-field name="dodge" label="" variant="compact" />
             <span class="tiny box-title">INIT</span>
             <span class="big-sm"><g-value name="initiative" /></span>
-          </div>
-
-          <div class="box lac-compact-box gauge-def">
-            <span class="tiny box-title">Armor</span>
-            <span class="big-sm"><g-value name="armor_total" /></span>
-            <span class="tiny box-title">Elem. Res.</span>
-            <span class="big-sm"><g-value name="er_total" /></span>
           </div>
         </div>
       </header>
@@ -145,14 +153,7 @@
 
           <section class="box">
             <h3 class="box-heading">Meals &amp; Drinks (Crit Bonus)</h3>
-            <div class="lac-md-grid">
-              <div><span class="tiny">Meal 1</span><g-field name="meal_slot_1" label="" variant="compact" /></div>
-              <div><span class="tiny">Meal 2</span><g-field name="meal_slot_2" label="" variant="compact" /></div>
-              <div><span class="tiny">Meal 3</span><g-field name="meal_slot_3" label="" variant="compact" /></div>
-              <div><span class="tiny">Drink 1</span><g-field name="drink_slot_1" label="" variant="compact" /></div>
-              <div><span class="tiny">Drink 2</span><g-field name="drink_slot_2" label="" variant="compact" /></div>
-              <div><span class="tiny">Drink 3</span><g-field name="drink_slot_3" label="" variant="compact" /></div>
-            </div>
+            <g-field name="meals_drinks_bonuses" label="" />
             <div><span class="tiny">Special Bonus</span><g-field name="meal_bonus_notes" label="" /></div>
           </section>
         </aside>
@@ -267,45 +268,6 @@
             </div>
           </section>
         </main>
-
-        <aside class="lac-col-skills">
-          <section class="box">
-            <h3 class="box-heading">Defense &amp; Encumbrance</h3>
-            <div class="lac-def-table">
-              <div class="lac-def-head">
-                <span>Type</span><span>Base</span><span>Stuff</span><span>Red.</span><span>Parry</span>
-              </div>
-              <div class="lac-def-row">
-                <span class="lac-def-name">Armor</span>
-                <g-field name="armor_base" label="" variant="compact" />
-                <g-field name="armor_stuff" label="" variant="compact" />
-                <span class="lac-def-val"><g-value name="physical_reduction" /></span>
-                <span class="lac-def-val parry"><g-value name="physical_parry_reduction" /></span>
-              </div>
-              <div class="lac-def-row">
-                <span class="lac-def-name">Elem. Res.</span>
-                <g-field name="er_base" label="" variant="compact" />
-                <g-field name="er_stuff" label="" variant="compact" />
-                <span class="lac-def-val"><g-value name="elemental_reduction" /></span>
-                <span class="lac-def-val parry"><g-value name="elemental_parry_reduction" /></span>
-              </div>
-            </div>
-            <div class="lac-cap-row">
-              <div class="lac-cap-item">
-                <span class="tiny">General IP</span>
-                <g-field name="ip_general" label="" variant="compact" />
-              </div>
-              <div class="lac-cap-item">
-                <span class="tiny">Total IP</span>
-                <span class="big-sm"><g-value name="ip_total" /></span>
-              </div>
-              <div class="lac-cap-item">
-                <span class="tiny">Max Enc.</span>
-                <span class="big-sm"><g-value name="encumbrance_max" /></span>
-              </div>
-            </div>
-          </section>
-        </aside>
 
       </div>
 
@@ -436,6 +398,43 @@
     <g-tab title="Stuff &amp; Inventory">
       <div class="lac-page-two">
         <div class="lac-p2-main">
+          <section class="box">
+            <h3 class="box-heading">Defense &amp; Encumbrance</h3>
+            <div class="lac-def-table">
+              <div class="lac-def-head">
+                <span>Type</span><span>Base</span><span>Stuff</span><span>Red.</span><span>Parry</span>
+              </div>
+              <div class="lac-def-row">
+                <span class="lac-def-name">Armor</span>
+                <g-field name="armor_base" label="" variant="compact" />
+                <g-field name="armor_stuff" label="" variant="compact" />
+                <span class="lac-def-val"><g-value name="physical_reduction" /></span>
+                <span class="lac-def-val parry"><g-value name="physical_parry_reduction" /></span>
+              </div>
+              <div class="lac-def-row">
+                <span class="lac-def-name">Elem. Res.</span>
+                <g-field name="er_base" label="" variant="compact" />
+                <g-field name="er_stuff" label="" variant="compact" />
+                <span class="lac-def-val"><g-value name="elemental_reduction" /></span>
+                <span class="lac-def-val parry"><g-value name="elemental_parry_reduction" /></span>
+              </div>
+            </div>
+            <div class="lac-cap-row">
+              <div class="lac-cap-item">
+                <span class="tiny">General IP</span>
+                <g-field name="ip_general" label="" variant="compact" />
+              </div>
+              <div class="lac-cap-item">
+                <span class="tiny">Total IP</span>
+                <span class="big-sm"><g-value name="ip_total" /></span>
+              </div>
+              <div class="lac-cap-item">
+                <span class="tiny">Max Enc.</span>
+                <span class="big-sm"><g-value name="encumbrance_max" /></span>
+              </div>
+            </div>
+          </section>
+
           <section class="box">
             <h3 class="box-heading">Inventory</h3>
             <div class="lac-inv-meta">

@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/content-pack-index.schema.json",
   "version": 1,
-  "generated": "2026-12-23T14:06:01+00:00",
+  "generated": "2026-12-23T15:30:08+00:00",
   "packs": [
     {
       "pack_id": "dnd-5e-srd",
@@ -361,6 +361,12 @@
           "bytes": 2974
         },
         {
+          "name": "amplification.json",
+          "path": "content-packs/lore-and-craft/amplification.json",
+          "sha256": "cf130f7a9a2c23204407d61747278fda7423db6277f449cce74aaf55a9ddda4a",
+          "bytes": 3262
+        },
+        {
           "name": "condition.json",
           "path": "content-packs/lore-and-craft/condition.json",
           "sha256": "d5a1a9a40e65bd63e09419ddc6a0a4209010268530eef246aa5a07cfcd8b570d",
@@ -383,14 +389,22 @@
           "path": "content-packs/lore-and-craft/specialty.json",
           "sha256": "38b0535c19014e5f0505e964383560a18bf72031e4f3a33ff0ac8d94e13e227c",
           "bytes": 17023
+        },
+        {
+          "name": "thought.json",
+          "path": "content-packs/lore-and-craft/thought.json",
+          "sha256": "df4509bacb0b9f86d12eb8ae015de514de776af036c7730b4fa308d9f4f7b2b6",
+          "bytes": 15338
         }
       ],
-      "entry_count": 113,
+      "entry_count": 161,
       "content_types": [
+        "amplification",
         "condition",
         "rule",
         "skill",
-        "specialty"
+        "specialty",
+        "thought"
       ],
       "version": "1.0.0",
       "description": "Core rules and conditions for the Lore And Craft system: tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, meal bonuses, defense/parry, inventory management (IP/Encumbrance), and stackable conditions (Poison, Burning, Madness).",

@@ -72,7 +72,7 @@
 
 .lac-topbar {
   display: grid;
-  grid-template-columns: minmax(320px, 1.15fr) minmax(0, 1.95fr);
+  grid-template-columns: minmax(340px, 1.25fr) minmax(0, 1.85fr);
   gap: 10px;
 }
 
@@ -91,52 +91,30 @@
   grid-column: 1 / -1;
 }
 
-.lac-amp-row {
-  display: grid;
-  grid-template-columns: repeat(10, minmax(0, 1fr));
-  gap: 4px;
+.lac-amp-entries {
   margin-top: 4px;
 }
 
-.lac-amp-entries {
-  margin-top: 6px;
-}
-
-.lac-amp-chip {
+/* Best-effort horizontal strip & cleanup for content_list inside Grimoire */
+.lac-amp-strip [class*="list"],
+.lac-amp-strip [class*="items"],
+.lac-amp-strip [class*="entries"] {
   display: flex;
-  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow-x: auto;
   align-items: center;
-  gap: 3px;
-  min-width: 0;
 }
 
-.lac-amp-chip input {
-  width: 100%;
-  min-width: 0;
-  text-align: center;
-  font-size: 12px;
-  font-weight: 700;
-  padding: 2px 1px;
+.lac-amp-strip [class*="summary"],
+.lac-amp-strip [class*="subtitle"],
+.lac-amp-strip [class*="desc"],
+.lac-amp-strip [class*="caret"],
+.lac-amp-strip [class*="chevron"],
+.lac-amp-strip [class*="arrow"],
+.lac-amp-strip details > *:not(summary) {
+  display: none !important;
 }
-
-.lac-pill {
-  width: 15px;
-  height: 15px;
-  border-radius: 50%;
-  border: 1px solid rgba(0, 0, 0, 0.3);
-  display: inline-block;
-}
-
-.p-purple    { background: #7c3aed; }
-.p-white     { background: #f3f4f6; }
-.p-black     { background: #18181b; }
-.p-yellow    { background: #eab308; }
-.p-blue      { background: #2563eb; }
-.p-red       { background: #dc2626; }
-.p-green     { background: #16a34a; }
-.p-grey      { background: #9ca3af; }
-.p-orange    { background: #ea580c; }
-.p-colorless { background: #7c4a2d; }
 
 .lac-topstats {
   display: grid;
@@ -203,7 +181,7 @@
 
 .lac-page-one {
   display: grid;
-  grid-template-columns: minmax(310px, 1fr) minmax(440px, 1.55fr);
+  grid-template-columns: minmax(410px, 1.25fr) minmax(420px, 1.35fr);
   gap: 10px;
   align-items: start;
 }
@@ -227,15 +205,15 @@
 .lac-stat-head,
 .lac-stat-row {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) 52px 58px 46px;
-  gap: 6px;
+  grid-template-columns: minmax(0, 1.45fr) 44px 44px 38px 42px 50px 42px;
+  gap: 4px;
   align-items: center;
 }
 
 .lac-stat-head {
-  font-size: 10px;
+  font-size: 9.5px;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   color: var(--text-muted);
   text-align: center;
   padding-bottom: 4px;
@@ -266,15 +244,29 @@
 
 .lac-stat-row input {
   text-align: center;
-  padding: 3px;
-  font-size: 13px;
+  padding: 3px 2px;
+  font-size: 12.5px;
+}
+
+.lac-stat-diff {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
 }
 
 .lac-stat-total {
   text-align: center;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 14px;
   color: var(--gold);
+}
+
+.lac-stat-crit {
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--text);
 }
 
 .lac-na {
@@ -716,8 +708,5 @@
   }
   .lac-identity-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .lac-amp-row {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }

@@ -1,5 +1,5 @@
 id: school
-name: Magic School
+name: School
 system: lore-and-craft
-category: Magic
-description: A school of magic organized into domains, each containing up to 5 spells.
+category: Base Option
+description: School organized into domains, each containing up to 5 spells.

@@ -1,0 +1,7 @@
+id: school-psyche
+name: School Psyche
+kind: note-template
+version: 1.0.0
+system: lore-and-craft
+category: Base Option
+description: School organized into domains, each containing up to 5 spells.

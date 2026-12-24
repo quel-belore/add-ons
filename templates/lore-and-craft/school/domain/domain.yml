@@ -1,5 +1,7 @@
 id: domain
 name: Domain
+kind: note-template
+version: 1.0.0
 system: lore-and-craft
 category: Advanced Option
 description: A school of magic organized into Path, each containing up to 5 spells.

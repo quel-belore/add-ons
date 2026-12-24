@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-24T11:55:48Z",
+  "generated": "2026-12-24T17:08:14Z",
   "folders": [
     {
       "path": "dnd-5e",
@@ -13,6 +13,10 @@
     {
       "path": "generic",
       "name": "Generic"
+    },
+    {
+      "path": "lore-and-craft",
+      "name": "Lore & Craft"
     }
   ],
   "templates": [
@@ -161,6 +165,19 @@
       "description": "A recap of what happened, who was there, and what comes next.",
       "author": "hunter-read",
       "grimoire_min_version": "1.5.6"
+    },
+    {
+      "id": "school",
+      "name": "School",
+      "version": "1.0.0",
+      "folder": "lore-and-craft",
+      "path": "templates/lore-and-craft/school/school.yml",
+      "body_path": "templates/lore-and-craft/school/school.md",
+      "sha256": "fc311b43c03bd3d2cd81250bcb230e2598d299ae29f1d843de0aa980f19f4e2c",
+      "body_sha256": "ed52e85ef4abf72a0dc2425c4d7ecf17c0d5e26bc380a4e03e524b166ebe39df",
+      "system": "lore-and-craft",
+      "category": "Base Option",
+      "description": "School organized into domains, each containing up to 5 spells."
     }
   ]
 }

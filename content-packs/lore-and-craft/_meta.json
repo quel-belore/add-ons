@@ -122,6 +122,101 @@
           "label": "Description"
         }
       }
+    },
+    "option": {
+      "label": "Option",
+      "label_plural": "Options",
+      "identity_field": "name",
+      "sort_default": [
+        "school",
+        "domain",
+        "path",
+        "level",
+        "name"
+      ],
+      "search_fields": [
+        "name",
+        "school",
+        "domain",
+        "path",
+        "level",
+        "type",
+        "action",
+        "cost",
+        "prerequisites",
+        "tags",
+        "description"
+      ],
+      "filter_fields": [
+        "school",
+        "domain",
+        "path",
+        "level",
+        "type"
+      ],
+      "compact_display": "{symbol} [{level}] {name} — {domain} ({path})",
+      "fields": {
+        "name": {
+          "type": "text",
+          "label": "Name"
+        },
+        "school": {
+          "type": "text",
+          "label": "School"
+        },
+        "domain": {
+          "type": "text",
+          "label": "Domain"
+        },
+        "path": {
+          "type": "text",
+          "label": "Path"
+        },
+        "level": {
+          "type": "text",
+          "label": "Level"
+        },
+        "symbol": {
+          "type": "text",
+          "label": "Symbol"
+        },
+        "type": {
+          "type": "text",
+          "label": "Type"
+        },
+        "action": {
+          "type": "text",
+          "label": "Action"
+        },
+        "cost": {
+          "type": "text",
+          "label": "Cost"
+        },
+        "roll": {
+          "type": "text",
+          "label": "Roll"
+        },
+        "range": {
+          "type": "text",
+          "label": "Range"
+        },
+        "area": {
+          "type": "text",
+          "label": "Area"
+        },
+        "prerequisites": {
+          "type": "text",
+          "label": "Prerequisites"
+        },
+        "tags": {
+          "type": "text",
+          "label": "Tags"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        }
+      }
     }
   }
 }

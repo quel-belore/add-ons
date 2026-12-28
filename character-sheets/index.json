@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T11:29:15Z",
+  "generated": "2026-12-28T18:01:25Z",
   "sheets": [
     {
       "id": "basic-fantasy",
@@ -200,12 +200,12 @@
       "name": "Lore And Craft",
       "version": "1.3.2",
       "path": "character-sheets/lore-and-craft/lore-and-craft.json",
-      "sha256": "86fcd973c6becf78d4f36bc59971345adde922d4124d796a0bf4111081790ad6",
+      "sha256": "390d796affdb2babdd62f09e7df57979f4211250110b08818a4c6090d6e16baa",
       "custom_layout": true,
       "custom_mobile_layout": false,
-      "field_count": 111,
+      "field_count": 112,
       "layout_path": "character-sheets/lore-and-craft/lore-and-craft.html",
-      "layout_sha256": "dbfeae1ee60fac39663640402ce714c55eb9c1c56f8ae5a6bcd0762fb550dc66",
+      "layout_sha256": "0ebd42a2948ece674dab3fc7b0c331a311ef5c82879ef99377cde3736f2486e3",
       "styles_path": "character-sheets/lore-and-craft/lore-and-craft.css",
       "styles_sha256": "be4327a011be827dd6866f85f0dc19c41f35fcd72d01f80faa52ece7c81ab40f",
       "system": "Lore And Craft",

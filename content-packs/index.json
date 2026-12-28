@@ -1,7 +1,7 @@
 {
   "$schema": "../schema/content-pack-index.schema.json",
   "version": 1,
-  "generated": "2026-12-27T11:29:15+00:00",
+  "generated": "2026-12-28T18:01:25+00:00",
   "packs": [
     {
       "pack_id": "dnd-5e-srd",
@@ -357,8 +357,8 @@
         {
           "name": "_meta.json",
           "path": "content-packs/lore-and-craft/_meta.json",
-          "sha256": "c11c1f8528f16e3f3171654c3131ce5fcc39f5769e96f05c766de033ce60d73a",
-          "bytes": 2974
+          "sha256": "f7e5ae3318ad51bfdde3d3d6a9ddb58c28b9b786f5fd7cb3c1069eedd9d1b705",
+          "bytes": 4925
         },
         {
           "name": "amplification.json",
@@ -371,6 +371,12 @@
           "path": "content-packs/lore-and-craft/condition.json",
           "sha256": "d5a1a9a40e65bd63e09419ddc6a0a4209010268530eef246aa5a07cfcd8b570d",
           "bytes": 966
+        },
+        {
+          "name": "option.json",
+          "path": "content-packs/lore-and-craft/option.json",
+          "sha256": "08ab9f8e39e6fd272de0018417ccbf4eebbc238aa22adf16b2fe365b32e562f5",
+          "bytes": 34275
         },
         {
           "name": "rule.json",
@@ -397,10 +403,11 @@
           "bytes": 15338
         }
       ],
-      "entry_count": 161,
+      "entry_count": 221,
       "content_types": [
         "amplification",
         "condition",
+        "option",
         "rule",
         "skill",
         "specialty",

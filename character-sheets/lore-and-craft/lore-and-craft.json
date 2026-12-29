@@ -1391,8 +1391,8 @@
       "label": "Check: Charisma"
     }
   },
-  "layout_file": "lore-and-craft-v13.html",
-  "styles_file": "lore-and-craft-v12.css",
+  "layout_file": "lore-and-craft.html",
+  "styles_file": "lore-and-craft.css",
   "name_field": "character_name",
   "validators": []
 }

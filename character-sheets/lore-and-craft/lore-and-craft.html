@@ -106,15 +106,19 @@
             <h3 class="box-heading">Attributes &amp; Crit %</h3>
             <div class="lac-stat-table">
               <div class="lac-stat-head">
-                <span>Stat</span><span>Base</span><span>Talent</span><span>Check</span><span>Meal Crit</span><span>Crit %</span>
+                <span>Stat</span><span>Base</span><span>Talent</span><span>Stuff</span><span>Meal Chk</span><span>Check</span><span>Tal. Crit</span><span>Meal Crit</span><span>Crit Stuff</span><span>Crit %</span>
               </div>
 
               <div class="lac-stat-row stat-str">
                 <div class="lac-stat-name"><strong>Strength</strong><span class="micro">+10 AD · +10 PP</span></div>
                 <g-field name="strength" label="" variant="compact" />
                 <g-field name="talent_strength" label="" variant="compact" />
-                <span class="lac-stat-total"><g-value name="strength_total" /></span>
+                <span class="lac-stat-stuff"><g-value name="stuff_stat_strength" />/<g-value name="stuff_check_strength" /></span>
+                <g-field name="meal_check_strength" label="" variant="compact" />
+                <span class="lac-stat-total"><g-value name="check_strength" /></span>
+                <g-field name="talent_crit_strength" label="" variant="compact" />
                 <g-field name="meal_strength" label="" variant="compact" />
+                <span class="lac-stat-stuff"><g-value name="stuff_crit_strength" /></span>
                 <span class="lac-stat-crit"><g-value name="crit_strength" /></span>
               </div>
 
@@ -122,8 +126,12 @@
                 <div class="lac-stat-name"><strong>Agility</strong><span class="micro">+2 INI · +1 Energy</span></div>
                 <g-field name="agility" label="" variant="compact" />
                 <g-field name="talent_agility" label="" variant="compact" />
-                <span class="lac-stat-total"><g-value name="agility_total" /></span>
+                <span class="lac-stat-stuff"><g-value name="stuff_stat_agility" />/<g-value name="stuff_check_agility" /></span>
+                <g-field name="meal_check_agility" label="" variant="compact" />
+                <span class="lac-stat-total"><g-value name="check_agility" /></span>
+                <g-field name="talent_crit_agility" label="" variant="compact" />
                 <g-field name="meal_agility" label="" variant="compact" />
+                <span class="lac-stat-stuff"><g-value name="stuff_crit_agility" /></span>
                 <span class="lac-stat-crit"><g-value name="crit_agility" /></span>
               </div>
 
@@ -131,8 +139,12 @@
                 <div class="lac-stat-name"><strong>Intellect</strong><span class="micro">+10 AP · +5 Mana</span></div>
                 <g-field name="intelligence" label="" variant="compact" />
                 <g-field name="talent_intelligence" label="" variant="compact" />
-                <span class="lac-stat-total"><g-value name="intelligence_total" /></span>
+                <span class="lac-stat-stuff"><g-value name="stuff_stat_intelligence" />/<g-value name="stuff_check_intelligence" /></span>
+                <g-field name="meal_check_intelligence" label="" variant="compact" />
+                <span class="lac-stat-total"><g-value name="check_intelligence" /></span>
+                <g-field name="talent_crit_intelligence" label="" variant="compact" />
                 <g-field name="meal_intelligence" label="" variant="compact" />
+                <span class="lac-stat-stuff"><g-value name="stuff_crit_intelligence" /></span>
                 <span class="lac-stat-crit"><g-value name="crit_intelligence" /></span>
               </div>
 
@@ -140,8 +152,12 @@
                 <div class="lac-stat-name"><strong>Stamina</strong><span class="micro">+10 Enc. · +5 HP</span></div>
                 <g-field name="stamina" label="" variant="compact" />
                 <g-field name="talent_stamina" label="" variant="compact" />
-                <span class="lac-stat-total"><g-value name="stamina_total" /></span>
+                <span class="lac-stat-stuff"><g-value name="stuff_stat_stamina" />/<g-value name="stuff_check_stamina" /></span>
+                <g-field name="meal_check_stamina" label="" variant="compact" />
+                <span class="lac-stat-total"><g-value name="check_stamina" /></span>
+                <g-field name="talent_crit_stamina" label="" variant="compact" />
                 <g-field name="meal_stamina" label="" variant="compact" />
+                <span class="lac-stat-stuff"><g-value name="stuff_crit_stamina" /></span>
                 <span class="lac-stat-crit"><g-value name="crit_stamina" /></span>
               </div>
 
@@ -149,8 +165,12 @@
                 <div class="lac-stat-name"><strong>Spirit</strong><span class="micro">+10 EP · +10 PR</span></div>
                 <g-field name="spirit" label="" variant="compact" />
                 <g-field name="talent_spirit" label="" variant="compact" />
-                <span class="lac-stat-total"><g-value name="spirit_total" /></span>
+                <span class="lac-stat-stuff"><g-value name="stuff_stat_spirit" />/<g-value name="stuff_check_spirit" /></span>
+                <g-field name="meal_check_spirit" label="" variant="compact" />
+                <span class="lac-stat-total"><g-value name="check_spirit" /></span>
+                <g-field name="talent_crit_spirit" label="" variant="compact" />
                 <g-field name="meal_spirit" label="" variant="compact" />
+                <span class="lac-stat-stuff"><g-value name="stuff_crit_spirit" /></span>
                 <span class="lac-stat-crit"><g-value name="crit_spirit" /></span>
               </div>
 
@@ -158,8 +178,12 @@
                 <div class="lac-stat-name"><strong>Charisma</strong><span class="micro">+10 Nego · +1 IP</span></div>
                 <g-field name="charisma" label="" variant="compact" />
                 <g-field name="talent_charisma" label="" variant="compact" />
-                <span class="lac-stat-total"><g-value name="charisma_total" /></span>
+                <span class="lac-stat-stuff"><g-value name="stuff_stat_charisma" />/<g-value name="stuff_check_charisma" /></span>
+                <g-field name="meal_check_charisma" label="" variant="compact" />
+                <span class="lac-stat-total"><g-value name="check_charisma" /></span>
+                <g-field name="talent_crit_charisma" label="" variant="compact" />
                 <g-field name="meal_charisma" label="" variant="compact" />
+                <span class="lac-stat-stuff"><g-value name="stuff_crit_charisma" /></span>
                 <span class="lac-stat-crit"><g-value name="crit_charisma" /></span>
               </div>
 
@@ -167,7 +191,11 @@
                 <div class="lac-stat-name"><strong>Luck</strong><span class="micro">Base Crit · +10 LS</span></div>
                 <g-field name="luck" label="" variant="compact" />
                 <g-field name="talent_luck" label="" variant="compact" />
+                <span class="lac-stat-stuff"><g-value name="stuff_stat_luck" /></span>
+                <span class="lac-na">-</span>
                 <span class="lac-stat-total"><g-value name="luck_total" /></span>
+                <span class="lac-na">-</span>
+                <span class="lac-na">-</span>
                 <span class="lac-na">-</span>
                 <span class="lac-stat-crit"><g-value name="luck_total" /></span>
               </div>
@@ -300,7 +328,7 @@
 
           <!-- Column 1: Concrete -->
           <div class="lac-disc-col">
-            <div class="box lac-disc-header">
+            <div class="box lac-disc-header disc-concrete">
               <span class="lac-kv-label">Concrete</span>
               <g-field name="discipline_concrete" label="" variant="compact" />
             </div>
@@ -338,7 +366,7 @@
 
           <!-- Column 2: Abstract -->
           <div class="lac-disc-col">
-            <div class="box lac-disc-header">
+            <div class="box lac-disc-header disc-abstract">
               <span class="lac-kv-label">Abstract</span>
               <g-field name="discipline_abstract" label="" variant="compact" />
             </div>
@@ -376,7 +404,7 @@
 
           <!-- Column 3: Social -->
           <div class="lac-disc-col">
-            <div class="box lac-disc-header">
+            <div class="box lac-disc-header disc-social">
               <span class="lac-kv-label">Social</span>
               <g-field name="discipline_social" label="" variant="compact" />
             </div>
@@ -497,6 +525,64 @@
           </section>
         </aside>
       </div>
+
+      <section class="box lac-stuff-bonuses">
+        <h3 class="box-heading">Stuff Bonuses (Stats, Checks, Crits &amp; Substats)</h3>
+        <div class="lac-stuff-bonus-grid">
+          <div class="lac-bonus-card">
+            <span class="tiny box-title">Stat Bonuses (Base + Luck)</span>
+            <div class="lac-bonus-rows">
+              <div><span class="tiny">STR</span><g-field name="stuff_stat_strength" label="" variant="compact" /></div>
+              <div><span class="tiny">AGI</span><g-field name="stuff_stat_agility" label="" variant="compact" /></div>
+              <div><span class="tiny">INT</span><g-field name="stuff_stat_intelligence" label="" variant="compact" /></div>
+              <div><span class="tiny">STA</span><g-field name="stuff_stat_stamina" label="" variant="compact" /></div>
+              <div><span class="tiny">SPI</span><g-field name="stuff_stat_spirit" label="" variant="compact" /></div>
+              <div><span class="tiny">CHA</span><g-field name="stuff_stat_charisma" label="" variant="compact" /></div>
+              <div><span class="tiny">LCK</span><g-field name="stuff_stat_luck" label="" variant="compact" /></div>
+            </div>
+          </div>
+
+          <div class="lac-bonus-card">
+            <span class="tiny box-title">Check Bonuses (Stats)</span>
+            <div class="lac-bonus-rows">
+              <div><span class="tiny">STR</span><g-field name="stuff_check_strength" label="" variant="compact" /></div>
+              <div><span class="tiny">AGI</span><g-field name="stuff_check_agility" label="" variant="compact" /></div>
+              <div><span class="tiny">INT</span><g-field name="stuff_check_intelligence" label="" variant="compact" /></div>
+              <div><span class="tiny">STA</span><g-field name="stuff_check_stamina" label="" variant="compact" /></div>
+              <div><span class="tiny">SPI</span><g-field name="stuff_check_spirit" label="" variant="compact" /></div>
+              <div><span class="tiny">CHA</span><g-field name="stuff_check_charisma" label="" variant="compact" /></div>
+            </div>
+          </div>
+
+          <div class="lac-bonus-card">
+            <span class="tiny box-title">Crit Bonuses (Stats)</span>
+            <div class="lac-bonus-rows">
+              <div><span class="tiny">STR</span><g-field name="stuff_crit_strength" label="" variant="compact" /></div>
+              <div><span class="tiny">AGI</span><g-field name="stuff_crit_agility" label="" variant="compact" /></div>
+              <div><span class="tiny">INT</span><g-field name="stuff_crit_intelligence" label="" variant="compact" /></div>
+              <div><span class="tiny">STA</span><g-field name="stuff_crit_stamina" label="" variant="compact" /></div>
+              <div><span class="tiny">SPI</span><g-field name="stuff_crit_spirit" label="" variant="compact" /></div>
+              <div><span class="tiny">CHA</span><g-field name="stuff_crit_charisma" label="" variant="compact" /></div>
+            </div>
+          </div>
+
+          <div class="lac-bonus-card">
+            <span class="tiny box-title">Substat Bonuses (Extra Stuff)</span>
+            <div class="lac-bonus-rows">
+              <div><span class="tiny">EP</span><g-field name="ep_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">PR</span><g-field name="pr_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">AP</span><g-field name="ap_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">Nego</span><g-field name="nego_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">Mana</span><g-field name="mana_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">AD</span><g-field name="ad_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">Life</span><g-field name="life_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">PP</span><g-field name="pp_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">LS</span><g-field name="ls_stuff_bonus" label="" variant="compact" /></div>
+              <div><span class="tiny">INI</span><g-field name="ini_stuff_bonus" label="" variant="compact" /></div>
+            </div>
+          </div>
+        </div>
+      </section>
     </g-tab>
 
     <!-- ==================== TAB 3: OPTIONS ==================== -->

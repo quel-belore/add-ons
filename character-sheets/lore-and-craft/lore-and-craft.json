@@ -715,12 +715,12 @@
     "passives_list": {
       "type": "textarea",
       "label": "Useful Passives List",
-      "rows": 6
+      "rows": 12
     },
     "chest": {
       "type": "textarea",
       "label": "Chest (unavailable during adventure)",
-      "rows": 6
+      "rows": 12
     },
     "notes": {
       "type": "textarea",
@@ -937,35 +937,240 @@
           "default": 1
         }
       }
+    },
+    "talent_crit_strength": {
+      "type": "number",
+      "label": "Talent Crit: Strength",
+      "default": 0
+    },
+    "meal_check_strength": {
+      "type": "number",
+      "label": "Meal Check: Strength",
+      "default": 0
+    },
+    "stuff_check_strength": {
+      "type": "number",
+      "label": "Stuff Check: Strength",
+      "default": 0
+    },
+    "stuff_crit_strength": {
+      "type": "number",
+      "label": "Stuff Crit: Strength",
+      "default": 0
+    },
+    "talent_crit_agility": {
+      "type": "number",
+      "label": "Talent Crit: Agility",
+      "default": 0
+    },
+    "meal_check_agility": {
+      "type": "number",
+      "label": "Meal Check: Agility",
+      "default": 0
+    },
+    "stuff_check_agility": {
+      "type": "number",
+      "label": "Stuff Check: Agility",
+      "default": 0
+    },
+    "stuff_crit_agility": {
+      "type": "number",
+      "label": "Stuff Crit: Agility",
+      "default": 0
+    },
+    "talent_crit_intelligence": {
+      "type": "number",
+      "label": "Talent Crit: Intelligence",
+      "default": 0
+    },
+    "meal_check_intelligence": {
+      "type": "number",
+      "label": "Meal Check: Intelligence",
+      "default": 0
+    },
+    "stuff_check_intelligence": {
+      "type": "number",
+      "label": "Stuff Check: Intelligence",
+      "default": 0
+    },
+    "stuff_crit_intelligence": {
+      "type": "number",
+      "label": "Stuff Crit: Intelligence",
+      "default": 0
+    },
+    "talent_crit_stamina": {
+      "type": "number",
+      "label": "Talent Crit: Stamina",
+      "default": 0
+    },
+    "meal_check_stamina": {
+      "type": "number",
+      "label": "Meal Check: Stamina",
+      "default": 0
+    },
+    "stuff_check_stamina": {
+      "type": "number",
+      "label": "Stuff Check: Stamina",
+      "default": 0
+    },
+    "stuff_crit_stamina": {
+      "type": "number",
+      "label": "Stuff Crit: Stamina",
+      "default": 0
+    },
+    "talent_crit_spirit": {
+      "type": "number",
+      "label": "Talent Crit: Spirit",
+      "default": 0
+    },
+    "meal_check_spirit": {
+      "type": "number",
+      "label": "Meal Check: Spirit",
+      "default": 0
+    },
+    "stuff_check_spirit": {
+      "type": "number",
+      "label": "Stuff Check: Spirit",
+      "default": 0
+    },
+    "stuff_crit_spirit": {
+      "type": "number",
+      "label": "Stuff Crit: Spirit",
+      "default": 0
+    },
+    "talent_crit_charisma": {
+      "type": "number",
+      "label": "Talent Crit: Charisma",
+      "default": 0
+    },
+    "meal_check_charisma": {
+      "type": "number",
+      "label": "Meal Check: Charisma",
+      "default": 0
+    },
+    "stuff_check_charisma": {
+      "type": "number",
+      "label": "Stuff Check: Charisma",
+      "default": 0
+    },
+    "stuff_crit_charisma": {
+      "type": "number",
+      "label": "Stuff Crit: Charisma",
+      "default": 0
+    },
+    "stuff_stat_strength": {
+      "type": "number",
+      "label": "Stuff Stat: Strength",
+      "default": 0
+    },
+    "stuff_stat_agility": {
+      "type": "number",
+      "label": "Stuff Stat: Agility",
+      "default": 0
+    },
+    "stuff_stat_intelligence": {
+      "type": "number",
+      "label": "Stuff Stat: Intelligence",
+      "default": 0
+    },
+    "stuff_stat_stamina": {
+      "type": "number",
+      "label": "Stuff Stat: Stamina",
+      "default": 0
+    },
+    "stuff_stat_spirit": {
+      "type": "number",
+      "label": "Stuff Stat: Spirit",
+      "default": 0
+    },
+    "stuff_stat_charisma": {
+      "type": "number",
+      "label": "Stuff Stat: Charisma",
+      "default": 0
+    },
+    "stuff_stat_luck": {
+      "type": "number",
+      "label": "Stuff Stat: Luck",
+      "default": 0
+    },
+    "ep_stuff_bonus": {
+      "type": "number",
+      "label": "EP (Purple) - Stuff Bonus",
+      "default": 0
+    },
+    "pr_stuff_bonus": {
+      "type": "number",
+      "label": "PR (White) - Stuff Bonus",
+      "default": 0
+    },
+    "ap_stuff_bonus": {
+      "type": "number",
+      "label": "AP (Black) - Stuff Bonus",
+      "default": 0
+    },
+    "nego_stuff_bonus": {
+      "type": "number",
+      "label": "Negotiation (Yellow) - Stuff Bonus",
+      "default": 0
+    },
+    "mana_stuff_bonus": {
+      "type": "number",
+      "label": "Mana (Blue) - Stuff Bonus",
+      "default": 0
+    },
+    "ad_stuff_bonus": {
+      "type": "number",
+      "label": "AD (Red) - Stuff Bonus",
+      "default": 0
+    },
+    "life_stuff_bonus": {
+      "type": "number",
+      "label": "Life (Green) - Stuff Bonus",
+      "default": 0
+    },
+    "pp_stuff_bonus": {
+      "type": "number",
+      "label": "PP (Grey) - Stuff Bonus",
+      "default": 0
+    },
+    "ls_stuff_bonus": {
+      "type": "number",
+      "label": "LS (Orange) - Stuff Bonus",
+      "default": 0
+    },
+    "ini_stuff_bonus": {
+      "type": "number",
+      "label": "INI (Common) - Stuff Bonus",
+      "default": 0
     }
   },
   "computed": {
     "strength_total": {
-      "formula": "strength + talent_strength",
+      "formula": "strength + talent_strength + stuff_stat_strength",
       "label": "Total Strength"
     },
     "agility_total": {
-      "formula": "agility + talent_agility",
+      "formula": "agility + talent_agility + stuff_stat_agility",
       "label": "Total Agility"
     },
     "intelligence_total": {
-      "formula": "intelligence + talent_intelligence",
-      "label": "Total Intellect"
+      "formula": "intelligence + talent_intelligence + stuff_stat_intelligence",
+      "label": "Total Intelligence"
     },
     "spirit_total": {
-      "formula": "spirit + talent_spirit",
+      "formula": "spirit + talent_spirit + stuff_stat_spirit",
       "label": "Total Spirit"
     },
     "stamina_total": {
-      "formula": "stamina + talent_stamina",
+      "formula": "stamina + talent_stamina + stuff_stat_stamina",
       "label": "Total Stamina"
     },
     "charisma_total": {
-      "formula": "charisma + talent_charisma",
+      "formula": "charisma + talent_charisma + stuff_stat_charisma",
       "label": "Total Charisma"
     },
     "luck_total": {
-      "formula": "luck + talent_luck",
+      "formula": "luck + talent_luck + stuff_stat_luck",
       "label": "Total Luck"
     },
     "diff_strength": {
@@ -997,35 +1202,35 @@
       "label": "Diff Luck"
     },
     "crit_strength": {
-      "formula": "luck_total + meal_strength",
+      "formula": "luck_total + talent_crit_strength + meal_strength + stuff_crit_strength",
       "label": "Crit Chance: Strength"
     },
     "crit_agility": {
-      "formula": "luck_total + meal_agility",
+      "formula": "luck_total + talent_crit_agility + meal_agility + stuff_crit_agility",
       "label": "Crit Chance: Agility"
     },
     "crit_intelligence": {
-      "formula": "luck_total + meal_intelligence",
-      "label": "Crit Chance: Intellect"
+      "formula": "luck_total + talent_crit_intelligence + meal_intelligence + stuff_crit_intelligence",
+      "label": "Crit Chance: Intelligence"
     },
     "crit_stamina": {
-      "formula": "luck_total + meal_stamina",
+      "formula": "luck_total + talent_crit_stamina + meal_stamina + stuff_crit_stamina",
       "label": "Crit Chance: Stamina"
     },
     "crit_spirit": {
-      "formula": "luck_total + meal_spirit",
+      "formula": "luck_total + talent_crit_spirit + meal_spirit + stuff_crit_spirit",
       "label": "Crit Chance: Spirit"
     },
     "crit_charisma": {
-      "formula": "luck_total + meal_charisma",
+      "formula": "luck_total + talent_crit_charisma + meal_charisma + stuff_crit_charisma",
       "label": "Crit Chance: Charisma"
     },
     "hp_max": {
-      "formula": "10 + 5 * stamina_total + life_passive + life_stuff",
+      "formula": "10 + 5 * stamina_total + life_passive + life_stuff + life_stuff_bonus",
       "label": "Max Life (HP)"
     },
     "mana_max": {
-      "formula": "5 + 5 * intelligence_total + mana_passive + mana_stuff",
+      "formula": "5 + 5 * intelligence_total + mana_passive + mana_stuff + mana_stuff_bonus",
       "label": "Max Mana"
     },
     "energy_max": {
@@ -1033,7 +1238,7 @@
       "label": "Max Energy"
     },
     "initiative": {
-      "formula": "2 * agility_total + ini_passive + ini_stuff",
+      "formula": "2 * agility_total + ini_passive + ini_stuff + ini_stuff_bonus",
       "label": "Initiative"
     },
     "encumbrance_max": {
@@ -1045,7 +1250,7 @@
       "label": "Total Inventory Points (IP)"
     },
     "ad_total": {
-      "formula": "10 * strength_total + ad_passive + ad_stuff + offensive_rhythm",
+      "formula": "10 * strength_total + ad_passive + ad_stuff + ad_stuff_bonus + offensive_rhythm",
       "label": "AD Total (Red)"
     },
     "ad_modifier": {
@@ -1057,7 +1262,7 @@
       "label": "AD Remainder"
     },
     "ap_total": {
-      "formula": "10 * intelligence_total + ap_passive + ap_stuff + offensive_rhythm",
+      "formula": "10 * intelligence_total + ap_passive + ap_stuff + ap_stuff_bonus + offensive_rhythm",
       "label": "AP Total (Black)"
     },
     "ap_modifier": {
@@ -1069,7 +1274,7 @@
       "label": "AP Remainder"
     },
     "ls_total": {
-      "formula": "10 * luck_total + ls_passive + ls_stuff + offensive_rhythm",
+      "formula": "10 * luck_total + ls_passive + ls_stuff + ls_stuff_bonus + offensive_rhythm",
       "label": "LS Total (Orange)"
     },
     "ls_modifier": {
@@ -1077,7 +1282,7 @@
       "label": "LS Modifier (Critical Strength)"
     },
     "pp_total": {
-      "formula": "10 * strength_total + pp_passive + pp_stuff + defensive_rhythm",
+      "formula": "10 * strength_total + pp_passive + pp_stuff + pp_stuff_bonus + defensive_rhythm",
       "label": "PP Total (Grey)"
     },
     "pp_modifier": {
@@ -1085,7 +1290,7 @@
       "label": "PP Modifier (Physical Parry)"
     },
     "ep_total": {
-      "formula": "10 * spirit_total + ep_passive + ep_stuff + defensive_rhythm",
+      "formula": "10 * spirit_total + ep_passive + ep_stuff + ep_stuff_bonus + defensive_rhythm",
       "label": "EP Total (Purple)"
     },
     "ep_modifier": {
@@ -1093,7 +1298,7 @@
       "label": "EP Modifier (Elemental Parry)"
     },
     "pr_total": {
-      "formula": "10 * spirit_total + pr_passive + pr_stuff + defensive_rhythm",
+      "formula": "10 * spirit_total + pr_passive + pr_stuff + pr_stuff_bonus + defensive_rhythm",
       "label": "PR Total (White)"
     },
     "pr_modifier": {
@@ -1101,7 +1306,7 @@
       "label": "PR Modifier (Presence)"
     },
     "nego_total": {
-      "formula": "10 * charisma_total + nego_passive + nego_stuff",
+      "formula": "10 * charisma_total + nego_passive + nego_stuff + nego_stuff_bonus",
       "label": "Negotiation Total (Yellow)"
     },
     "nego_modifier": {
@@ -1155,6 +1360,30 @@
     "sphere_influence_check": {
       "formula": "discipline_social + sphere_influence",
       "label": "Influence Check Bonus"
+    },
+    "check_strength": {
+      "formula": "strength_total + meal_check_strength + stuff_check_strength",
+      "label": "Check: Strength"
+    },
+    "check_agility": {
+      "formula": "agility_total + meal_check_agility + stuff_check_agility",
+      "label": "Check: Agility"
+    },
+    "check_intelligence": {
+      "formula": "intelligence_total + meal_check_intelligence + stuff_check_intelligence",
+      "label": "Check: Intelligence"
+    },
+    "check_stamina": {
+      "formula": "stamina_total + meal_check_stamina + stuff_check_stamina",
+      "label": "Check: Stamina"
+    },
+    "check_spirit": {
+      "formula": "spirit_total + meal_check_spirit + stuff_check_spirit",
+      "label": "Check: Spirit"
+    },
+    "check_charisma": {
+      "formula": "charisma_total + meal_check_charisma + stuff_check_charisma",
+      "label": "Check: Charisma"
     }
   },
   "layout_file": "lore-and-craft.html",

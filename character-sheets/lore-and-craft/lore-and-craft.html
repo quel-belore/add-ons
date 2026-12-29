@@ -42,11 +42,12 @@
           </div>
 
           <div class="box lac-gauge-box gauge-life">
-            <span class="tiny box-title">HP</span>
+            <span class="tiny box-title">Life</span>
             <div class="lac-gauge-pair">
               <div><span class="tiny">Cur</span><g-field name="hp_current" label="" variant="compact" /></div>
               <div class="lac-max"><span class="tiny">Max</span><span class="big-sm"><g-value name="hp_max" /></span></div>
             </div>
+            <div class="lac-max-talent"><span class="micro">Tal. Max</span><g-field name="talent_hp_max" label="" variant="compact" /></div>
           </div>
 
           <div class="box lac-gauge-box gauge-mana">
@@ -55,6 +56,7 @@
               <div><span class="tiny">Cur</span><g-field name="mana_current" label="" variant="compact" /></div>
               <div class="lac-max"><span class="tiny">Max</span><span class="big-sm"><g-value name="mana_max" /></span></div>
             </div>
+            <div class="lac-max-talent"><span class="micro">Tal. Max</span><g-field name="talent_mana_max" label="" variant="compact" /></div>
           </div>
 
           <div class="box lac-gauge-box gauge-energy">
@@ -63,6 +65,7 @@
               <div><span class="tiny">Cur</span><g-field name="energy_current" label="" variant="compact" /></div>
               <div class="lac-max"><span class="tiny">Max</span><span class="big-sm"><g-value name="energy_max" /></span></div>
             </div>
+            <div class="lac-max-talent"><span class="micro">Tal. Max</span><g-field name="talent_energy_max" label="" variant="compact" /></div>
           </div>
 
           <div class="box lac-compact-box gauge-dodge">
@@ -78,7 +81,7 @@
           </div>
 
           <div class="box lac-compact-box gauge-rm">
-            <span class="tiny box-title">RM</span>
+            <span class="tiny box-title">ER</span>
             <span class="big-sm"><g-value name="elemental_reduction" /></span>
           </div>
         </div>
@@ -225,30 +228,80 @@
         <main class="lac-col-substats">
           <section class="box">
             <h3 class="box-heading">Personality &amp; Substats</h3>
-            <div class="lac-sub-table">
+                        <div class="lac-sub-table">
               <div class="lac-sub-head">
                 <span>Color</span><span>Substat</span><span>Passive</span><span>Total</span><span>Mod.</span>
               </div>
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
-
-              \1\n                \2\n                \3\4
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-purple">Purple</span>
+                <span class="lac-sub-label">EP</span>
+                <g-field name="ep_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="ep_total" /></span>
+                <span class="lac-sub-mod"><g-value name="ep_modifier" /></span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-white">White</span>
+                <span class="lac-sub-label">PR</span>
+                <g-field name="pr_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="pr_total" /></span>
+                <span class="lac-sub-mod"><g-value name="pr_modifier" /></span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-black">Black</span>
+                <span class="lac-sub-label">AP</span>
+                <g-field name="ap_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="ap_total" /></span>
+                <span class="lac-sub-mod"><g-value name="ap_modifier" /></span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-yellow">Yellow</span>
+                <span class="lac-sub-label">Nego</span>
+                <g-field name="nego_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="nego_total" /></span>
+                <span class="lac-sub-mod"><g-value name="nego_modifier" /></span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-blue">Blue</span>
+                <span class="lac-sub-label">Mana</span>
+                <g-field name="mana_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="mana_max" /></span>
+                <span class="lac-sub-mod">-</span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-red">Red</span>
+                <span class="lac-sub-label">AD</span>
+                <g-field name="ad_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="ad_total" /></span>
+                <span class="lac-sub-mod"><g-value name="ad_modifier" /></span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-green">Green</span>
+                <span class="lac-sub-label">Life</span>
+                <g-field name="life_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="hp_max" /></span>
+                <span class="lac-sub-mod">-</span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-grey">Grey</span>
+                <span class="lac-sub-label">PP</span>
+                <g-field name="pp_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="pp_total" /></span>
+                <span class="lac-sub-mod"><g-value name="pp_modifier" /></span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-orange">Orange</span>
+                <span class="lac-sub-label">LS</span>
+                <g-field name="ls_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="ls_total" /></span>
+                <span class="lac-sub-mod"><g-value name="ls_modifier" /></span>
+              </div>
+              <div class="lac-sub-row">
+                <span class="lac-swatch sw-common">Common</span>
+                <span class="lac-sub-label">INI</span>
+                <g-field name="ini_passive" label="" variant="compact" />
+                <span class="lac-sub-tot"><g-value name="initiative" /></span>
+                <span class="lac-sub-mod">-</span>
+              </div>
             </div>
           </section>
         </main>
@@ -383,24 +436,7 @@
       <div class="lac-page-two">
         <div class="lac-p2-main">
           <section class="box">
-            <h3 class="box-heading">Defense &amp; Encumbrance</h3>
-            <div class="lac-def-table">
-              <div class="lac-def-head">
-                <span>Type</span><span>Base</span><span>Red.</span><span>Parry</span>
-              </div>
-              <div class="lac-def-row">
-                <span class="lac-def-name">Armor</span>
-                <g-field name="armor_base" label="" variant="compact" />
-                <span class="lac-def-val"><g-value name="physical_reduction" /></span>
-                <span class="lac-def-val parry"><g-value name="physical_parry_reduction" /></span>
-              </div>
-              <div class="lac-def-row">
-                <span class="lac-def-name">Elem. Res.</span>
-                <g-field name="er_base" label="" variant="compact" />
-                <span class="lac-def-val"><g-value name="elemental_reduction" /></span>
-                <span class="lac-def-val parry"><g-value name="elemental_parry_reduction" /></span>
-              </div>
-            </div>
+            <h3 class="box-heading">Encumbrance &amp; IP</h3>
             <div class="lac-cap-row">
               <div class="lac-cap-item">
                 <span class="tiny">General IP</span>
@@ -511,6 +547,11 @@
               <div class="b-chip sw-grey"><span class="tiny b-lbl">PP</span><g-field name="pp_stuff_bonus" label="" variant="compact" /></div>
               <div class="b-chip sw-orange"><span class="tiny b-lbl">LS</span><g-field name="ls_stuff_bonus" label="" variant="compact" /></div>
               <div class="b-chip sw-common"><span class="tiny b-lbl">INI</span><g-field name="ini_stuff_bonus" label="" variant="compact" /></div>
+              <div class="b-chip b-def"><span class="tiny b-lbl">Armor</span><g-field name="armor_stuff" label="" variant="compact" /></div>
+              <div class="b-chip b-def"><span class="tiny b-lbl">ER</span><g-field name="er_stuff" label="" variant="compact" /></div>
+              <div class="b-chip b-gauge"><span class="tiny b-lbl">Life</span><g-field name="life_stuff_bonus" label="" variant="compact" /></div>
+              <div class="b-chip b-gauge"><span class="tiny b-lbl">Mana</span><g-field name="mana_stuff_bonus" label="" variant="compact" /></div>
+              <div class="b-chip b-gauge"><span class="tiny b-lbl">Energy</span><g-field name="energy_stuff_bonus" label="" variant="compact" /></div>
             </div>
           </div>
         </div>

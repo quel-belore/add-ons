@@ -836,3 +836,29 @@
 .b-chip.sw-common {
   text-align: center;
 }
+
+.lac-max-talent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border);
+}
+.lac-max-talent input {
+  width: 64px;
+  text-align: center;
+  font-size: 12px;
+  padding: 2px;
+}
+.b-def {
+  background: rgba(100, 116, 139, 0.16);
+  border: 1px solid rgba(100, 116, 139, 0.45);
+  color: #334155;
+}
+.b-gauge {
+  background: rgba(14, 165, 233, 0.14);
+  border: 1px solid rgba(14, 165, 233, 0.42);
+  color: #0369a1;
+}

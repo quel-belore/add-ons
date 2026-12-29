@@ -1142,6 +1142,11 @@
       "type": "number",
       "label": "INI (Common) - Stuff Bonus",
       "default": 0
+    },
+    "energy_stuff_bonus": {
+      "type": "number",
+      "label": "Energy (Stuff)",
+      "default": 0
     }
   },
   "computed": {
@@ -1234,7 +1239,7 @@
       "label": "Max Mana"
     },
     "energy_max": {
-      "formula": "agility_total + amp_energy_bonus",
+      "formula": "agility_total + amp_energy_bonus + energy_stuff_bonus",
       "label": "Max Energy"
     },
     "initiative": {
@@ -1386,8 +1391,8 @@
       "label": "Check: Charisma"
     }
   },
-  "layout_file": "lore-and-craft.html",
-  "styles_file": "lore-and-craft.css",
+  "layout_file": "lore-and-craft-v13.html",
+  "styles_file": "lore-and-craft-v12.css",
   "name_field": "character_name",
   "validators": []
 }

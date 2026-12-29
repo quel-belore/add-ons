@@ -233,8 +233,7 @@
   font-weight: 700;
   font-size: 13px;
   color: var(--text);
-  background: rgba(148, 163, 184, 0.14);
-  border-radius: 4px;
+  background: transparent;
   padding: 2px 1px;
 }
 
@@ -313,8 +312,8 @@
 .lac-def-head,
 .lac-def-row {
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) 50px 50px 40px 44px;
-  gap: 6px;
+  grid-template-columns: minmax(0, 1.4fr) 64px 52px 56px;
+  gap: 8px;
   align-items: center;
   text-align: center;
 }
@@ -378,8 +377,8 @@
 .lac-sub-head,
 .lac-sub-row {
   display: grid;
-  grid-template-columns: 74px 48px minmax(0, 1fr) minmax(0, 1fr) 52px 48px 44px;
-  gap: 6px;
+  grid-template-columns: 74px 52px minmax(0, 1.4fr) 62px 54px;
+  gap: 8px;
   align-items: center;
   text-align: center;
 }

@@ -1147,6 +1147,42 @@
       "type": "number",
       "label": "Energy (Stuff)",
       "default": 0
+    },
+    "pockets": {
+      "type": "list",
+      "label": "Pockets",
+      "columns": [
+        {
+          "key": "name",
+          "type": "text",
+          "label": "Pocket Name",
+          "flex": 2
+        },
+        {
+          "key": "current_ip",
+          "type": "number",
+          "label": "Current IP",
+          "flex": 1
+        },
+        {
+          "key": "max_ip",
+          "type": "number",
+          "label": "Max IP",
+          "flex": 1
+        },
+        {
+          "key": "restriction",
+          "type": "text",
+          "label": "Restriction",
+          "flex": 3
+        }
+      ]
+    },
+    "ip_current": {
+      "type": "number",
+      "label": "Current IP",
+      "min": 0,
+      "default": 0
     }
   },
   "computed": {

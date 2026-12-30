@@ -474,45 +474,16 @@
           </section>
 
           <section class="box">
-            <h3 class="box-heading">Inventory &amp; Pockets</h3>
+            <h3 class="box-heading">Pockets</h3>
+            <g-field name="pockets" label="" />
+          </section>
+
+          <section class="box">
+            <h3 class="box-heading">Inventory List</h3>
             <div class="lac-inv-meta">
               <span class="tiny">Current IP: <strong><g-value name="ip_current" /></strong></span>
               <span class="tiny">Total IP Available: <strong><g-value name="ip_total" /></strong></span>
               <span class="tiny">Max Encumbrance: <strong><g-value name="encumbrance_max" /></strong></span>
-            </div>
-            <div class="lac-pockets-grid">
-              <details class="lac-pocket-details" open>
-                <summary class="lac-pocket-summary">Pocket 1 (IP Max / Restriction)</summary>
-                <div class="lac-pocket-body">
-                  <div><span class="tiny">Name</span><g-field name="pocket_1_name" label="" /></div>
-                  <div><span class="tiny">IP Max</span><g-field name="pocket_1_ip_max" label="" variant="compact" /></div>
-                  <div><span class="tiny">Restriction</span><g-field name="pocket_1_restriction" label="" /></div>
-                </div>
-              </details>
-              <details class="lac-pocket-details">
-                <summary class="lac-pocket-summary">Pocket 2 (IP Max / Restriction)</summary>
-                <div class="lac-pocket-body">
-                  <div><span class="tiny">Name</span><g-field name="pocket_2_name" label="" /></div>
-                  <div><span class="tiny">IP Max</span><g-field name="pocket_2_ip_max" label="" variant="compact" /></div>
-                  <div><span class="tiny">Restriction</span><g-field name="pocket_2_restriction" label="" /></div>
-                </div>
-              </details>
-              <details class="lac-pocket-details">
-                <summary class="lac-pocket-summary">Pocket 3 (IP Max / Restriction)</summary>
-                <div class="lac-pocket-body">
-                  <div><span class="tiny">Name</span><g-field name="pocket_3_name" label="" /></div>
-                  <div><span class="tiny">IP Max</span><g-field name="pocket_3_ip_max" label="" variant="compact" /></div>
-                  <div><span class="tiny">Restriction</span><g-field name="pocket_3_restriction" label="" /></div>
-                </div>
-              </details>
-              <details class="lac-pocket-details">
-                <summary class="lac-pocket-summary">Pocket 4 (IP Max / Restriction)</summary>
-                <div class="lac-pocket-body">
-                  <div><span class="tiny">Name</span><g-field name="pocket_4_name" label="" /></div>
-                  <div><span class="tiny">IP Max</span><g-field name="pocket_4_ip_max" label="" variant="compact" /></div>
-                  <div><span class="tiny">Restriction</span><g-field name="pocket_4_restriction" label="" /></div>
-                </div>
-              </details>
             </div>
             <g-field name="inventory" label="" />
           </section>
@@ -590,7 +561,7 @@
               <div class="b-chip b-er"><span class="tiny b-lbl">ER</span><g-field name="er_stuff" label="" variant="compact" /></div>
               <div class="b-chip b-life"><span class="tiny b-lbl">Life</span><g-field name="life_stuff_bonus" label="" variant="compact" /></div>
               <div class="b-chip b-mana"><span class="tiny b-lbl">Mana</span><g-field name="mana_stuff_bonus" label="" variant="compact" /></div>
-              <div class="b-chip b-energy"><span class="tiny b-lbl">Energy</span><g-field name="talent_energy_max" label="" variant="compact" /></div>
+              <div class="b-chip b-energy"><span class="tiny b-lbl">Energy</span><g-field name="energy_stuff_bonus" label="" variant="compact" /></div>
             </div>
           </div>
         </div>

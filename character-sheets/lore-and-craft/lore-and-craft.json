@@ -2,7 +2,7 @@
   "$schema": "../../schema/character-sheet.schema.json",
   "id": "lore-and-craft",
   "name": "Lore And Craft",
-  "version": "1.3.2",
+  "version": "0.5.0",
   "grimoire_min_version": "1.10.0",
   "system": "Lore And Craft",
   "description": "Lore And Craft character sheet for Grimoire featuring tier-10 substats (modifiers), offensive/defensive rhythm, color amplifications, thoughts catalog, and inventory management (IP/Encumbrance).",
@@ -222,6 +222,30 @@
         "tags": {
           "type": "text",
           "label": "Tags"
+        },
+        "description": {
+          "type": "textarea",
+          "label": "Description"
+        }
+      }
+    },
+    "progress": {
+      "label": "Progress",
+      "label_plural": "Progress Entries",
+      "identity_field": "name",
+      "sort_default": [
+        "name"
+      ],
+      "search_fields": [
+        "name",
+        "description"
+      ],
+      "filter_fields": [],
+      "compact_display": "{name}",
+      "fields": {
+        "name": {
+          "type": "text",
+          "label": "Name (e.g. Level X)"
         },
         "description": {
           "type": "textarea",
@@ -1183,6 +1207,183 @@
       "label": "Current IP",
       "min": 0,
       "default": 0
+    },
+    "talent_hp_max": {
+      "type": "number",
+      "label": "Talent: Max Life (HP)",
+      "default": 0
+    },
+    "talent_mana_max": {
+      "type": "number",
+      "label": "Talent: Max Mana",
+      "default": 0
+    },
+    "talent_energy_max": {
+      "type": "number",
+      "label": "Talent: Max Energy",
+      "default": 0
+    },
+    "talent_initiative": {
+      "type": "number",
+      "label": "Talent: Initiative",
+      "default": 0
+    },
+    "talent_armor": {
+      "type": "number",
+      "label": "Talent: Armor",
+      "default": 0
+    },
+    "talent_er": {
+      "type": "number",
+      "label": "Talent: Elemental Resistance",
+      "default": 0
+    },
+    "progress_entries": {
+      "type": "content_list",
+      "label": "Progression Entries",
+      "content_type": "progress",
+      "allow_freeform": true,
+      "per_entry_fields": {}
+    },
+    "talent_check_strength": {
+      "type": "number",
+      "label": "Talent Check: Strength",
+      "default": 0
+    },
+    "talent_check_agility": {
+      "type": "number",
+      "label": "Talent Check: Agility",
+      "default": 0
+    },
+    "talent_check_intelligence": {
+      "type": "number",
+      "label": "Talent Check: Intelligence",
+      "default": 0
+    },
+    "talent_check_stamina": {
+      "type": "number",
+      "label": "Talent Check: Stamina",
+      "default": 0
+    },
+    "talent_check_spirit": {
+      "type": "number",
+      "label": "Talent Check: Spirit",
+      "default": 0
+    },
+    "talent_check_charisma": {
+      "type": "number",
+      "label": "Talent Check: Charisma",
+      "default": 0
+    },
+    "talent_check_luck": {
+      "type": "number",
+      "label": "Talent Check: Luck",
+      "default": 0
+    },
+    "stuff_check_luck": {
+      "type": "number",
+      "label": "Stuff Check: Luck",
+      "default": 0
+    },
+    "stuff_sub_ep": {
+      "type": "number",
+      "label": "EP (Purple) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_ep": {
+      "type": "number",
+      "label": "EP (Purple) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_pr": {
+      "type": "number",
+      "label": "PR (White) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_pr": {
+      "type": "number",
+      "label": "PR (White) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_ap": {
+      "type": "number",
+      "label": "AP (Black) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_ap": {
+      "type": "number",
+      "label": "AP (Black) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_nego": {
+      "type": "number",
+      "label": "Negotiation (Yellow) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_nego": {
+      "type": "number",
+      "label": "Negotiation (Yellow) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_mana": {
+      "type": "number",
+      "label": "Mana (Blue) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_mana": {
+      "type": "number",
+      "label": "Mana (Blue) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_ad": {
+      "type": "number",
+      "label": "AD (Red) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_ad": {
+      "type": "number",
+      "label": "AD (Red) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_life": {
+      "type": "number",
+      "label": "Life (Green) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_life": {
+      "type": "number",
+      "label": "Life (Green) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_pp": {
+      "type": "number",
+      "label": "PP (Grey) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_pp": {
+      "type": "number",
+      "label": "PP (Grey) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_ls": {
+      "type": "number",
+      "label": "LS (Orange) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_ls": {
+      "type": "number",
+      "label": "LS (Orange) - Talent Bonus",
+      "default": 0
+    },
+    "stuff_sub_ini": {
+      "type": "number",
+      "label": "INI (Common) - Stuff Bonus",
+      "default": 0
+    },
+    "talent_sub_ini": {
+      "type": "number",
+      "label": "INI (Common) - Talent Bonus",
+      "default": 0
     }
   },
   "computed": {
@@ -1267,19 +1468,19 @@
       "label": "Crit Chance: Charisma"
     },
     "hp_max": {
-      "formula": "10 + 5 * stamina_total + life_passive + life_stuff + life_stuff_bonus",
+      "formula": "10 + 5 * stamina_total + life_passive + life_stuff + life_stuff_bonus + stuff_sub_life + talent_sub_life + talent_hp_max",
       "label": "Max Life (HP)"
     },
     "mana_max": {
-      "formula": "5 + 5 * intelligence_total + mana_passive + mana_stuff + mana_stuff_bonus",
+      "formula": "5 + 5 * intelligence_total + mana_passive + mana_stuff + mana_stuff_bonus + stuff_sub_mana + talent_sub_mana + talent_mana_max",
       "label": "Max Mana"
     },
     "energy_max": {
-      "formula": "agility_total + amp_energy_bonus + energy_stuff_bonus",
+      "formula": "agility_total + amp_energy_bonus + energy_stuff_bonus + talent_energy_max",
       "label": "Max Energy"
     },
     "initiative": {
-      "formula": "2 * agility_total + ini_passive + ini_stuff + ini_stuff_bonus",
+      "formula": "2 * agility_total + ini_passive + ini_stuff + ini_stuff_bonus + stuff_sub_ini + talent_sub_ini + talent_initiative",
       "label": "Initiative"
     },
     "encumbrance_max": {
@@ -1291,7 +1492,7 @@
       "label": "Total Inventory Points (IP)"
     },
     "ad_total": {
-      "formula": "10 * strength_total + ad_passive + ad_stuff + ad_stuff_bonus + offensive_rhythm",
+      "formula": "10 * strength_total + ad_passive + ad_stuff + ad_stuff_bonus + stuff_sub_ad + talent_sub_ad + offensive_rhythm",
       "label": "AD Total (Red)"
     },
     "ad_modifier": {
@@ -1303,7 +1504,7 @@
       "label": "AD Remainder"
     },
     "ap_total": {
-      "formula": "10 * intelligence_total + ap_passive + ap_stuff + ap_stuff_bonus + offensive_rhythm",
+      "formula": "10 * intelligence_total + ap_passive + ap_stuff + ap_stuff_bonus + stuff_sub_ap + talent_sub_ap + offensive_rhythm",
       "label": "AP Total (Black)"
     },
     "ap_modifier": {
@@ -1315,7 +1516,7 @@
       "label": "AP Remainder"
     },
     "ls_total": {
-      "formula": "10 * luck_total + ls_passive + ls_stuff + ls_stuff_bonus + offensive_rhythm",
+      "formula": "10 * luck_total + ls_passive + ls_stuff + ls_stuff_bonus + stuff_sub_ls + talent_sub_ls + offensive_rhythm",
       "label": "LS Total (Orange)"
     },
     "ls_modifier": {
@@ -1323,7 +1524,7 @@
       "label": "LS Modifier (Critical Strength)"
     },
     "pp_total": {
-      "formula": "10 * strength_total + pp_passive + pp_stuff + pp_stuff_bonus + defensive_rhythm",
+      "formula": "10 * strength_total + pp_passive + pp_stuff + pp_stuff_bonus + stuff_sub_pp + talent_sub_pp + defensive_rhythm",
       "label": "PP Total (Grey)"
     },
     "pp_modifier": {
@@ -1331,7 +1532,7 @@
       "label": "PP Modifier (Physical Parry)"
     },
     "ep_total": {
-      "formula": "10 * spirit_total + ep_passive + ep_stuff + ep_stuff_bonus + defensive_rhythm",
+      "formula": "10 * spirit_total + ep_passive + ep_stuff + ep_stuff_bonus + stuff_sub_ep + talent_sub_ep + defensive_rhythm",
       "label": "EP Total (Purple)"
     },
     "ep_modifier": {
@@ -1339,7 +1540,7 @@
       "label": "EP Modifier (Elemental Parry)"
     },
     "pr_total": {
-      "formula": "10 * spirit_total + pr_passive + pr_stuff + pr_stuff_bonus + defensive_rhythm",
+      "formula": "10 * spirit_total + pr_passive + pr_stuff + pr_stuff_bonus + stuff_sub_pr + talent_sub_pr + defensive_rhythm",
       "label": "PR Total (White)"
     },
     "pr_modifier": {
@@ -1347,7 +1548,7 @@
       "label": "PR Modifier (Presence)"
     },
     "nego_total": {
-      "formula": "10 * charisma_total + nego_passive + nego_stuff + nego_stuff_bonus",
+      "formula": "10 * charisma_total + nego_passive + nego_stuff + nego_stuff_bonus + stuff_sub_nego + talent_sub_nego",
       "label": "Negotiation Total (Yellow)"
     },
     "nego_modifier": {
@@ -1355,7 +1556,7 @@
       "label": "Negotiation Modifier"
     },
     "armor_total": {
-      "formula": "armor_base + armor_stuff",
+      "formula": "armor_base + armor_stuff + talent_armor",
       "label": "Total Armor"
     },
     "physical_reduction": {
@@ -1367,7 +1568,7 @@
       "label": "Physical Reduction (with Parry)"
     },
     "er_total": {
-      "formula": "er_base + er_stuff",
+      "formula": "er_base + er_stuff + talent_er",
       "label": "Total Elemental Resistance"
     },
     "elemental_reduction": {
@@ -1403,28 +1604,40 @@
       "label": "Influence Check Bonus"
     },
     "check_strength": {
-      "formula": "strength_total + meal_check_strength + stuff_check_strength",
+      "formula": "strength_total + meal_check_strength + stuff_check_strength + talent_check_strength",
       "label": "Check: Strength"
     },
     "check_agility": {
-      "formula": "agility_total + meal_check_agility + stuff_check_agility",
+      "formula": "agility_total + meal_check_agility + stuff_check_agility + talent_check_agility",
       "label": "Check: Agility"
     },
     "check_intelligence": {
-      "formula": "intelligence_total + meal_check_intelligence + stuff_check_intelligence",
+      "formula": "intelligence_total + meal_check_intelligence + stuff_check_intelligence + talent_check_intelligence",
       "label": "Check: Intelligence"
     },
     "check_stamina": {
-      "formula": "stamina_total + meal_check_stamina + stuff_check_stamina",
+      "formula": "stamina_total + meal_check_stamina + stuff_check_stamina + talent_check_stamina",
       "label": "Check: Stamina"
     },
     "check_spirit": {
-      "formula": "spirit_total + meal_check_spirit + stuff_check_spirit",
+      "formula": "spirit_total + meal_check_spirit + stuff_check_spirit + talent_check_spirit",
       "label": "Check: Spirit"
     },
     "check_charisma": {
-      "formula": "charisma_total + meal_check_charisma + stuff_check_charisma",
+      "formula": "charisma_total + meal_check_charisma + stuff_check_charisma + talent_check_charisma",
       "label": "Check: Charisma"
+    },
+    "armor_def_reduction": {
+      "formula": "floor((armor_total + defensive_rhythm) / 10)",
+      "label": "Armor Reduction (with Defensive Rhythm)"
+    },
+    "er_def_reduction": {
+      "formula": "floor((er_total + defensive_rhythm) / 10)",
+      "label": "ER Reduction (with Defensive Rhythm)"
+    },
+    "check_luck": {
+      "formula": "luck_total + stuff_check_luck + talent_check_luck",
+      "label": "Check: Luck"
     }
   },
   "layout_file": "lore-and-craft.html",

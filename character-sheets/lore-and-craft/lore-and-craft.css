@@ -1067,3 +1067,223 @@ g-field[name="pockets_data"] {
 .lac-gauge-box {
   min-width: 0;
 }
+
+
+/* --- v16 talent line, armor/er inline & visible sphere checks -------------- */
+.lac-talent-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border);
+}
+
+.lac-talent-line .micro {
+  font-size: 9.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.lac-talent-line input {
+  width: 48px;
+  min-width: 0;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 3px;
+}
+
+.lac-def-inline {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+.lac-def-qty {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+.lac-def-red {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold);
+  background: rgba(234, 179, 8, 0.14);
+  border: 1px solid rgba(234, 179, 8, 0.35);
+  border-radius: 5px;
+  padding: 1px 5px;
+  line-height: 1.2;
+}
+
+.lac-sphere-summary {
+  align-items: stretch;
+}
+
+.lac-sphere-title {
+  display: flex;
+  align-items: center;
+}
+
+.lac-sphere-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 4px 10px;
+  min-height: 28px;
+  line-height: 1.1;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+
+/* --- v17 attributes visibility & grey stuff bonuses ------------------------ */
+.lac-stat-row {
+  align-items: stretch;
+}
+
+.lac-stat-base-total,
+.lac-stat-total,
+.lac-stat-crit,
+.lac-stat-stuff,
+.lac-na {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  border-radius: 5px;
+  padding: 2px 3px;
+}
+
+.lac-stat-base-total {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--text);
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.lac-stat-total {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--gold);
+  background: rgba(234, 179, 8, 0.12);
+  border: 1px solid rgba(234, 179, 8, 0.35);
+}
+
+.lac-stat-crit {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--text);
+  background: rgba(148, 163, 184, 0.16);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.lac-stat-stuff {
+  color: var(--text-dim);
+  background: rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* --- v18 unified stat colors, title accents & larger reduction box ------- */
+.lac-stat-base-total,
+.lac-stat-total,
+.lac-stat-crit {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--gold);
+  background: rgba(234, 179, 8, 0.12);
+  border: 1px solid rgba(234, 179, 8, 0.35);
+}
+
+.gauge-life .box-title  { color: #16a34a; }
+.gauge-mana .box-title  { color: #2563eb; }
+.gauge-energy .box-title{ color: #d97706; }
+.gauge-dodge .box-title { color: #0891b2; }
+.gauge-armor .box-title { color: #64748b; }
+.gauge-rm .box-title    { color: #7c3aed; }
+
+.gauge-life .big-sm,
+.gauge-mana .big-sm,
+.gauge-energy .big-sm,
+.gauge-dodge .big-sm,
+.gauge-armor .big-sm,
+.gauge-rm .big-sm {
+  color: var(--text);
+}
+
+.lac-def-red-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+  padding: 5px 7px;
+  margin-top: 2px;
+  border-radius: 7px;
+  background: rgba(234, 179, 8, 0.15);
+  border: 1px solid rgba(234, 179, 8, 0.42);
+}
+
+.lac-def-red-lbl {
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+.lac-def-red-val {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--gold);
+}
+
+
+/* --- v19 clean stat/sub tables, luck check & progress tab --------------- */
+.lac-stat-head-clean,
+.lac-stat-row-clean {
+  grid-template-columns: minmax(0, 1.35fr) 44px 48px 44px 50px 44px 44px 48px;
+  gap: 5px;
+}
+
+.lac-sub-head-clean,
+.lac-sub-row-clean {
+  grid-template-columns: 78px 60px minmax(0, 1.4fr) 64px 56px;
+  gap: 8px;
+}
+
+.lac-progress-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lac-progress-hint {
+  text-align: center;
+  margin: 0;
+}
+
+
+/* --- v20 bonus breaks & clean gauge headers ----------------------------- */
+.lac-bonus-break {
+  height: 1px;
+  background: var(--border);
+  margin: 4px 0;
+  opacity: 0.7;
+}
